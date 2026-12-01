@@ -1,0 +1,3498 @@
+{
+  "adoptium": {
+    "17.0.11": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.11%2B9/OpenJDK17U-jdk_riscv64_linux_hotspot_17.0.11_9.tar.gz",
+      "checksums": {
+        "sha256": "f54c301e3ed3250b3f11cb06eeb799e4aa871477b1ce8bf9fec9fee8ce6beb96"
+      }
+    },
+    "17.0.12": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.12%2B7/OpenJDK17U-jdk_riscv64_linux_hotspot_17.0.12_7.tar.gz",
+      "checksums": {
+        "sha256": "d024c100eba4709970716ddcac757ba5e3122a8ff9c6f539ff8bac5b47f51f3a"
+      }
+    },
+    "17.0.13": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.13%2B11/OpenJDK17U-jdk_riscv64_linux_hotspot_17.0.13_11.tar.gz",
+      "checksums": {
+        "sha256": "e7c82833a7381a05cae2be0e947c08e971bbae4f2e4142c6ec87bbd7530a5646"
+      }
+    },
+    "17.0.14": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.14%2B7/OpenJDK17U-jdk_riscv64_linux_hotspot_17.0.14_7.tar.gz",
+      "checksums": {
+        "sha256": "d7ba818b1417b67f1f3cdcf7c5fac5e179998469dce7448349f24175eb9b2871"
+      }
+    },
+    "17.0.15": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.15%2B6/OpenJDK17U-jdk_riscv64_linux_hotspot_17.0.15_6.tar.gz",
+      "checksums": {
+        "sha256": "1a9a532a6c3e591c5eb72ef875d0f5825961bf8cb0eeea876d7f1e198575ed49"
+      }
+    },
+    "17.0.16": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.16%2B8/OpenJDK17U-jdk_riscv64_linux_hotspot_17.0.16_8.tar.gz",
+      "checksums": {
+        "sha256": "42cc01235222a27576de8331a532da200ce36c9d155c93e9e0b4d565dcaf684a"
+      }
+    },
+    "17.0.17": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.17%2B10/OpenJDK17U-jdk_riscv64_linux_hotspot_17.0.17_10.tar.gz",
+      "checksums": {
+        "sha256": "fba21763f6553efb65d774f51ab6a347e67a69eb2bb2d26980cdf2ee0f35a6db"
+      }
+    },
+    "17.0.18": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.18%2B8/OpenJDK17U-jdk_riscv64_linux_hotspot_17.0.18_8.tar.gz",
+      "checksums": {
+        "sha256": "485f49ec3f7048b466c3b8e5b543932c8aae845a1ba95ebb30fc527019371ed4"
+      }
+    },
+    "17.0.19": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.19%2B10/OpenJDK17U-jdk_riscv64_linux_hotspot_17.0.19_10.tar.gz",
+      "checksums": {
+        "sha256": "191cdd904aef8b8a7a91c98d649c7e3dc75b7341f112061231c2094c418fd630"
+      }
+    },
+    "17.0.20": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.20%2B8/OpenJDK17U-jdk_riscv64_linux_hotspot_17.0.20_8.tar.gz",
+      "checksums": {
+        "sha256": "bc36e8044c88df9f4ec2967c5277d1c8fae572378c12c0bac44dcae15d3af2f7"
+      }
+    },
+    "17.0.20.1": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.20.1%2B1/OpenJDK17U-jdk_riscv64_linux_hotspot_17.0.20.1_1.tar.gz",
+      "checksums": {
+        "sha256": "7da90f773d5188a8ce6dc99d9ee110fc86a3da3a1a1c9c4cbe8bdf94f1a09e73"
+      }
+    },
+    "17.0.21": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21%2B9/OpenJDK17U-jdk_riscv64_linux_hotspot_17.0.21_9.tar.gz",
+      "checksums": {
+        "sha256": "5c74fd8f5440098c8f44e54cad428b3915ffd3f2d1ec7967ac78bc6411c4380b"
+      }
+    },
+    "17.0.21.1": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21.1%2B2/OpenJDK17U-jdk_riscv64_linux_hotspot_17.0.21.1_2.tar.gz",
+      "checksums": {
+        "sha256": "b94f85e63372c456202a105068b5f0fec50e26618888c0841d9f1ecb8acd29dd"
+      }
+    },
+    "21.0.2": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.2%2B13/OpenJDK21U-jdk_riscv64_linux_hotspot_21.0.2_13.tar.gz",
+      "checksums": {
+        "sha256": "791a37ddb040e1a02bbfc61abfbc7e7321431a28054c9ac59ba1738fd5320b02"
+      }
+    },
+    "21.0.3": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.3%2B9/OpenJDK21U-jdk_riscv64_linux_hotspot_21.0.3_9.tar.gz",
+      "checksums": {
+        "sha256": "246acb1db3ef69a7e3328fa378513b2e606e64710626ae8dd29decc0e525359b"
+      }
+    },
+    "21.0.4": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.4%2B7/OpenJDK21U-jdk_riscv64_linux_hotspot_21.0.4_7.tar.gz",
+      "checksums": {
+        "sha256": "b04fd7f52d18268a935f1a7144dae802b25db600ec97156ddd46b3100cbd13da"
+      }
+    },
+    "21.0.5": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.5%2B11/OpenJDK21U-jdk_riscv64_linux_hotspot_21.0.5_11.tar.gz",
+      "checksums": {
+        "sha256": "2f1b3e401e36de803398dfb9818861f9f14ca8ae7db650ea0946ab048fefe3b9"
+      }
+    },
+    "21.0.6": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.6%2B7/OpenJDK21U-jdk_riscv64_linux_hotspot_21.0.6_7.tar.gz",
+      "checksums": {
+        "sha256": "203796e4ba2689aa921b5e0cdc9e02984d88622f80fcb9acb05a118b05007be8"
+      }
+    },
+    "21.0.7": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.7%2B6/OpenJDK21U-jdk_riscv64_linux_hotspot_21.0.7_6.tar.gz",
+      "checksums": {
+        "sha256": "d75f33ee7f9e5532bce263db83443ffed7d9bae7ff3ed41e48d137808adfe513"
+      }
+    },
+    "21.0.8": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.8%2B9/OpenJDK21U-jdk_riscv64_linux_hotspot_21.0.8_9.tar.gz",
+      "checksums": {
+        "sha256": "8171d95189e675e297b5cb96c7ac6247ab4e9f48da82b13f491fc46ef5d97836"
+      }
+    },
+    "21.0.9": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.9%2B10/OpenJDK21U-jdk_riscv64_linux_hotspot_21.0.9_10.tar.gz",
+      "checksums": {
+        "sha256": "ac411d52862fe8a4a48a6c3546bebced8f4879cd728746fc4ee4b06151aa9f8b"
+      }
+    },
+    "21.0.10": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.10%2B7/OpenJDK21U-jdk_riscv64_linux_hotspot_21.0.10_7.tar.gz",
+      "checksums": {
+        "sha256": "a57fd486c3c24ed615eb91ef9421ddd38c720e7398df5a161872fb26ad825936"
+      }
+    },
+    "21.0.11": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.11%2B10/OpenJDK21U-jdk_riscv64_linux_hotspot_21.0.11_10.tar.gz",
+      "checksums": {
+        "sha256": "40c6862e6aff63fe9a03856ba0506531b516a17bdb5018464e9006ea7f0f5fe4"
+      }
+    },
+    "21.0.12": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.12%2B8/OpenJDK21U-jdk_riscv64_linux_hotspot_21.0.12_8.tar.gz",
+      "checksums": {
+        "sha256": "86f836b5a94b3354f236b72339d04418fea178c41624637dd94e510f6597c372"
+      }
+    },
+    "21.0.12.1": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.12.1%2B1/OpenJDK21U-jdk_riscv64_linux_hotspot_21.0.12.1_1.tar.gz",
+      "checksums": {
+        "sha256": "e6cac9a9f74a001bd21644461697be1ad0d06c9c69076b51984dc9f3b1bb2478"
+      }
+    },
+    "21.0.13": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13%2B9/OpenJDK21U-jdk_riscv64_linux_hotspot_21.0.13_9.tar.gz",
+      "checksums": {
+        "sha256": "639d712c96899ec84e95394f90e8b4cc6a0ad0154bbec2fe657f8da00b182013"
+      }
+    },
+    "21.0.13.1": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jdk_riscv64_linux_hotspot_21.0.13.1_2.tar.gz",
+      "checksums": {
+        "sha256": "24b41c3ece0ec72b07f95e04f2a150f7b0c645040843d3c32299cdd1e19fcb2d"
+      }
+    },
+    "22.0.0": {
+      "url": "https://github.com/adoptium/temurin22-binaries/releases/download/jdk-22%2B36/OpenJDK22U-jdk_riscv64_linux_hotspot_22_36.tar.gz",
+      "checksums": {
+        "sha256": "a190d6afbf93587f6095b2b41cebc3ab3c05f7d7d07fde8bea8fbed14cbe7d6a"
+      }
+    },
+    "22.0.1": {
+      "url": "https://github.com/adoptium/temurin22-binaries/releases/download/jdk-22.0.1%2B8/OpenJDK22U-jdk_riscv64_linux_hotspot_22.0.1_8.tar.gz",
+      "checksums": {
+        "sha256": "767bbe2b9581272b6ac435b8c62bb1c079041d6ff2a1c39552d4403b4d7170f5"
+      }
+    },
+    "22.0.2": {
+      "url": "https://github.com/adoptium/temurin22-binaries/releases/download/jdk-22.0.2%2B9/OpenJDK22U-jdk_riscv64_linux_hotspot_22.0.2_9.tar.gz",
+      "checksums": {
+        "sha256": "830a0d006c2dae95c0855aa70e193dba637831b491ccd67333322dea31bcf389"
+      }
+    },
+    "23.0.0": {
+      "url": "https://github.com/adoptium/temurin23-binaries/releases/download/jdk-23%2B37/OpenJDK23U-jdk_riscv64_linux_hotspot_23_37.tar.gz",
+      "checksums": {
+        "sha256": "d401699a92469de7bfb72909c1d11019537a0a2c21af01a8dce1831f09ef5165"
+      }
+    },
+    "23.0.1": {
+      "url": "https://github.com/adoptium/temurin23-binaries/releases/download/jdk-23.0.1%2B11/OpenJDK23U-jdk_riscv64_linux_hotspot_23.0.1_11.tar.gz",
+      "checksums": {
+        "sha256": "80d7bab9f9614bdf934c6bc441031bd1fead3aea85f16770123bd8a6bcdc52b6"
+      }
+    },
+    "23.0.2": {
+      "url": "https://github.com/adoptium/temurin23-binaries/releases/download/jdk-23.0.2%2B7/OpenJDK23U-jdk_riscv64_linux_hotspot_23.0.2_7.tar.gz",
+      "checksums": {
+        "sha256": "1e102e1e6653f8810ef6c275b0d38ea7036abd4a8709f0f916b339f65e76bb56"
+      }
+    },
+    "24.0.0": {
+      "url": "https://github.com/adoptium/temurin24-binaries/releases/download/jdk-24%2B36/OpenJDK24U-jdk_riscv64_linux_hotspot_24_36.tar.gz",
+      "checksums": {
+        "sha256": "a1d993ab0b4b80101ec2e2452bdd37735572b734c255576a47c5130eab55f09a"
+      }
+    },
+    "24.0.1": {
+      "url": "https://github.com/adoptium/temurin24-binaries/releases/download/jdk-24.0.1%2B9/OpenJDK24U-jdk_riscv64_linux_hotspot_24.0.1_9.tar.gz",
+      "checksums": {
+        "sha256": "4e953ec63e141b667e02f7179304c6553cbd13ba94b60dcadd8e45c7f309c89d"
+      }
+    },
+    "24.0.2": {
+      "url": "https://github.com/adoptium/temurin24-binaries/releases/download/jdk-24.0.2%2B12/OpenJDK24U-jdk_riscv64_linux_hotspot_24.0.2_12.tar.gz",
+      "checksums": {
+        "sha256": "93fb5af13491b5b05ac378002b8a997614dc0f422870c10d5fadcdfcbcd0b948"
+      }
+    },
+    "25.0.0": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25%2B36/OpenJDK25U-jdk_riscv64_linux_hotspot_25_36.tar.gz",
+      "checksums": {
+        "sha256": "3fc35759502b620f010a9cd2b3da8454f8a49a156ceaebb00de1fd8335682d40"
+      }
+    },
+    "25.0.1": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.1%2B8/OpenJDK25U-jdk_riscv64_linux_hotspot_25.0.1_8.tar.gz",
+      "checksums": {
+        "sha256": "6c11dfbe07ec0eb9e8c23f302dcd57c7e26f3fc7b62e15533c5e6640900e497b"
+      }
+    },
+    "25.0.2": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.2%2B10/OpenJDK25U-jdk_riscv64_linux_hotspot_25.0.2_10.tar.gz",
+      "checksums": {
+        "sha256": "168119e4fba350f4e6b3ca92450a2b90a8502b89a235a04415e9adf9f5d3164e"
+      }
+    },
+    "25.0.3": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.3%2B9/OpenJDK25U-jdk_riscv64_linux_hotspot_25.0.3_9.tar.gz",
+      "checksums": {
+        "sha256": "3b23af7f7dfe82e1dc66509cb825d82d08372f2e7f66ae85a7fdb42a4c84bfcc"
+      }
+    },
+    "25.0.4": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.4%2B7/OpenJDK25U-jdk_riscv64_linux_hotspot_25.0.4_7.tar.gz",
+      "checksums": {
+        "sha256": "c6a70ed1ebe5ff66614f71fa9070e26d5b21587f576a8cb4f818269f4f475191"
+      }
+    },
+    "25.0.4.1": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.4.1%2B1/OpenJDK25U-jdk_riscv64_linux_hotspot_25.0.4.1_1.tar.gz",
+      "checksums": {
+        "sha256": "8dbef2b12ceaecec9b5f00d7f568309b7e3525137777736abfc65900c054ccf9"
+      }
+    },
+    "25.0.5": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5%2B8/OpenJDK25U-jdk_riscv64_linux_hotspot_25.0.5_8.tar.gz",
+      "checksums": {
+        "sha256": "21d9ee84f64d845e7de888f86cc2abe3256c75853a0d5abe7fd42d6526374e90"
+      }
+    },
+    "25.0.5.1": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5.1%2B2/OpenJDK25U-jdk_riscv64_linux_hotspot_25.0.5.1_2.tar.gz",
+      "checksums": {
+        "sha256": "9da409a595a4ff2ea1159b61a3380b9c3926527a9cecf57220fd621b86150cea"
+      }
+    },
+    "26.0.0": {
+      "url": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26%2B35/OpenJDK26U-jdk_riscv64_linux_hotspot_26_35.tar.gz",
+      "checksums": {
+        "sha256": "044cd107152425e189c7094b0f1c566afddf255149c56a7758e300481923fec6"
+      }
+    },
+    "26.0.1": {
+      "url": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26.0.1%2B8/OpenJDK26U-jdk_riscv64_linux_hotspot_26.0.1_8.tar.gz",
+      "checksums": {
+        "sha256": "f1b762d6d86599627983df200f215bc970444a697159ca3fae93208756b44715"
+      }
+    },
+    "26.0.2": {
+      "url": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26.0.2%2B10/OpenJDK26U-jdk_riscv64_linux_hotspot_26.0.2_10.tar.gz",
+      "checksums": {
+        "sha256": "b247d7cb807d6b2be85c7e7bd2ba2c968cf7cbe2533a63689276c03ce51dc8d4"
+      }
+    },
+    "26.0.2.1": {
+      "url": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26.0.2.1%2B1/OpenJDK26U-jdk_riscv64_linux_hotspot_26.0.2.1_1.tar.gz",
+      "checksums": {
+        "sha256": "21812edf2d5f60e4de776d264b88d36863076e5f9e1e47e7ff66f3f939079998"
+      }
+    },
+    "27.0.0": {
+      "url": "https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27%2B35/OpenJDK27U-jdk_riscv64_linux_hotspot_27_35.tar.gz",
+      "checksums": {
+        "sha256": "270d74d7732adbaa7af4e153154126c144e6000bb736fd0985421f75075555aa"
+      }
+    },
+    "27.0.1.0.2": {
+      "url": "https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.0.2%2B1/OpenJDK27U-jdk_riscv64_linux_hotspot_27.0.1.0.2_1.tar.gz",
+      "checksums": {
+        "sha256": "e788df9ad7db79a2356539a170d09340d0fc354412ce23881eef6c6339928ce2"
+      }
+    },
+    "27.0.1.1": {
+      "url": "https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.1%2B4/OpenJDK27U-jdk_riscv64_linux_hotspot_27.0.1.1_4.tar.gz",
+      "checksums": {
+        "sha256": "8d03b2a87e5a9acf19b84d45d1195064656bbb17c5381a060d8d0ba7a3f409ed"
+      }
+    }
+  },
+  "adoptium-debugimage": {
+    "17.0.11": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.11%2B9/OpenJDK17U-debugimage_riscv64_linux_hotspot_17.0.11_9.tar.gz",
+      "checksums": {
+        "sha256": "efbd87795fb77a93bd552e7948309946ce95ce8c7f3033e6d1e06a690691a162"
+      }
+    },
+    "17.0.12": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.12%2B7/OpenJDK17U-debugimage_riscv64_linux_hotspot_17.0.12_7.tar.gz",
+      "checksums": {
+        "sha256": "0a3e785b8d1519a899879dc56ab1803a88c23f67999ea6f5766da0a086ff0c7a"
+      }
+    },
+    "17.0.13": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.13%2B11/OpenJDK17U-debugimage_riscv64_linux_hotspot_17.0.13_11.tar.gz",
+      "checksums": {
+        "sha256": "f0bda1b57c3f16be67581ef34100f7f381513cd8ae8598d32041275da822760f"
+      }
+    },
+    "17.0.14": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.14%2B7/OpenJDK17U-debugimage_riscv64_linux_hotspot_17.0.14_7.tar.gz",
+      "checksums": {
+        "sha256": "c8ed7d7da492d5865aff91009c7b08448a167af761535acbff313b6a7ab14897"
+      }
+    },
+    "17.0.15": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.15%2B6/OpenJDK17U-debugimage_riscv64_linux_hotspot_17.0.15_6.tar.gz",
+      "checksums": {
+        "sha256": "d48a579c1ff5bf80cef5cc9499cc0b4ed61b32527c748116ade530f073876fce"
+      }
+    },
+    "17.0.16": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.16%2B8/OpenJDK17U-debugimage_riscv64_linux_hotspot_17.0.16_8.tar.gz",
+      "checksums": {
+        "sha256": "4da6cabe2c5370ce22042c7a00d4c659922f54f191a4916872ce7c760793fbc8"
+      }
+    },
+    "17.0.17": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.17%2B10/OpenJDK17U-debugimage_riscv64_linux_hotspot_17.0.17_10.tar.gz",
+      "checksums": {
+        "sha256": "be4468ce4fc9791bd880c5c6d927a11640abd9c2c1cea536fc761821ad8b9522"
+      }
+    },
+    "17.0.18": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.18%2B8/OpenJDK17U-debugimage_riscv64_linux_hotspot_17.0.18_8.tar.gz",
+      "checksums": {
+        "sha256": "d99a4d87a0087bf02e177925a623529d4ab4867722354561179a694d12a59fc6"
+      }
+    },
+    "17.0.19": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.19%2B10/OpenJDK17U-debugimage_riscv64_linux_hotspot_17.0.19_10.tar.gz",
+      "checksums": {
+        "sha256": "ed6eeb5fa4d1028160869a7fcf2532e491142edbeb00dcc15d072abef02205f8"
+      }
+    },
+    "17.0.20": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.20%2B8/OpenJDK17U-debugimage_riscv64_linux_hotspot_17.0.20_8.tar.gz",
+      "checksums": {
+        "sha256": "6210e82d15fbabdc7cdb6671734b6ce3594849d846a1c75c9508e83dd4cc0ff3"
+      }
+    },
+    "17.0.20.1": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.20.1%2B1/OpenJDK17U-debugimage_riscv64_linux_hotspot_17.0.20.1_1.tar.gz",
+      "checksums": {
+        "sha256": "92d73ebc1da42b5c5c07b0718e8b5f6bc8a11e189b114817a83579dd661d10ed"
+      }
+    },
+    "17.0.21": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21%2B9/OpenJDK17U-debugimage_riscv64_linux_hotspot_17.0.21_9.tar.gz",
+      "checksums": {
+        "sha256": "7e8a7bb72327ffbb28bcffe60f5513b392e78433fbef58ed0b866b8e137098d2"
+      }
+    },
+    "17.0.21.1": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21.1%2B2/OpenJDK17U-debugimage_riscv64_linux_hotspot_17.0.21.1_2.tar.gz",
+      "checksums": {
+        "sha256": "51db010691120332c6a25be3fa4ec886122904e07d6d9763154ba907b324256b"
+      }
+    },
+    "21.0.2": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.2%2B13/OpenJDK21U-debugimage_riscv64_linux_hotspot_21.0.2_13.tar.gz",
+      "checksums": {
+        "sha256": "aa8769187a96de440e9d31bb55a2bcd4e71595c120ac73d0e0230d6b2affdfbf"
+      }
+    },
+    "21.0.3": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.3%2B9/OpenJDK21U-debugimage_riscv64_linux_hotspot_21.0.3_9.tar.gz",
+      "checksums": {
+        "sha256": "b0becb8922ac27946f6e2c3e11642b039c28c8cfaa07381ea4e96939508e1cc3"
+      }
+    },
+    "21.0.4": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.4%2B7/OpenJDK21U-debugimage_riscv64_linux_hotspot_21.0.4_7.tar.gz",
+      "checksums": {
+        "sha256": "17e7de670d2c5ee1fad7a5eebe7e455eaa0f21ec9ab2a8a3cee4e3ea070c1728"
+      }
+    },
+    "21.0.5": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.5%2B11/OpenJDK21U-debugimage_riscv64_linux_hotspot_21.0.5_11.tar.gz",
+      "checksums": {
+        "sha256": "c63c63da28f1db92f31396458f000cab5566b376f5ac6b5ec5993c69247f0c1d"
+      }
+    },
+    "21.0.6": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.6%2B7/OpenJDK21U-debugimage_riscv64_linux_hotspot_21.0.6_7.tar.gz",
+      "checksums": {
+        "sha256": "ef9e97bcd9cb8b9537d888affcc0f660191e02b3f5e476b19b3bfddb3d480a8b"
+      }
+    },
+    "21.0.7": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.7%2B6/OpenJDK21U-debugimage_riscv64_linux_hotspot_21.0.7_6.tar.gz",
+      "checksums": {
+        "sha256": "79af4edec4f2d614ebbf66de57dba9c30a501b65a64c24237aaeb28aee9a11a6"
+      }
+    },
+    "21.0.8": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.8%2B9/OpenJDK21U-debugimage_riscv64_linux_hotspot_21.0.8_9.tar.gz",
+      "checksums": {
+        "sha256": "fdcb4dd50eeae8acb5501a2b7701a397b8fdbd6e5fec59e76217ecc94de173f6"
+      }
+    },
+    "21.0.9": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.9%2B10/OpenJDK21U-debugimage_riscv64_linux_hotspot_21.0.9_10.tar.gz",
+      "checksums": {
+        "sha256": "1a4913a3015f689721c870dbd99bcd6be38e9db7d3bc25fb3b505ef14893138a"
+      }
+    },
+    "21.0.10": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.10%2B7/OpenJDK21U-debugimage_riscv64_linux_hotspot_21.0.10_7.tar.gz",
+      "checksums": {
+        "sha256": "912ff780e18f0af95f8bbf4e94c445d78a121ff9ed86476d682341d6a28b8845"
+      }
+    },
+    "21.0.11": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.11%2B10/OpenJDK21U-debugimage_riscv64_linux_hotspot_21.0.11_10.tar.gz",
+      "checksums": {
+        "sha256": "eefbf2666ab157c6fd20737ce31edd670922ae97f619813dc2e431706467666f"
+      }
+    },
+    "21.0.12": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.12%2B8/OpenJDK21U-debugimage_riscv64_linux_hotspot_21.0.12_8.tar.gz",
+      "checksums": {
+        "sha256": "bed455f72243293b65611d58a0ce4417a5d2ce4693334921cf48cb25d992c724"
+      }
+    },
+    "21.0.12.1": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.12.1%2B1/OpenJDK21U-debugimage_riscv64_linux_hotspot_21.0.12.1_1.tar.gz",
+      "checksums": {
+        "sha256": "3cee94645b0eb76fa0ed8c5634983340398b9cc6c506ddde0290e59e07288052"
+      }
+    },
+    "21.0.13": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13%2B9/OpenJDK21U-debugimage_riscv64_linux_hotspot_21.0.13_9.tar.gz",
+      "checksums": {
+        "sha256": "e78ec92771d8202ff35350bed958162fa4fc78994fcda2397fb0353e68b33aa8"
+      }
+    },
+    "21.0.13.1": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-debugimage_riscv64_linux_hotspot_21.0.13.1_2.tar.gz",
+      "checksums": {
+        "sha256": "5e71a95a47ec88253ff93d4b30865de98b6f93f403f5abf21e6e00e3a789017e"
+      }
+    },
+    "22.0.0": {
+      "url": "https://github.com/adoptium/temurin22-binaries/releases/download/jdk-22%2B36/OpenJDK22U-debugimage_riscv64_linux_hotspot_22_36.tar.gz",
+      "checksums": {
+        "sha256": "cd4178cfacc79cd7b43b5263317ec0184e775f63ab44a49a52a081d0de590c30"
+      }
+    },
+    "22.0.1": {
+      "url": "https://github.com/adoptium/temurin22-binaries/releases/download/jdk-22.0.1%2B8/OpenJDK22U-debugimage_riscv64_linux_hotspot_22.0.1_8.tar.gz",
+      "checksums": {
+        "sha256": "7958cfa073df2c2242d688210f0121f3facf53c42a558c445f62c04f24df1417"
+      }
+    },
+    "22.0.2": {
+      "url": "https://github.com/adoptium/temurin22-binaries/releases/download/jdk-22.0.2%2B9/OpenJDK22U-debugimage_riscv64_linux_hotspot_22.0.2_9.tar.gz",
+      "checksums": {
+        "sha256": "d5ee98dca8a52d4228a3dd725f6df782ecd45ab9caf2e1313b0c0a4a8253cd62"
+      }
+    },
+    "23.0.0": {
+      "url": "https://github.com/adoptium/temurin23-binaries/releases/download/jdk-23%2B37/OpenJDK23U-debugimage_riscv64_linux_hotspot_23_37.tar.gz",
+      "checksums": {
+        "sha256": "55a6bfa8ecf95c3346fe7ed9e68b13996e5aef3ca7c9306e91ff416b864ee319"
+      }
+    },
+    "23.0.1": {
+      "url": "https://github.com/adoptium/temurin23-binaries/releases/download/jdk-23.0.1%2B11/OpenJDK23U-debugimage_riscv64_linux_hotspot_23.0.1_11.tar.gz",
+      "checksums": {
+        "sha256": "638cd35cacf218c3af45d85f013b10768e355a0055f1436c92f06b465c8c41e5"
+      }
+    },
+    "23.0.2": {
+      "url": "https://github.com/adoptium/temurin23-binaries/releases/download/jdk-23.0.2%2B7/OpenJDK23U-debugimage_riscv64_linux_hotspot_23.0.2_7.tar.gz",
+      "checksums": {
+        "sha256": "03ad22460ac265103b245d30d5ab7cbaa0c7a325d81fdefb4c4345da1a94badb"
+      }
+    },
+    "24.0.0": {
+      "url": "https://github.com/adoptium/temurin24-binaries/releases/download/jdk-24%2B36/OpenJDK24U-debugimage_riscv64_linux_hotspot_24_36.tar.gz",
+      "checksums": {
+        "sha256": "69cf9b2a914c8ba2ef2cc6fdef8b6bf01d786bc78c3d2ccd7b62baf1951b320a"
+      }
+    },
+    "24.0.1": {
+      "url": "https://github.com/adoptium/temurin24-binaries/releases/download/jdk-24.0.1%2B9/OpenJDK24U-debugimage_riscv64_linux_hotspot_24.0.1_9.tar.gz",
+      "checksums": {
+        "sha256": "9a25cdbf81ab9d3f347554ce706e9e8959b85df5c7728bb61c0be6a877ed9e97"
+      }
+    },
+    "24.0.2": {
+      "url": "https://github.com/adoptium/temurin24-binaries/releases/download/jdk-24.0.2%2B12/OpenJDK24U-debugimage_riscv64_linux_hotspot_24.0.2_12.tar.gz",
+      "checksums": {
+        "sha256": "876beaa1c1e8cece395ec8e2b699eda6ad9410f9cd0ed0594739eebe44f7b745"
+      }
+    },
+    "25.0.0": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25%2B36/OpenJDK25U-debugimage_riscv64_linux_hotspot_25_36.tar.gz",
+      "checksums": {
+        "sha256": "06f3fe4c549faa39c40d30e4cd2e7265a6ec9391fee6b79c762407760a0b0008"
+      }
+    },
+    "25.0.1": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.1%2B8/OpenJDK25U-debugimage_riscv64_linux_hotspot_25.0.1_8.tar.gz",
+      "checksums": {
+        "sha256": "7f317183b5e47289e5ffed32cd4180642b8a0124e760d3d259f9c3475f0d6414"
+      }
+    },
+    "25.0.2": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.2%2B10/OpenJDK25U-debugimage_riscv64_linux_hotspot_25.0.2_10.tar.gz",
+      "checksums": {
+        "sha256": "8ecf797b0a3f70190cabdff7145f513c7cdfef2fe806049d1597e1e75b8fd473"
+      }
+    },
+    "25.0.3": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.3%2B9/OpenJDK25U-debugimage_riscv64_linux_hotspot_25.0.3_9.tar.gz",
+      "checksums": {
+        "sha256": "0bb4fe6385057b4dc07ff9a037b017d0ef388f05fb07a0f2509b7a7a9addb457"
+      }
+    },
+    "25.0.4": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.4%2B7/OpenJDK25U-debugimage_riscv64_linux_hotspot_25.0.4_7.tar.gz",
+      "checksums": {
+        "sha256": "dd66d460fcec69efe2f52bc325ef17a6f4f0e632e4e0165e9fb811dfc95db714"
+      }
+    },
+    "25.0.4.1": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.4.1%2B1/OpenJDK25U-debugimage_riscv64_linux_hotspot_25.0.4.1_1.tar.gz",
+      "checksums": {
+        "sha256": "3767812ca6634c5c48013c92d311634b2ef41561a55d79d21db3665c1226ec14"
+      }
+    },
+    "25.0.5": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5%2B8/OpenJDK25U-debugimage_riscv64_linux_hotspot_25.0.5_8.tar.gz",
+      "checksums": {
+        "sha256": "495734a7bd47272602190b839188b7b1815a5e9375f7e9bb2c73b8f4cb15686b"
+      }
+    },
+    "25.0.5.1": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5.1%2B2/OpenJDK25U-debugimage_riscv64_linux_hotspot_25.0.5.1_2.tar.gz",
+      "checksums": {
+        "sha256": "c14e2e6ca03dc83d1fb954c39cf7f1b4be5a90aec8ba458f39ded6986796946a"
+      }
+    },
+    "26.0.0": {
+      "url": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26%2B35/OpenJDK26U-debugimage_riscv64_linux_hotspot_26_35.tar.gz",
+      "checksums": {
+        "sha256": "d9c054af893cef21af13e6b510aabf664d67806d083bd876e22361e84d37f450"
+      }
+    },
+    "26.0.1": {
+      "url": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26.0.1%2B8/OpenJDK26U-debugimage_riscv64_linux_hotspot_26.0.1_8.tar.gz",
+      "checksums": {
+        "sha256": "351f19fc1c6989760f52d5c41e0277761d71aa7c3655b62c3cf8ac576ac55443"
+      }
+    },
+    "26.0.2": {
+      "url": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26.0.2%2B10/OpenJDK26U-debugimage_riscv64_linux_hotspot_26.0.2_10.tar.gz",
+      "checksums": {
+        "sha256": "76b1371f3ab1395a9c3bf544bb3b5de38929dc517e9a8a378d8180b817e76bc6"
+      }
+    },
+    "26.0.2.1": {
+      "url": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26.0.2.1%2B1/OpenJDK26U-debugimage_riscv64_linux_hotspot_26.0.2.1_1.tar.gz",
+      "checksums": {
+        "sha256": "d341d840309ba43da374ea172779b9010f4a19998b083175974f6bc9ac57b84d"
+      }
+    },
+    "27.0.0": {
+      "url": "https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27%2B35/OpenJDK27U-debugimage_riscv64_linux_hotspot_27_35.tar.gz",
+      "checksums": {
+        "sha256": "1bfa1c2d69acf037d0a273e98bd9563fd4f4f4cf9c8ef86f87cffa2b86bfc673"
+      }
+    },
+    "27.0.1.0.2": {
+      "url": "https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.0.2%2B1/OpenJDK27U-debugimage_riscv64_linux_hotspot_27.0.1.0.2_1.tar.gz",
+      "checksums": {
+        "sha256": "c45c739b6384fa273e4966f7a8b49d18414e9611c92708f861508aa5816245ae"
+      }
+    },
+    "27.0.1.1": {
+      "url": "https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.1%2B4/OpenJDK27U-debugimage_riscv64_linux_hotspot_27.0.1.1_4.tar.gz",
+      "checksums": {
+        "sha256": "308f3dd39e40ccf56393ed43971a456f70676c8ef2678fa6326a648c40afb3ca"
+      }
+    }
+  },
+  "adoptium-jre": {
+    "17.0.11": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.11%2B9/OpenJDK17U-jre_riscv64_linux_hotspot_17.0.11_9.tar.gz",
+      "checksums": {
+        "sha256": "e814bfe176ee1d1dc8054571070a0f98fc6a87477382d84df7c6bed27622f97e"
+      }
+    },
+    "17.0.12": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.12%2B7/OpenJDK17U-jre_riscv64_linux_hotspot_17.0.12_7.tar.gz",
+      "checksums": {
+        "sha256": "2d1ed42918305a1a0754a6e1e9294c7d4d7fda4bff6dba7bc5682037d860dbc9"
+      }
+    },
+    "17.0.13": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.13%2B11/OpenJDK17U-jre_riscv64_linux_hotspot_17.0.13_11.tar.gz",
+      "checksums": {
+        "sha256": "f6f3e71e5452b764aad47e6ffa4f0b26fcfe69bd9eb07fbd468343f9dd5f17b5"
+      }
+    },
+    "17.0.14": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.14%2B7/OpenJDK17U-jre_riscv64_linux_hotspot_17.0.14_7.tar.gz",
+      "checksums": {
+        "sha256": "2f77e44aa9fec9cf35b0b1fd492055e7fec0a3ea4d4338def6b42bd46d485e02"
+      }
+    },
+    "17.0.15": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.15%2B6/OpenJDK17U-jre_riscv64_linux_hotspot_17.0.15_6.tar.gz",
+      "checksums": {
+        "sha256": "392d179be0f9fde0b74aeb1f308be8324c2aa8c970a5c5ea456993fcbb7aa798"
+      }
+    },
+    "17.0.16": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.16%2B8/OpenJDK17U-jre_riscv64_linux_hotspot_17.0.16_8.tar.gz",
+      "checksums": {
+        "sha256": "f79ef9103ca89faae1d46794cd719b3a8d73079f63df977c92307b7ff9c3d726"
+      }
+    },
+    "17.0.17": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.17%2B10/OpenJDK17U-jre_riscv64_linux_hotspot_17.0.17_10.tar.gz",
+      "checksums": {
+        "sha256": "2876b04be597a748d5daaa5e1e73a32e9e84cb1b98c1760ff79fb3a53e032de7"
+      }
+    },
+    "17.0.18": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.18%2B8/OpenJDK17U-jre_riscv64_linux_hotspot_17.0.18_8.tar.gz",
+      "checksums": {
+        "sha256": "2c12bc1a94c04702935f61f5d15e4950c1ae3f02936931fcc15affc3d22f5d48"
+      }
+    },
+    "17.0.19": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.19%2B10/OpenJDK17U-jre_riscv64_linux_hotspot_17.0.19_10.tar.gz",
+      "checksums": {
+        "sha256": "08c8c193fc2e8e6eb4450d3ddcefa78889eef338b2bbc0b30e5a6d586fc6d646"
+      }
+    },
+    "17.0.20": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.20%2B8/OpenJDK17U-jre_riscv64_linux_hotspot_17.0.20_8.tar.gz",
+      "checksums": {
+        "sha256": "9c018e609c1f851018f053bb634e14473e8c0b6532aae400a105aa4d52c84d42"
+      }
+    },
+    "17.0.20.1": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.20.1%2B1/OpenJDK17U-jre_riscv64_linux_hotspot_17.0.20.1_1.tar.gz",
+      "checksums": {
+        "sha256": "79c40c11fbad2b6771d08b9d4a7328bedfe49660b711930d3fe6529e5f28f99f"
+      }
+    },
+    "17.0.21": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21%2B9/OpenJDK17U-jre_riscv64_linux_hotspot_17.0.21_9.tar.gz",
+      "checksums": {
+        "sha256": "106afdb1779c2187312717f76d116b6920b96bf8acf8c4b9055655cd7d01415a"
+      }
+    },
+    "17.0.21.1": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21.1%2B2/OpenJDK17U-jre_riscv64_linux_hotspot_17.0.21.1_2.tar.gz",
+      "checksums": {
+        "sha256": "60be47f13856b513ae19e546225ef6a5d869dc1e0efc67b60e7eb929033a418e"
+      }
+    },
+    "21.0.2": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.2%2B13/OpenJDK21U-jre_riscv64_linux_hotspot_21.0.2_13.tar.gz",
+      "checksums": {
+        "sha256": "efdeca282553229aa20d909ab9f5fb14eee52b56067a5598e6c649ef5f99a63d"
+      }
+    },
+    "21.0.3": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.3%2B9/OpenJDK21U-jre_riscv64_linux_hotspot_21.0.3_9.tar.gz",
+      "checksums": {
+        "sha256": "83cae236bf823b6d6525a255f1e4ebd7bdb2e40e3778d1eb4d34b43478a680f9"
+      }
+    },
+    "21.0.4": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.4%2B7/OpenJDK21U-jre_riscv64_linux_hotspot_21.0.4_7.tar.gz",
+      "checksums": {
+        "sha256": "bf814344429f53d11f8aace14d326e2580ea6e66dd81b109c79160bd41735237"
+      }
+    },
+    "21.0.5": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.5%2B11/OpenJDK21U-jre_riscv64_linux_hotspot_21.0.5_11.tar.gz",
+      "checksums": {
+        "sha256": "c6fe71bb6ce61366242073e3904c4f51613252a885d54be81c65d3fadd2c5b7c"
+      }
+    },
+    "21.0.6": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.6%2B7/OpenJDK21U-jre_riscv64_linux_hotspot_21.0.6_7.tar.gz",
+      "checksums": {
+        "sha256": "a8d219a4a97f9c53ba88cb8927910005d4f3d08a87ab1bdebff921ef41afa93d"
+      }
+    },
+    "21.0.7": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.7%2B6/OpenJDK21U-jre_riscv64_linux_hotspot_21.0.7_6.tar.gz",
+      "checksums": {
+        "sha256": "8fd14594d0ad8576ba9b698fd10df4a297c548cfdc81cfbe52ac660aeaf5e2b2"
+      }
+    },
+    "21.0.8": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.8%2B9/OpenJDK21U-jre_riscv64_linux_hotspot_21.0.8_9.tar.gz",
+      "checksums": {
+        "sha256": "1c87410971cd7c3cd175bfe81cfecbe83462a64291caf1055cdcc0feb56e907d"
+      }
+    },
+    "21.0.9": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.9%2B10/OpenJDK21U-jre_riscv64_linux_hotspot_21.0.9_10.tar.gz",
+      "checksums": {
+        "sha256": "bf821d8240e5d660f0c7e1ffa4f62e4b2dbf72c3d2245d9371160f61389b5fa4"
+      }
+    },
+    "21.0.10": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.10%2B7/OpenJDK21U-jre_riscv64_linux_hotspot_21.0.10_7.tar.gz",
+      "checksums": {
+        "sha256": "02cf763836c14bad4d689eb3b4efd691657de753dba07193cd1fb8691c8fe7b8"
+      }
+    },
+    "21.0.11": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.11%2B10/OpenJDK21U-jre_riscv64_linux_hotspot_21.0.11_10.tar.gz",
+      "checksums": {
+        "sha256": "f3d8843c5a1b77ded3353e0df85d803d84b9faa5ece20673564e7c47fc4591d9"
+      }
+    },
+    "21.0.12": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.12%2B8/OpenJDK21U-jre_riscv64_linux_hotspot_21.0.12_8.tar.gz",
+      "checksums": {
+        "sha256": "e1fabd17fd266409221323a754b0a5467a0bdc118b06302646f7b795cd49d95a"
+      }
+    },
+    "21.0.12.1": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.12.1%2B1/OpenJDK21U-jre_riscv64_linux_hotspot_21.0.12.1_1.tar.gz",
+      "checksums": {
+        "sha256": "7b0731083e1f298d2216b266bfbb2ea600482cc025362af4129aaed758afc611"
+      }
+    },
+    "21.0.13": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13%2B9/OpenJDK21U-jre_riscv64_linux_hotspot_21.0.13_9.tar.gz",
+      "checksums": {
+        "sha256": "40c66736338abeb8b633d50036e5f83e3a3f55654723f31589fa09c081eec118"
+      }
+    },
+    "21.0.13.1": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jre_riscv64_linux_hotspot_21.0.13.1_2.tar.gz",
+      "checksums": {
+        "sha256": "bc5acf3fb17a177e808cddad7c0b33613425fc0e5bf737212ab5de2a09283a80"
+      }
+    },
+    "22.0.0": {
+      "url": "https://github.com/adoptium/temurin22-binaries/releases/download/jdk-22%2B36/OpenJDK22U-jre_riscv64_linux_hotspot_22_36.tar.gz",
+      "checksums": {
+        "sha256": "a41a16ef998fa986fabe27588a435649eb7656a2235d546b5c8eb06938fb7a90"
+      }
+    },
+    "22.0.1": {
+      "url": "https://github.com/adoptium/temurin22-binaries/releases/download/jdk-22.0.1%2B8/OpenJDK22U-jre_riscv64_linux_hotspot_22.0.1_8.tar.gz",
+      "checksums": {
+        "sha256": "15193b64eac9a5ade9fc7d20fe90b9769887c0195afb20442d2a6adeb07c140f"
+      }
+    },
+    "22.0.2": {
+      "url": "https://github.com/adoptium/temurin22-binaries/releases/download/jdk-22.0.2%2B9/OpenJDK22U-jre_riscv64_linux_hotspot_22.0.2_9.tar.gz",
+      "checksums": {
+        "sha256": "81aacc0ae75e65846e6207edf41b8c5927673eba5588eebc5ba8076ca9a6041c"
+      }
+    },
+    "23.0.0": {
+      "url": "https://github.com/adoptium/temurin23-binaries/releases/download/jdk-23%2B37/OpenJDK23U-jre_riscv64_linux_hotspot_23_37.tar.gz",
+      "checksums": {
+        "sha256": "ca32d942ef5357fb948604cd8aea5c597130cf7fdf6ddee267b4aa99406ee471"
+      }
+    },
+    "23.0.1": {
+      "url": "https://github.com/adoptium/temurin23-binaries/releases/download/jdk-23.0.1%2B11/OpenJDK23U-jre_riscv64_linux_hotspot_23.0.1_11.tar.gz",
+      "checksums": {
+        "sha256": "cf65a926c2d7cbdbaa63242a8d20ce747335e7260eaaabd7bb52d51c099fda9a"
+      }
+    },
+    "23.0.2": {
+      "url": "https://github.com/adoptium/temurin23-binaries/releases/download/jdk-23.0.2%2B7/OpenJDK23U-jre_riscv64_linux_hotspot_23.0.2_7.tar.gz",
+      "checksums": {
+        "sha256": "c2c8f8add6af6518cfc565ec0a7410e031301b91f2d8bd594303d7f04680da4e"
+      }
+    },
+    "24.0.0": {
+      "url": "https://github.com/adoptium/temurin24-binaries/releases/download/jdk-24%2B36/OpenJDK24U-jre_riscv64_linux_hotspot_24_36.tar.gz",
+      "checksums": {
+        "sha256": "3a670b2116cfc7e806ebccf6ad3b5601936581afc666587653c47e642c0acf19"
+      }
+    },
+    "24.0.1": {
+      "url": "https://github.com/adoptium/temurin24-binaries/releases/download/jdk-24.0.1%2B9/OpenJDK24U-jre_riscv64_linux_hotspot_24.0.1_9.tar.gz",
+      "checksums": {
+        "sha256": "f61ecea7d2b74036b51ba5f173137344ea3909c92eebe75a1f2b0ecec2037fa0"
+      }
+    },
+    "24.0.2": {
+      "url": "https://github.com/adoptium/temurin24-binaries/releases/download/jdk-24.0.2%2B12/OpenJDK24U-jre_riscv64_linux_hotspot_24.0.2_12.tar.gz",
+      "checksums": {
+        "sha256": "4a1177077bc5937ec93cfaaff60fd212a8591af241827869c73f87949a1268e9"
+      }
+    },
+    "25.0.0": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25%2B36/OpenJDK25U-jre_riscv64_linux_hotspot_25_36.tar.gz",
+      "checksums": {
+        "sha256": "3ec1d5906104fb273821a5865235b673fcd2b55674c5aee68d15b429fdc7837c"
+      }
+    },
+    "25.0.1": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.1%2B8/OpenJDK25U-jre_riscv64_linux_hotspot_25.0.1_8.tar.gz",
+      "checksums": {
+        "sha256": "31af8beb1071d499bf4d55d4709aef49055e854c3f6b505d01296f947fde3b8f"
+      }
+    },
+    "25.0.2": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.2%2B10/OpenJDK25U-jre_riscv64_linux_hotspot_25.0.2_10.tar.gz",
+      "checksums": {
+        "sha256": "0be0aa0a9578d229c2de2e9e05741d1c0726185a2017f8ce2249989f79dc9562"
+      }
+    },
+    "25.0.3": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.3%2B9/OpenJDK25U-jre_riscv64_linux_hotspot_25.0.3_9.tar.gz",
+      "checksums": {
+        "sha256": "8325460857162b85050622962cee64cbc441ca9baf07f93a7535fd3f9962ca33"
+      }
+    },
+    "25.0.4": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.4%2B7/OpenJDK25U-jre_riscv64_linux_hotspot_25.0.4_7.tar.gz",
+      "checksums": {
+        "sha256": "ee3e62f50e2bdd5b65f9f8937b33d862846d0245bc1be0dd8e3a99ea10fce32a"
+      }
+    },
+    "25.0.4.1": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.4.1%2B1/OpenJDK25U-jre_riscv64_linux_hotspot_25.0.4.1_1.tar.gz",
+      "checksums": {
+        "sha256": "dcf12c8c5e0b49bbae7978f42ca6671e10671db7509f406a0f0e65e3b3dc65a9"
+      }
+    },
+    "25.0.5": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5%2B8/OpenJDK25U-jre_riscv64_linux_hotspot_25.0.5_8.tar.gz",
+      "checksums": {
+        "sha256": "224c72d235b0b9ae49e642ae75ade8d8ed69ff693b9ae2fa7cef8e0e48760289"
+      }
+    },
+    "25.0.5.1": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5.1%2B2/OpenJDK25U-jre_riscv64_linux_hotspot_25.0.5.1_2.tar.gz",
+      "checksums": {
+        "sha256": "0748da253ca1ed7a936d7149a553809217ae6e32f863047a258beb8bd44a4b70"
+      }
+    },
+    "26.0.0": {
+      "url": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26%2B35/OpenJDK26U-jre_riscv64_linux_hotspot_26_35.tar.gz",
+      "checksums": {
+        "sha256": "6b53b35f4995c1fe200e4ebd711393d8bcab18f948fcbbf4e0590b1825775630"
+      }
+    },
+    "26.0.1": {
+      "url": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26.0.1%2B8/OpenJDK26U-jre_riscv64_linux_hotspot_26.0.1_8.tar.gz",
+      "checksums": {
+        "sha256": "277d00ea87cf0ec0ede6736007b2fb44432fac754613df4649e61f385beb55f0"
+      }
+    },
+    "26.0.2": {
+      "url": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26.0.2%2B10/OpenJDK26U-jre_riscv64_linux_hotspot_26.0.2_10.tar.gz",
+      "checksums": {
+        "sha256": "781e70f2ae6c82a99d09cd2beeed55fc9f87f9ec998c12fc1bee7378c01d3fbe"
+      }
+    },
+    "26.0.2.1": {
+      "url": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26.0.2.1%2B1/OpenJDK26U-jre_riscv64_linux_hotspot_26.0.2.1_1.tar.gz",
+      "checksums": {
+        "sha256": "b3776588fe31947ea9234882203813187cf1b0449a4a98648bbacd6789c92f7f"
+      }
+    },
+    "27.0.0": {
+      "url": "https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27%2B35/OpenJDK27U-jre_riscv64_linux_hotspot_27_35.tar.gz",
+      "checksums": {
+        "sha256": "e3fda3a63acd66f70995b09016734f5f9b61d140f1c08207d2bd4195ef9b7267"
+      }
+    },
+    "27.0.1.0.2": {
+      "url": "https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.0.2%2B1/OpenJDK27U-jre_riscv64_linux_hotspot_27.0.1.0.2_1.tar.gz",
+      "checksums": {
+        "sha256": "1455db032a7eb3f004d6fa7bc95b8f6e4f4aeda4213ee5d4456b4a2b2bdf629d"
+      }
+    },
+    "27.0.1.1": {
+      "url": "https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.1%2B4/OpenJDK27U-jre_riscv64_linux_hotspot_27.0.1.1_4.tar.gz",
+      "checksums": {
+        "sha256": "0c5abe370f23c1899afc9d87c18fa5231282380b335ae1ac5125be23b9221b32"
+      }
+    }
+  },
+  "adoptium-testimage": {
+    "17.0.11": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.11%2B9/OpenJDK17U-testimage_riscv64_linux_hotspot_17.0.11_9.tar.gz",
+      "checksums": {
+        "sha256": "a6a3a9778233850ac352b493e5a8511d5cf8a83007d9cf8f6dbebb540c921af3"
+      }
+    },
+    "17.0.12": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.12%2B7/OpenJDK17U-testimage_riscv64_linux_hotspot_17.0.12_7.tar.gz",
+      "checksums": {
+        "sha256": "adf826582a6a2c76a6a79f5a99f26a494f6a72f19723fc2429b93055373a2dea"
+      }
+    },
+    "17.0.13": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.13%2B11/OpenJDK17U-testimage_riscv64_linux_hotspot_17.0.13_11.tar.gz",
+      "checksums": {
+        "sha256": "c3fb01c87a5fcd959606478c478f50524c9f5ca0f02a35a8349d459f5a559deb"
+      }
+    },
+    "17.0.14": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.14%2B7/OpenJDK17U-testimage_riscv64_linux_hotspot_17.0.14_7.tar.gz",
+      "checksums": {
+        "sha256": "35578423eb4fb786c2d6e190d5e661d1b712b60fda647091c575413e24f73553"
+      }
+    },
+    "17.0.15": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.15%2B6/OpenJDK17U-testimage_riscv64_linux_hotspot_17.0.15_6.tar.gz",
+      "checksums": {
+        "sha256": "b0a1b960144429587d0e0ba79d971f7563640d381551129c5fac1c02f474d94a"
+      }
+    },
+    "17.0.16": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.16%2B8/OpenJDK17U-testimage_riscv64_linux_hotspot_17.0.16_8.tar.gz",
+      "checksums": {
+        "sha256": "91eb6b753ef40ad18b0451488ab923947eaa077b2e3fc263b8f7c8fe27858859"
+      }
+    },
+    "17.0.17": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.17%2B10/OpenJDK17U-testimage_riscv64_linux_hotspot_17.0.17_10.tar.gz",
+      "checksums": {
+        "sha256": "bcbb2997c8d16002969e441a3591d81ea4b368bebead1175305254f11adef30d"
+      }
+    },
+    "17.0.18": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.18%2B8/OpenJDK17U-testimage_riscv64_linux_hotspot_17.0.18_8.tar.gz",
+      "checksums": {
+        "sha256": "2d47890d3a3f36ae99fdde9f81934a554929d4f70678f721479dc42101b56d38"
+      }
+    },
+    "17.0.19": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.19%2B10/OpenJDK17U-testimage_riscv64_linux_hotspot_17.0.19_10.tar.gz",
+      "checksums": {
+        "sha256": "d5a81feb40ca7e6db5998a4fa66dac68e2b571d08b653a48ee7119b43def0395"
+      }
+    },
+    "17.0.20": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.20%2B8/OpenJDK17U-testimage_riscv64_linux_hotspot_17.0.20_8.tar.gz",
+      "checksums": {
+        "sha256": "d0684ad186a0b577f1da1666e02e4700122a85648fab5d7d3775643b2b06e868"
+      }
+    },
+    "17.0.20.1": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.20.1%2B1/OpenJDK17U-testimage_riscv64_linux_hotspot_17.0.20.1_1.tar.gz",
+      "checksums": {
+        "sha256": "95135835bc605aacbb2dc721a70feb74652b3009d0d48ddf647bb5c10c64b35c"
+      }
+    },
+    "17.0.21": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21%2B9/OpenJDK17U-testimage_riscv64_linux_hotspot_17.0.21_9.tar.gz",
+      "checksums": {
+        "sha256": "d51b596b9f8f461f198ed9a5d6fdd6b4996b9bda26df4e3a89056a1420700d3b"
+      }
+    },
+    "17.0.21.1": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21.1%2B2/OpenJDK17U-testimage_riscv64_linux_hotspot_17.0.21.1_2.tar.gz",
+      "checksums": {
+        "sha256": "37119a558288ea6cf7f4c495f54d29fe30fe5e987b00a5051c31a8e910b27c8b"
+      }
+    },
+    "21.0.2": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.2%2B13/OpenJDK21U-testimage_riscv64_linux_hotspot_21.0.2_13.tar.gz",
+      "checksums": {
+        "sha256": "4e4e2f0ba2599cf4b39183f842f38f279b7be63470b612a555e6fb086d9fd70d"
+      }
+    },
+    "21.0.3": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.3%2B9/OpenJDK21U-testimage_riscv64_linux_hotspot_21.0.3_9.tar.gz",
+      "checksums": {
+        "sha256": "00c93529703cda3e6efee86169cd0666c1b15cac557eee06f5696f62867b53a8"
+      }
+    },
+    "21.0.4": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.4%2B7/OpenJDK21U-testimage_riscv64_linux_hotspot_21.0.4_7.tar.gz",
+      "checksums": {
+        "sha256": "6920570b06f8d29d3c1c8eabc6e9f6aa9b4eaa4585e035b3192d3ce6dec7fbab"
+      }
+    },
+    "21.0.5": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.5%2B11/OpenJDK21U-testimage_riscv64_linux_hotspot_21.0.5_11.tar.gz",
+      "checksums": {
+        "sha256": "5e67679c235a97a06089e889eff322926040d427defeb01497d441bee3a72372"
+      }
+    },
+    "21.0.6": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.6%2B7/OpenJDK21U-testimage_riscv64_linux_hotspot_21.0.6_7.tar.gz",
+      "checksums": {
+        "sha256": "97a9aecb7430123bfa5cda53f11b2e44bc3808612eb95c5e6a9f363582ef3e95"
+      }
+    },
+    "21.0.7": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.7%2B6/OpenJDK21U-testimage_riscv64_linux_hotspot_21.0.7_6.tar.gz",
+      "checksums": {
+        "sha256": "3e372e952de9050fcea8151ae563c7e44216acc9b35655713c88bda100118758"
+      }
+    },
+    "21.0.8": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.8%2B9/OpenJDK21U-testimage_riscv64_linux_hotspot_21.0.8_9.tar.gz",
+      "checksums": {
+        "sha256": "a83edb91276c3cb6f40f22ca3737ee9521737fc9b8b0a2d9d773987c97332023"
+      }
+    },
+    "21.0.9": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.9%2B10/OpenJDK21U-testimage_riscv64_linux_hotspot_21.0.9_10.tar.gz",
+      "checksums": {
+        "sha256": "05985562db26adc81d216928bae3e73f72795d5372be516b68b902f7d2c3dddc"
+      }
+    },
+    "21.0.10": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.10%2B7/OpenJDK21U-testimage_riscv64_linux_hotspot_21.0.10_7.tar.gz",
+      "checksums": {
+        "sha256": "aa9527c854831ed3532e6c91b728d1db11c8ef1fa4d79f632e0dab89359e206a"
+      }
+    },
+    "21.0.11": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.11%2B10/OpenJDK21U-testimage_riscv64_linux_hotspot_21.0.11_10.tar.gz",
+      "checksums": {
+        "sha256": "87185a379c9e0eebf2615a6960e66262be7deb0a6e3a549981e28731362a620b"
+      }
+    },
+    "21.0.12": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.12%2B8/OpenJDK21U-testimage_riscv64_linux_hotspot_21.0.12_8.tar.gz",
+      "checksums": {
+        "sha256": "4172dd7301b0c945d6fbaa95520569d62521329a3e4993976fb6727008d788ff"
+      }
+    },
+    "21.0.12.1": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.12.1%2B1/OpenJDK21U-testimage_riscv64_linux_hotspot_21.0.12.1_1.tar.gz",
+      "checksums": {
+        "sha256": "3c5531faf8c2c703d46cd874fdcafd78c949e4c3f302f0b828979447565069f2"
+      }
+    },
+    "21.0.13": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13%2B9/OpenJDK21U-testimage_riscv64_linux_hotspot_21.0.13_9.tar.gz",
+      "checksums": {
+        "sha256": "8edd30c7edf489f4c752db04376d35db4726d8282811085d852f3e583e91e746"
+      }
+    },
+    "21.0.13.1": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-testimage_riscv64_linux_hotspot_21.0.13.1_2.tar.gz",
+      "checksums": {
+        "sha256": "590b9655423a4e4ffa1f7941d566a76725956d4e0837c5fd74f24e7a45c8a8cb"
+      }
+    },
+    "22.0.0": {
+      "url": "https://github.com/adoptium/temurin22-binaries/releases/download/jdk-22%2B36/OpenJDK22U-testimage_riscv64_linux_hotspot_22_36.tar.gz",
+      "checksums": {
+        "sha256": "c434f11af776afc1d0f72f19e2dc33d17cc3cedf76ef2012ff6bcf1f9f773a55"
+      }
+    },
+    "22.0.1": {
+      "url": "https://github.com/adoptium/temurin22-binaries/releases/download/jdk-22.0.1%2B8/OpenJDK22U-testimage_riscv64_linux_hotspot_22.0.1_8.tar.gz",
+      "checksums": {
+        "sha256": "aafb83094095e9a0c9abbf5ab25b7e07b41e4ed10d51704a5fe19d1d16bc9de9"
+      }
+    },
+    "22.0.2": {
+      "url": "https://github.com/adoptium/temurin22-binaries/releases/download/jdk-22.0.2%2B9/OpenJDK22U-testimage_riscv64_linux_hotspot_22.0.2_9.tar.gz",
+      "checksums": {
+        "sha256": "a2b32df4edc628b910d76898814e3e95cb75169447d4f7e861ede055ab3e1b58"
+      }
+    },
+    "23.0.0": {
+      "url": "https://github.com/adoptium/temurin23-binaries/releases/download/jdk-23%2B37/OpenJDK23U-testimage_riscv64_linux_hotspot_23_37.tar.gz",
+      "checksums": {
+        "sha256": "0354d85bf9204734adbe01ec84a7567decec80193f804bf8f0f37a962ab62dbb"
+      }
+    },
+    "23.0.1": {
+      "url": "https://github.com/adoptium/temurin23-binaries/releases/download/jdk-23.0.1%2B11/OpenJDK23U-testimage_riscv64_linux_hotspot_23.0.1_11.tar.gz",
+      "checksums": {
+        "sha256": "35fd73fcf9c96ece91563190e5f696a741527c758992c912bedd434b139f8610"
+      }
+    },
+    "23.0.2": {
+      "url": "https://github.com/adoptium/temurin23-binaries/releases/download/jdk-23.0.2%2B7/OpenJDK23U-testimage_riscv64_linux_hotspot_23.0.2_7.tar.gz",
+      "checksums": {
+        "sha256": "c97e819ba5b5e1b29c545fad5399d8e028aff72c1ab8a2be5cb883c9041870aa"
+      }
+    },
+    "24.0.0": {
+      "url": "https://github.com/adoptium/temurin24-binaries/releases/download/jdk-24%2B36/OpenJDK24U-testimage_riscv64_linux_hotspot_24_36.tar.gz",
+      "checksums": {
+        "sha256": "56b7790474bb9a05127cd1bd60da5b470fcfc198806932bd968309b6b2efb967"
+      }
+    },
+    "24.0.1": {
+      "url": "https://github.com/adoptium/temurin24-binaries/releases/download/jdk-24.0.1%2B9/OpenJDK24U-testimage_riscv64_linux_hotspot_24.0.1_9.tar.gz",
+      "checksums": {
+        "sha256": "95361a6667961c4baa106e95dfda13cd904bbcd1668b9697a063d70560176c35"
+      }
+    },
+    "24.0.2": {
+      "url": "https://github.com/adoptium/temurin24-binaries/releases/download/jdk-24.0.2%2B12/OpenJDK24U-testimage_riscv64_linux_hotspot_24.0.2_12.tar.gz",
+      "checksums": {
+        "sha256": "35bf817b5a825c5cedf62cbd5889e53ad54728968899b96285c90a0c3f9dfed0"
+      }
+    },
+    "25.0.0": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25%2B36/OpenJDK25U-testimage_riscv64_linux_hotspot_25_36.tar.gz",
+      "checksums": {
+        "sha256": "ca55eddfcca87e0e5016e01e3dc89ac29be60f2bf30b576dac800d25c46d97d0"
+      }
+    },
+    "25.0.1": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.1%2B8/OpenJDK25U-testimage_riscv64_linux_hotspot_25.0.1_8.tar.gz",
+      "checksums": {
+        "sha256": "d29feafb6321c9791988edeb20b1b3a06f37fc7993575b31eaff81975b4d3d15"
+      }
+    },
+    "25.0.2": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.2%2B10/OpenJDK25U-testimage_riscv64_linux_hotspot_25.0.2_10.tar.gz",
+      "checksums": {
+        "sha256": "e47105324bf0c7ee88b129ec68c5e592b4151b191690cae6e5481e6348b52cbc"
+      }
+    },
+    "25.0.3": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.3%2B9/OpenJDK25U-testimage_riscv64_linux_hotspot_25.0.3_9.tar.gz",
+      "checksums": {
+        "sha256": "d48d26ad93d0738a4312898206b55a0866b76e8dbf09ea197ca039900fa5c2bc"
+      }
+    },
+    "25.0.4": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.4%2B7/OpenJDK25U-testimage_riscv64_linux_hotspot_25.0.4_7.tar.gz",
+      "checksums": {
+        "sha256": "11ae0e3b8d5d964ae11133a22ea536517f93f1d091bec476698d179957056004"
+      }
+    },
+    "25.0.4.1": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.4.1%2B1/OpenJDK25U-testimage_riscv64_linux_hotspot_25.0.4.1_1.tar.gz",
+      "checksums": {
+        "sha256": "9fe3cd92c9aad60cfa5265f33bdb8fddd4ebdba4071958c83f9428ca6c0938fe"
+      }
+    },
+    "25.0.5": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5%2B8/OpenJDK25U-testimage_riscv64_linux_hotspot_25.0.5_8.tar.gz",
+      "checksums": {
+        "sha256": "ca6ee553f5f9709e89a2fd06abc0e6274cd250682878cd0f89db5b51d5d98b59"
+      }
+    },
+    "25.0.5.1": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5.1%2B2/OpenJDK25U-testimage_riscv64_linux_hotspot_25.0.5.1_2.tar.gz",
+      "checksums": {
+        "sha256": "9f00eefbcca6fab9d227745df2dbcdf2809e74df7a97b06cd7a0bd92725d5401"
+      }
+    },
+    "26.0.0": {
+      "url": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26%2B35/OpenJDK26U-testimage_riscv64_linux_hotspot_26_35.tar.gz",
+      "checksums": {
+        "sha256": "ae81517b9de80d0921fca0e5efd4017aecd848de2637002b8698e03d99cbb29d"
+      }
+    },
+    "26.0.1": {
+      "url": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26.0.1%2B8/OpenJDK26U-testimage_riscv64_linux_hotspot_26.0.1_8.tar.gz",
+      "checksums": {
+        "sha256": "537898d87e41d3eab78bfb4adf53c0a9a6598d64cef4411bb92e4059b575e29d"
+      }
+    },
+    "26.0.2": {
+      "url": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26.0.2%2B10/OpenJDK26U-testimage_riscv64_linux_hotspot_26.0.2_10.tar.gz",
+      "checksums": {
+        "sha256": "39a88fe320f8d693367ad157fa098f3cb6353985ece71e4e5665a0e706805407"
+      }
+    },
+    "26.0.2.1": {
+      "url": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26.0.2.1%2B1/OpenJDK26U-testimage_riscv64_linux_hotspot_26.0.2.1_1.tar.gz",
+      "checksums": {
+        "sha256": "00d495b83ec27e7516c8f807f40b48b7f294618292830e7ccc92a7942630fd8b"
+      }
+    },
+    "27.0.0": {
+      "url": "https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27%2B35/OpenJDK27U-testimage_riscv64_linux_hotspot_27_35.tar.gz",
+      "checksums": {
+        "sha256": "90009144a0ee88e2c58727672d8b24e5e7853d5bf8a06c573fefb5e0cfaf573d"
+      }
+    },
+    "27.0.1.0.2": {
+      "url": "https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.0.2%2B1/OpenJDK27U-testimage_riscv64_linux_hotspot_27.0.1.0.2_1.tar.gz",
+      "checksums": {
+        "sha256": "5c1a8599d6a20f59ef778da1df5a60231b82ecce618ca1b4f727ee7c15abca7d"
+      }
+    },
+    "27.0.1.1": {
+      "url": "https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.1%2B4/OpenJDK27U-testimage_riscv64_linux_hotspot_27.0.1.1_4.tar.gz",
+      "checksums": {
+        "sha256": "b410179f48114ca8cff303f87715b3fb8e6062132ce8fdd462b11cd7538f2939"
+      }
+    }
+  },
+  "liberica": {
+    "17.0.13": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.13+12/bellsoft-jdk17.0.13+12-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "a779393160ab322010d40c80ade6ef5d03d66dd5"
+      }
+    },
+    "17.0.14": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.14+10/bellsoft-jdk17.0.14+10-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "2c80ec4008b387bb57c22ec979019dc8c859934b"
+      }
+    },
+    "17.0.15": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.15+10/bellsoft-jdk17.0.15+10-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "d83d5bab3856824de3688f77e7e48b5a25777bfb"
+      }
+    },
+    "17.0.16": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.16+12/bellsoft-jdk17.0.16+12-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "875ab512ee870b4670aaa71337fc7dd481c14f1c"
+      }
+    },
+    "17.0.17": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.17+15/bellsoft-jdk17.0.17+15-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "225257c57d9317df55847cbed8854a73b867d9dd"
+      }
+    },
+    "17.0.18": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.18+10/bellsoft-jdk17.0.18+10-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "aafc79b08f774bcecffaf959419f1cf6135b60cb"
+      }
+    },
+    "17.0.19": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.19+11/bellsoft-jdk17.0.19+11-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "c04ff9974e122aaaf217badb446ef909b0ce760d"
+      }
+    },
+    "17.0.20": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.20+10/bellsoft-jdk17.0.20+10-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "a1718132bc4a413796342aba21ef20753f905385"
+      }
+    },
+    "17.0.20.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.20.1+1/bellsoft-jdk17.0.20.1+1-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "a3af4dac927d7a2f54b002f44d1e5723ac8c49d3"
+      }
+    },
+    "17.0.21": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.21+11/bellsoft-jdk17.0.21+11-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "d2c6d16e63926b06a2c39462cd6949ead7738a4f"
+      }
+    },
+    "17.0.21.0.2": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.21.0.2+5/bellsoft-jdk17.0.21.0.2+5-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "8a8ca177676771431100a032f42bded2d963a5da"
+      }
+    },
+    "17.0.21.0.3": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.21.0.3+5/bellsoft-jdk17.0.21.0.3+5-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "b512892c0bd0583eb02337f0aa6a2f707f404881"
+      }
+    },
+    "17.0.21.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.21.1+5/bellsoft-jdk17.0.21.1+5-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "8635656aecaf16f5002cbe63890a31f0083e31d5"
+      }
+    },
+    "21.0.2": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.2+14/bellsoft-jdk21.0.2+14-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "ed7e82e4e4e0f4cf0dba6d905a7e5266041b7865"
+      }
+    },
+    "21.0.3": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.3+12/bellsoft-jdk21.0.3+12-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "acf9e9ac6546ead7beaed1e60564de72131142cf"
+      }
+    },
+    "21.0.4": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.4+9/bellsoft-jdk21.0.4+9-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "318fd0b5b985e48e008c0a81a6736e2bdbe77478"
+      }
+    },
+    "21.0.5": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.5+11/bellsoft-jdk21.0.5+11-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "c84531e00bf8b6a3736038fe439e18e57134692a"
+      }
+    },
+    "21.0.6": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.6+10/bellsoft-jdk21.0.6+10-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "9d211c49f759f0ece63c8e478a60e1230a9fc9fe"
+      }
+    },
+    "21.0.7": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.7+9/bellsoft-jdk21.0.7+9-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "a84484bc62e0c388b1e6dc1bb85261472ccc3fc0"
+      }
+    },
+    "21.0.8": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.8+12/bellsoft-jdk21.0.8+12-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "fc57abe7d872bc91cbd93b1680bd6eaa449b24ff"
+      }
+    },
+    "21.0.9": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.9+15/bellsoft-jdk21.0.9+15-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "991111c6956c6a77f372a2105c2bf38cef209cec"
+      }
+    },
+    "21.0.10": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.10+10/bellsoft-jdk21.0.10+10-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "83cb7a657bf4f763a23db629096809994c7e60fb"
+      }
+    },
+    "21.0.11": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.11+11/bellsoft-jdk21.0.11+11-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "1846c66f9fc6496c44c9d17bb8afb3811dae9be6"
+      }
+    },
+    "21.0.12": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.12+10/bellsoft-jdk21.0.12+10-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "4516d77415844278182f9a14d4c8dcf2dd3422c2"
+      }
+    },
+    "21.0.12.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.12.1+1/bellsoft-jdk21.0.12.1+1-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "0a6eada3e2407ca262984db24aa06dfd87915eab"
+      }
+    },
+    "21.0.13": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.13+11/bellsoft-jdk21.0.13+11-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "c8a03473169b104cfc0c61c13088e509d688cb35"
+      }
+    },
+    "21.0.13.0.2": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.13.0.2+5/bellsoft-jdk21.0.13.0.2+5-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "94d8b7113267bd99789c54c2153d940a51589dd5"
+      }
+    },
+    "21.0.13.0.3": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.13.0.3+5/bellsoft-jdk21.0.13.0.3+5-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "b298f674fb98ad28ab96a1d1605549860e6d6341"
+      }
+    },
+    "21.0.13.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.13.1+5/bellsoft-jdk21.0.13.1+5-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "21ea29141ceb7de0dce0d7a8fd9557d9cae7a0d7"
+      }
+    },
+    "22.0.0": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/22+37/bellsoft-jdk22+37-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "0378b0ee8587966dd5a103da7c2c061e2b5cb1f1"
+      }
+    },
+    "22.0.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/22.0.1+12/bellsoft-jdk22.0.1+12-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "f726ce735f8a0218b4e73f708e4f733958596af9"
+      }
+    },
+    "22.0.2": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/22.0.2+11/bellsoft-jdk22.0.2+11-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "bc4824e9e7c0cddae3187d9b7b0ab40dba7ff20d"
+      }
+    },
+    "23.0.0": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/23+38/bellsoft-jdk23+38-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "32045a4d2685b5d9d506a3727be685236faff186"
+      }
+    },
+    "23.0.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/23.0.1+13/bellsoft-jdk23.0.1+13-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "a8564d5f290293aa72f4ff1c62e7882d91204d26"
+      }
+    },
+    "23.0.2": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/23.0.2+9/bellsoft-jdk23.0.2+9-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "423f7832d8787694fc6990381d6c493b98924337"
+      }
+    },
+    "24.0.0": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/24+37/bellsoft-jdk24+37-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "b208ff4bcdd23a7049ef102ec4acc50a7be84b07"
+      }
+    },
+    "24.0.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/24.0.1+11/bellsoft-jdk24.0.1+11-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "a8ec492ffb90ff035f7f9019db4299009dcafa5b"
+      }
+    },
+    "24.0.2": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/24.0.2+12/bellsoft-jdk24.0.2+12-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "750bc72e43dded515133f2bb65a18beff49ce0e1"
+      }
+    },
+    "25.0.0": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/25+37/bellsoft-jdk25+37-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "44daa6a5a43517ec054423910e0a46cddce0c2cf"
+      }
+    },
+    "25.0.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/25.0.1+13/bellsoft-jdk25.0.1+13-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "b59e425b3a3ef89b8579bc32a21305daa97cde32"
+      }
+    },
+    "25.0.2": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/25.0.2+12/bellsoft-jdk25.0.2+12-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "6e658cbf978058e429b491dff8fade9334ac07bd"
+      }
+    },
+    "25.0.3": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/25.0.3+11/bellsoft-jdk25.0.3+11-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "ea67a57450ddfbdbfda418cb765010488257851c"
+      }
+    },
+    "25.0.4": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/25.0.4+9/bellsoft-jdk25.0.4+9-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "c85bad5509339f9b0a342b74b6512853f05e9616"
+      }
+    },
+    "25.0.4.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/25.0.4.1+1/bellsoft-jdk25.0.4.1+1-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "df453378cef05312f86b4b2a5111a693509a34f2"
+      }
+    },
+    "25.0.5": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/25.0.5+11/bellsoft-jdk25.0.5+11-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "7df7cfa07ced651cf1efe6992b53826f74791a5b"
+      }
+    },
+    "25.0.5.0.2": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/25.0.5.0.2+5/bellsoft-jdk25.0.5.0.2+5-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "8d9081f9c1a0344578f40d79cde835990b6a7d97"
+      }
+    },
+    "25.0.5.0.3": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/25.0.5.0.3+5/bellsoft-jdk25.0.5.0.3+5-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "d09fbb2c1f9c6d8b19eb443da373dc89dbf2b3a1"
+      }
+    },
+    "25.0.5.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/25.0.5.1+5/bellsoft-jdk25.0.5.1+5-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "e5ea3f0bc7338e84076b24b0475cf280d60bc5b9"
+      }
+    },
+    "26.0.0": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/26+37/bellsoft-jdk26+37-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "7561ad25b1a6da6086886834fe4774f0a5b7e39f"
+      }
+    },
+    "26.0.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/26.0.1+10/bellsoft-jdk26.0.1+10-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "903116c7d61eb89ca3d4e8dc5d7a689f37c5314d"
+      }
+    },
+    "26.0.2": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/26.0.2+13/bellsoft-jdk26.0.2+13-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "e77f98d43153ad51d63e78c123153b6294729182"
+      }
+    },
+    "26.0.2.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/26.0.2.1+1/bellsoft-jdk26.0.2.1+1-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "b33f79cee5cd75d3904d1a9ba30d233787d4c97b"
+      }
+    },
+    "27.0.0": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/27+36/bellsoft-jdk27+36-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "b3f4ca3eb1c28184fd2cca2072019f4bcf6c22e4"
+      }
+    },
+    "27.0.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/27.0.1+11/bellsoft-jdk27.0.1+11-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "72c1e6fcfcdf40a0a0060224f58bd9bf059f3099"
+      }
+    },
+    "27.0.1.0.2": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/27.0.1.0.2+5/bellsoft-jdk27.0.1.0.2+5-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "b7877c8e658d05aec17b1d774c19c95d114b9f9a"
+      }
+    },
+    "27.0.1.0.3": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/27.0.1.0.3+5/bellsoft-jdk27.0.1.0.3+5-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "b8ebabab4b94e2f1dbe8c98ba6c9ef2fcd000940"
+      }
+    },
+    "27.0.1.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/27.0.1.1+5/bellsoft-jdk27.0.1.1+5-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "9a71ea82f3b27c6caf1f9ed54f70bb6fa1aef158"
+      }
+    }
+  },
+  "liberica-jre": {
+    "17.0.13": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.13+12/bellsoft-jre17.0.13+12-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "c5b91cbd93f46f5c396f9568cf809bee4a65981d"
+      }
+    },
+    "17.0.14": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.14+10/bellsoft-jre17.0.14+10-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "9ff0be9233cd0a4ece4628f1e722bbc2e1963754"
+      }
+    },
+    "17.0.15": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.15+10/bellsoft-jre17.0.15+10-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "3c29927bdfe54879c80b1e928571e011b31fcd35"
+      }
+    },
+    "17.0.16": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.16+12/bellsoft-jre17.0.16+12-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "6b92eff82c7d2928930440c3a2bf9127f29b6b16"
+      }
+    },
+    "17.0.17": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.17+15/bellsoft-jre17.0.17+15-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "c22ade4fc0dc77d6a421f24afc1f801d7c5bbf47"
+      }
+    },
+    "17.0.18": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.18+10/bellsoft-jre17.0.18+10-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "0f0be4c7e0358e273f230808b3c0451bc6cb897f"
+      }
+    },
+    "17.0.19": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.19+11/bellsoft-jre17.0.19+11-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "55922aa5b1890d0dc31e61ae185e8f116a795ab3"
+      }
+    },
+    "17.0.20": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.20+10/bellsoft-jre17.0.20+10-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "5889348a27a384162c5516e16d7327b70671f053"
+      }
+    },
+    "17.0.20.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.20.1+1/bellsoft-jre17.0.20.1+1-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "c1a3ff3bccbe66d41d2d3bd770e4ea4baf88a27a"
+      }
+    },
+    "17.0.21": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.21+11/bellsoft-jre17.0.21+11-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "32d44210f1eda4cc74f8fe480281291f41dd6ac8"
+      }
+    },
+    "17.0.21.0.2": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.21.0.2+5/bellsoft-jre17.0.21.0.2+5-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "f03b2c91775bda80cd76956d5d3eec2ca2e391db"
+      }
+    },
+    "17.0.21.0.3": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.21.0.3+5/bellsoft-jre17.0.21.0.3+5-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "5736a262412cfbd9390ec9225e9f32d57f900b3d"
+      }
+    },
+    "17.0.21.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.21.1+5/bellsoft-jre17.0.21.1+5-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "e58cfe519192f3f2207b76cd175715039fffc2b3"
+      }
+    },
+    "21.0.2": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.2+14/bellsoft-jre21.0.2+14-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "214bb2c32f39b1a4f544941e92039c5beae42282"
+      }
+    },
+    "21.0.3": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.3+12/bellsoft-jre21.0.3+12-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "da4739c1ba02a476cbfdebf778b92d1b04c23afe"
+      }
+    },
+    "21.0.4": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.4+9/bellsoft-jre21.0.4+9-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "2412bc36586ebb28ca34c9558f37c190452f7488"
+      }
+    },
+    "21.0.5": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.5+11/bellsoft-jre21.0.5+11-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "51f767f9397b542959c9f3bbf6a7bdd2d3c31eda"
+      }
+    },
+    "21.0.6": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.6+10/bellsoft-jre21.0.6+10-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "5202f2dd97c17823361f089df9761b41c0b902fd"
+      }
+    },
+    "21.0.7": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.7+9/bellsoft-jre21.0.7+9-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "f921aea3358a112743f67209fa26d345498dedf3"
+      }
+    },
+    "21.0.8": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.8+12/bellsoft-jre21.0.8+12-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "1473ad44673457fdbcb5f0df8614bc22514aee2b"
+      }
+    },
+    "21.0.9": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.9+15/bellsoft-jre21.0.9+15-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "dfd8f3953a069110b57c2fc45be5f7018119901f"
+      }
+    },
+    "21.0.10": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.10+10/bellsoft-jre21.0.10+10-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "647c6f56cb46227e1af2931271014454e7beb31c"
+      }
+    },
+    "21.0.11": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.11+11/bellsoft-jre21.0.11+11-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "bd854f3806f34b384c2bc5325a36153d34ce7354"
+      }
+    },
+    "21.0.12": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.12+10/bellsoft-jre21.0.12+10-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "8c55976f68eacb327f14235320d60119ada90e04"
+      }
+    },
+    "21.0.12.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.12.1+1/bellsoft-jre21.0.12.1+1-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "d4e59458b7d1c5f82365ca84d18029e511eeefa3"
+      }
+    },
+    "21.0.13": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.13+11/bellsoft-jre21.0.13+11-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "9f36f37e8a0f80aee40b9b03b4edd18c08c0c758"
+      }
+    },
+    "21.0.13.0.2": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.13.0.2+5/bellsoft-jre21.0.13.0.2+5-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "d7d8a435fc2907b14611921e6ca422c2a3caed35"
+      }
+    },
+    "21.0.13.0.3": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.13.0.3+5/bellsoft-jre21.0.13.0.3+5-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "027e8ee9edef9f10bd0ab163048a7f73c6caae8d"
+      }
+    },
+    "21.0.13.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.13.1+5/bellsoft-jre21.0.13.1+5-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "b819ce5e055f5c5c79b77cb5452594edb44c1185"
+      }
+    },
+    "22.0.0": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/22+37/bellsoft-jre22+37-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "7f80fba1e2a2a3b57ae252df9a4dab148bcda2fd"
+      }
+    },
+    "22.0.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/22.0.1+12/bellsoft-jre22.0.1+12-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "fe3109e053d4b31b20b6c902ecd34093c8afd718"
+      }
+    },
+    "22.0.2": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/22.0.2+11/bellsoft-jre22.0.2+11-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "1a6fcc9d6b1b8163baf645248e61797322ebba44"
+      }
+    },
+    "23.0.0": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/23+38/bellsoft-jre23+38-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "7872c0ad3aa0dac3addbebe1a364f63ce5199a2c"
+      }
+    },
+    "23.0.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/23.0.1+13/bellsoft-jre23.0.1+13-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "23d50730fbde54f6ac893f0258e38dfaefa57ed6"
+      }
+    },
+    "23.0.2": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/23.0.2+9/bellsoft-jre23.0.2+9-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "bf021cbadba210c81ea3ab9f1fcf50c6405f5fd8"
+      }
+    },
+    "24.0.0": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/24+37/bellsoft-jre24+37-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "723bc08fc252a5e65924d164ee7e1a2ce97ac766"
+      }
+    },
+    "24.0.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/24.0.1+11/bellsoft-jre24.0.1+11-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "e74a315951c1ddcdd4ef77b9658c13e4e313a77b"
+      }
+    },
+    "24.0.2": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/24.0.2+12/bellsoft-jre24.0.2+12-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "ce52319ebb1d31a6476f462b217c060f360716ec"
+      }
+    },
+    "25.0.0": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/25+37/bellsoft-jre25+37-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "28902a6e637cf8588a85be68b2695f65b9b903e0"
+      }
+    },
+    "25.0.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/25.0.1+13/bellsoft-jre25.0.1+13-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "13b861f37375c55282030b96301936d7e6975c68"
+      }
+    },
+    "25.0.2": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/25.0.2+12/bellsoft-jre25.0.2+12-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "98280a34ce579eedc2e611a71c0b3cb0bbcdbe04"
+      }
+    },
+    "25.0.3": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/25.0.3+11/bellsoft-jre25.0.3+11-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "a4443efd6ab7ccda0acd021440037dd9b6ddf984"
+      }
+    },
+    "25.0.4": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/25.0.4+9/bellsoft-jre25.0.4+9-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "4c9ee3e73e1bbfa8e632caf6a27a68d681226b12"
+      }
+    },
+    "25.0.4.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/25.0.4.1+1/bellsoft-jre25.0.4.1+1-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "6736732d6bd658a623784ea214dcc3092da4f50c"
+      }
+    },
+    "25.0.5": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/25.0.5+11/bellsoft-jre25.0.5+11-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "345a419cbff8385a6c7fea15b1680effd5dbaa35"
+      }
+    },
+    "25.0.5.0.2": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/25.0.5.0.2+5/bellsoft-jre25.0.5.0.2+5-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "4643dae9e89ce1c408a223ba57485e4024ec29d3"
+      }
+    },
+    "25.0.5.0.3": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/25.0.5.0.3+5/bellsoft-jre25.0.5.0.3+5-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "e5b292f6f1e6404b6095900db88f8118896c082f"
+      }
+    },
+    "25.0.5.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/25.0.5.1+5/bellsoft-jre25.0.5.1+5-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "a0deeda3970d576c345307299f34be398966dd71"
+      }
+    },
+    "26.0.0": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/26+37/bellsoft-jre26+37-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "bfc365cc70a1ff1614e0ba0f21091e948311d4ca"
+      }
+    },
+    "26.0.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/26.0.1+10/bellsoft-jre26.0.1+10-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "89e541961912f3cf4d40b13e6df101979a2b2c87"
+      }
+    },
+    "26.0.2": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/26.0.2+13/bellsoft-jre26.0.2+13-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "a67837c04317c4098e344c2cd201681a37ee1fc7"
+      }
+    },
+    "26.0.2.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/26.0.2.1+1/bellsoft-jre26.0.2.1+1-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "2dc9057a1c1393ef3766c4e08847f62a11831ecf"
+      }
+    },
+    "27.0.0": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/27+36/bellsoft-jre27+36-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "83b9bb55687f901ef70459fdc98a6050f8f41f03"
+      }
+    },
+    "27.0.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/27.0.1+11/bellsoft-jre27.0.1+11-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "307814da001f6c0792be9e7ca88d8539731dde64"
+      }
+    },
+    "27.0.1.0.2": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/27.0.1.0.2+5/bellsoft-jre27.0.1.0.2+5-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "280cdda7e57d1f38fefaf3691ec78e250501dbd4"
+      }
+    },
+    "27.0.1.0.3": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/27.0.1.0.3+5/bellsoft-jre27.0.1.0.3+5-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "98a7ffd7efefd84c2eb2e27d0ebbd8ac807b9057"
+      }
+    },
+    "27.0.1.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/27.0.1.1+5/bellsoft-jre27.0.1.1+5-linux-riscv64.tar.gz",
+      "checksums": {
+        "sha1": "1f2b32b055a179c7ae01af9c6821d58f4d26826b"
+      }
+    }
+  },
+  "liberica-lite": {
+    "17.0.13": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.13+12/bellsoft-jdk17.0.13+12-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "e98036c32f40825eae2956db64cc850a45322fa0"
+      }
+    },
+    "17.0.14": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.14+10/bellsoft-jdk17.0.14+10-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "880eea11fd2b51442bce926f8e0c6371fe64247c"
+      }
+    },
+    "17.0.15": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.15+10/bellsoft-jdk17.0.15+10-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "908eaac26db7848a392cece541a5babe415d2064"
+      }
+    },
+    "17.0.16": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.16+12/bellsoft-jdk17.0.16+12-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "39fde9a27ab3ded8942bb4996a982c3687858775"
+      }
+    },
+    "17.0.17": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.17+15/bellsoft-jdk17.0.17+15-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "5dd2d4c883bb7af2bde75dee52f0fa374636d99b"
+      }
+    },
+    "17.0.18": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.18+10/bellsoft-jdk17.0.18+10-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "c44834143792c963f957a2c6826a34d5d3267dc7"
+      }
+    },
+    "17.0.19": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.19+11/bellsoft-jdk17.0.19+11-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "d791ed07041c0d1b051f5acbc319633e33e09a62"
+      }
+    },
+    "17.0.20": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.20+10/bellsoft-jdk17.0.20+10-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "06bb3a8175e4f9ce122dbe46d7adafa2f3a2d3b1"
+      }
+    },
+    "17.0.20.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.20.1+1/bellsoft-jdk17.0.20.1+1-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "9d338f234e6ef34ad44b92478f58901cc047997f"
+      }
+    },
+    "17.0.21": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.21+11/bellsoft-jdk17.0.21+11-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "513c642d74f49e2912616a5b246282f67e2b201a"
+      }
+    },
+    "17.0.21.0.2": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.21.0.2+5/bellsoft-jdk17.0.21.0.2+5-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "b0d19a77dc931c23237c32b7a462ca2444f2bce6"
+      }
+    },
+    "17.0.21.0.3": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.21.0.3+5/bellsoft-jdk17.0.21.0.3+5-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "133720a23b07c7637feab6974c47027385b00863"
+      }
+    },
+    "17.0.21.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/17.0.21.1+5/bellsoft-jdk17.0.21.1+5-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "05684dfea782c50e735d4437a50e7eb29559eaf3"
+      }
+    },
+    "21.0.2": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.2+14/bellsoft-jdk21.0.2+14-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "e582b328112777dbdee432e4b2b6f6d4fa2a7568"
+      }
+    },
+    "21.0.3": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.3+12/bellsoft-jdk21.0.3+12-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "ec3155c8597b617e5df436305f7cc0dbe465cd94"
+      }
+    },
+    "21.0.4": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.4+9/bellsoft-jdk21.0.4+9-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "b3e4a2ff1fb7f056db123ee2ab156821b6384e01"
+      }
+    },
+    "21.0.5": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.5+11/bellsoft-jdk21.0.5+11-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "cf772c75ba2c756f651d347a7c5c997fd0dfb8c9"
+      }
+    },
+    "21.0.6": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.6+10/bellsoft-jdk21.0.6+10-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "3e02a134a5dd64005eaa44f7487a10b5cb7b96a3"
+      }
+    },
+    "21.0.7": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.7+9/bellsoft-jdk21.0.7+9-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "a36ac51c64c37eb9054870080126c6a580dec3bf"
+      }
+    },
+    "21.0.8": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.8+12/bellsoft-jdk21.0.8+12-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "bedaa8bfb918b5fd24f8923f38fbe22bb6312675"
+      }
+    },
+    "21.0.9": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.9+15/bellsoft-jdk21.0.9+15-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "ebbdc5fea173a3cfb1e80709f32f4b0d5ea9ba40"
+      }
+    },
+    "21.0.10": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.10+10/bellsoft-jdk21.0.10+10-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "5f0d16742150c89ca75686a93667965f5629a74e"
+      }
+    },
+    "21.0.11": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.11+11/bellsoft-jdk21.0.11+11-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "741267fa344ca00ee1196f98eb43dac9cd771298"
+      }
+    },
+    "21.0.12": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.12+10/bellsoft-jdk21.0.12+10-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "68bbe40617780c9cb3aaa7ae4211763b6a73cb33"
+      }
+    },
+    "21.0.12.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.12.1+1/bellsoft-jdk21.0.12.1+1-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "76b0bf959c7ee61396d01fd486960846b31f227b"
+      }
+    },
+    "21.0.13": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.13+11/bellsoft-jdk21.0.13+11-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "4d782c7684d7aaa6b36132f1c7048e8e24c74871"
+      }
+    },
+    "21.0.13.0.2": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.13.0.2+5/bellsoft-jdk21.0.13.0.2+5-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "f69e610e69487ca33cec253d8943c263f9ecf532"
+      }
+    },
+    "21.0.13.0.3": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.13.0.3+5/bellsoft-jdk21.0.13.0.3+5-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "6966e426fd0bc3b63e17f96f55702ac983452846"
+      }
+    },
+    "21.0.13.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.13.1+5/bellsoft-jdk21.0.13.1+5-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "c17db4e632ead65e8d30d911063b66a9e88feb8b"
+      }
+    },
+    "22.0.0": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/22+37/bellsoft-jdk22+37-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "93866bcb92b0c22c11c034bacb11e465e98654f4"
+      }
+    },
+    "22.0.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/22.0.1+12/bellsoft-jdk22.0.1+12-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "28ac1e2007b3cf7172b573de576ad0d7cdfd810e"
+      }
+    },
+    "22.0.2": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/22.0.2+11/bellsoft-jdk22.0.2+11-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "05df26cfe4846b32e2aefcc611c65bbbb6446e7f"
+      }
+    },
+    "23.0.0": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/23+38/bellsoft-jdk23+38-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "1146ea14003a17380905cbb1febbef950b5dacbc"
+      }
+    },
+    "23.0.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/23.0.1+13/bellsoft-jdk23.0.1+13-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "ee0203906dce28147e6fd83f00719eb45e863621"
+      }
+    },
+    "23.0.2": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/23.0.2+9/bellsoft-jdk23.0.2+9-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "77d7654efcd565ee20acfb6631fabd785020b627"
+      }
+    },
+    "24.0.0": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/24+37/bellsoft-jdk24+37-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "2f1a0d1183c35173dd19caa9c96730a4ab7eeee3"
+      }
+    },
+    "24.0.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/24.0.1+11/bellsoft-jdk24.0.1+11-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "c6f98b6456ac4aaff5e6b11f095a883da4b5f2d2"
+      }
+    },
+    "24.0.2": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/24.0.2+12/bellsoft-jdk24.0.2+12-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "1b0493f6292a3a73d3db15c70ffebf43d523e093"
+      }
+    },
+    "25.0.0": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/25+37/bellsoft-jdk25+37-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "e903dc619af2513a21cf0274ddf6af25fe8cd5a0"
+      }
+    },
+    "25.0.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/25.0.1+13/bellsoft-jdk25.0.1+13-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "de3166c820032c7ca9b568d9623b986747b5b073"
+      }
+    },
+    "25.0.2": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/25.0.2+12/bellsoft-jdk25.0.2+12-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "e0d24260db801afebc2b5b7b8623d5bd1ae5f446"
+      }
+    },
+    "25.0.3": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/25.0.3+11/bellsoft-jdk25.0.3+11-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "2cf7f1fbc12e8307b3f198b8aeba3d50640f0770"
+      }
+    },
+    "25.0.4": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/25.0.4+9/bellsoft-jdk25.0.4+9-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "4f6336a93d053a6597250ad435e88dbb476f18c7"
+      }
+    },
+    "25.0.4.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/25.0.4.1+1/bellsoft-jdk25.0.4.1+1-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "a314cc7edbcb6dcd29dcfd635c673951925055e8"
+      }
+    },
+    "25.0.5": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/25.0.5+11/bellsoft-jdk25.0.5+11-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "51c5f382b2b78e309b601912254ef6108c9f3de4"
+      }
+    },
+    "25.0.5.0.2": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/25.0.5.0.2+5/bellsoft-jdk25.0.5.0.2+5-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "b6f04a9572fc91b43415f04d6e2088ae4ebfabc4"
+      }
+    },
+    "25.0.5.0.3": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/25.0.5.0.3+5/bellsoft-jdk25.0.5.0.3+5-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "03eba559984b126487fbfa83d9f2e2747254329c"
+      }
+    },
+    "25.0.5.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/25.0.5.1+5/bellsoft-jdk25.0.5.1+5-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "63e8e0af45f956dbc09cf398be49027e2cfe4420"
+      }
+    },
+    "26.0.0": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/26+37/bellsoft-jdk26+37-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "4203f2b2a74a6a07a58d55e283aae0edf41c6994"
+      }
+    },
+    "26.0.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/26.0.1+10/bellsoft-jdk26.0.1+10-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "f046198c576fac51f9953aa9c9ee76129d2c0359"
+      }
+    },
+    "26.0.2": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/26.0.2+13/bellsoft-jdk26.0.2+13-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "1dcae76b3beca54977f30f86fa0bf614a727ebc2"
+      }
+    },
+    "26.0.2.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/26.0.2.1+1/bellsoft-jdk26.0.2.1+1-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "6ca03acb8814fb62f1c516d254059cd10589df75"
+      }
+    },
+    "27.0.0": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/27+36/bellsoft-jdk27+36-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "83791aec24430e269570288e4e874c38fd5c207b"
+      }
+    },
+    "27.0.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/27.0.1+11/bellsoft-jdk27.0.1+11-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "647817d138f2c9ddde1d4b89ee1b131332c9a4ac"
+      }
+    },
+    "27.0.1.0.2": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/27.0.1.0.2+5/bellsoft-jdk27.0.1.0.2+5-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "4995cd71a2ed6e4d630bb69b27708860c202e96c"
+      }
+    },
+    "27.0.1.0.3": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/27.0.1.0.3+5/bellsoft-jdk27.0.1.0.3+5-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "ecdbd7a528c0077c697b7aa0db9406447f5a2d59"
+      }
+    },
+    "27.0.1.1": {
+      "url": "https://github.com/bell-sw/Liberica/releases/download/27.0.1.1+5/bellsoft-jdk27.0.1.1+5-linux-riscv64-lite.tar.gz",
+      "checksums": {
+        "sha1": "e386865baec1e6ac03eaab70cd81b65cba1f526e"
+      }
+    }
+  },
+  "temurin": {
+    "17.0.11": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.11%2B9/OpenJDK17U-jdk_riscv64_linux_hotspot_17.0.11_9.tar.gz",
+      "checksums": {
+        "sha256": "f54c301e3ed3250b3f11cb06eeb799e4aa871477b1ce8bf9fec9fee8ce6beb96"
+      }
+    },
+    "17.0.12": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.12%2B7/OpenJDK17U-jdk_riscv64_linux_hotspot_17.0.12_7.tar.gz",
+      "checksums": {
+        "sha256": "d024c100eba4709970716ddcac757ba5e3122a8ff9c6f539ff8bac5b47f51f3a"
+      }
+    },
+    "17.0.13": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.13%2B11/OpenJDK17U-jdk_riscv64_linux_hotspot_17.0.13_11.tar.gz",
+      "checksums": {
+        "sha256": "e7c82833a7381a05cae2be0e947c08e971bbae4f2e4142c6ec87bbd7530a5646"
+      }
+    },
+    "17.0.14": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.14%2B7/OpenJDK17U-jdk_riscv64_linux_hotspot_17.0.14_7.tar.gz",
+      "checksums": {
+        "sha256": "d7ba818b1417b67f1f3cdcf7c5fac5e179998469dce7448349f24175eb9b2871"
+      }
+    },
+    "17.0.15": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.15%2B6/OpenJDK17U-jdk_riscv64_linux_hotspot_17.0.15_6.tar.gz",
+      "checksums": {
+        "sha256": "1a9a532a6c3e591c5eb72ef875d0f5825961bf8cb0eeea876d7f1e198575ed49"
+      }
+    },
+    "17.0.16": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.16%2B8/OpenJDK17U-jdk_riscv64_linux_hotspot_17.0.16_8.tar.gz",
+      "checksums": {
+        "sha256": "42cc01235222a27576de8331a532da200ce36c9d155c93e9e0b4d565dcaf684a"
+      }
+    },
+    "17.0.17": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.17%2B10/OpenJDK17U-jdk_riscv64_linux_hotspot_17.0.17_10.tar.gz",
+      "checksums": {
+        "sha256": "fba21763f6553efb65d774f51ab6a347e67a69eb2bb2d26980cdf2ee0f35a6db"
+      }
+    },
+    "17.0.18": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.18%2B8/OpenJDK17U-jdk_riscv64_linux_hotspot_17.0.18_8.tar.gz",
+      "checksums": {
+        "sha256": "485f49ec3f7048b466c3b8e5b543932c8aae845a1ba95ebb30fc527019371ed4"
+      }
+    },
+    "17.0.19": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.19%2B10/OpenJDK17U-jdk_riscv64_linux_hotspot_17.0.19_10.tar.gz",
+      "checksums": {
+        "sha256": "191cdd904aef8b8a7a91c98d649c7e3dc75b7341f112061231c2094c418fd630"
+      }
+    },
+    "17.0.20": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.20%2B8/OpenJDK17U-jdk_riscv64_linux_hotspot_17.0.20_8.tar.gz",
+      "checksums": {
+        "sha256": "bc36e8044c88df9f4ec2967c5277d1c8fae572378c12c0bac44dcae15d3af2f7"
+      }
+    },
+    "17.0.20.1": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.20.1%2B1/OpenJDK17U-jdk_riscv64_linux_hotspot_17.0.20.1_1.tar.gz",
+      "checksums": {
+        "sha256": "7da90f773d5188a8ce6dc99d9ee110fc86a3da3a1a1c9c4cbe8bdf94f1a09e73"
+      }
+    },
+    "17.0.21": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21%2B9/OpenJDK17U-jdk_riscv64_linux_hotspot_17.0.21_9.tar.gz",
+      "checksums": {
+        "sha256": "5c74fd8f5440098c8f44e54cad428b3915ffd3f2d1ec7967ac78bc6411c4380b"
+      }
+    },
+    "17.0.21.1": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21.1%2B2/OpenJDK17U-jdk_riscv64_linux_hotspot_17.0.21.1_2.tar.gz",
+      "checksums": {
+        "sha256": "b94f85e63372c456202a105068b5f0fec50e26618888c0841d9f1ecb8acd29dd"
+      }
+    },
+    "21.0.2": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.2%2B13/OpenJDK21U-jdk_riscv64_linux_hotspot_21.0.2_13.tar.gz",
+      "checksums": {
+        "sha256": "791a37ddb040e1a02bbfc61abfbc7e7321431a28054c9ac59ba1738fd5320b02"
+      }
+    },
+    "21.0.3": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.3%2B9/OpenJDK21U-jdk_riscv64_linux_hotspot_21.0.3_9.tar.gz",
+      "checksums": {
+        "sha256": "246acb1db3ef69a7e3328fa378513b2e606e64710626ae8dd29decc0e525359b"
+      }
+    },
+    "21.0.4": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.4%2B7/OpenJDK21U-jdk_riscv64_linux_hotspot_21.0.4_7.tar.gz",
+      "checksums": {
+        "sha256": "b04fd7f52d18268a935f1a7144dae802b25db600ec97156ddd46b3100cbd13da"
+      }
+    },
+    "21.0.5": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.5%2B11/OpenJDK21U-jdk_riscv64_linux_hotspot_21.0.5_11.tar.gz",
+      "checksums": {
+        "sha256": "2f1b3e401e36de803398dfb9818861f9f14ca8ae7db650ea0946ab048fefe3b9"
+      }
+    },
+    "21.0.6": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.6%2B7/OpenJDK21U-jdk_riscv64_linux_hotspot_21.0.6_7.tar.gz",
+      "checksums": {
+        "sha256": "203796e4ba2689aa921b5e0cdc9e02984d88622f80fcb9acb05a118b05007be8"
+      }
+    },
+    "21.0.7": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.7%2B6/OpenJDK21U-jdk_riscv64_linux_hotspot_21.0.7_6.tar.gz",
+      "checksums": {
+        "sha256": "d75f33ee7f9e5532bce263db83443ffed7d9bae7ff3ed41e48d137808adfe513"
+      }
+    },
+    "21.0.8": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.8%2B9/OpenJDK21U-jdk_riscv64_linux_hotspot_21.0.8_9.tar.gz",
+      "checksums": {
+        "sha256": "8171d95189e675e297b5cb96c7ac6247ab4e9f48da82b13f491fc46ef5d97836"
+      }
+    },
+    "21.0.9": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.9%2B10/OpenJDK21U-jdk_riscv64_linux_hotspot_21.0.9_10.tar.gz",
+      "checksums": {
+        "sha256": "ac411d52862fe8a4a48a6c3546bebced8f4879cd728746fc4ee4b06151aa9f8b"
+      }
+    },
+    "21.0.10": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.10%2B7/OpenJDK21U-jdk_riscv64_linux_hotspot_21.0.10_7.tar.gz",
+      "checksums": {
+        "sha256": "a57fd486c3c24ed615eb91ef9421ddd38c720e7398df5a161872fb26ad825936"
+      }
+    },
+    "21.0.11": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.11%2B10/OpenJDK21U-jdk_riscv64_linux_hotspot_21.0.11_10.tar.gz",
+      "checksums": {
+        "sha256": "40c6862e6aff63fe9a03856ba0506531b516a17bdb5018464e9006ea7f0f5fe4"
+      }
+    },
+    "21.0.12": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.12%2B8/OpenJDK21U-jdk_riscv64_linux_hotspot_21.0.12_8.tar.gz",
+      "checksums": {
+        "sha256": "86f836b5a94b3354f236b72339d04418fea178c41624637dd94e510f6597c372"
+      }
+    },
+    "21.0.12.1": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.12.1%2B1/OpenJDK21U-jdk_riscv64_linux_hotspot_21.0.12.1_1.tar.gz",
+      "checksums": {
+        "sha256": "e6cac9a9f74a001bd21644461697be1ad0d06c9c69076b51984dc9f3b1bb2478"
+      }
+    },
+    "21.0.13": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13%2B9/OpenJDK21U-jdk_riscv64_linux_hotspot_21.0.13_9.tar.gz",
+      "checksums": {
+        "sha256": "639d712c96899ec84e95394f90e8b4cc6a0ad0154bbec2fe657f8da00b182013"
+      }
+    },
+    "21.0.13.1": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jdk_riscv64_linux_hotspot_21.0.13.1_2.tar.gz",
+      "checksums": {
+        "sha256": "24b41c3ece0ec72b07f95e04f2a150f7b0c645040843d3c32299cdd1e19fcb2d"
+      }
+    },
+    "22.0.0": {
+      "url": "https://github.com/adoptium/temurin22-binaries/releases/download/jdk-22%2B36/OpenJDK22U-jdk_riscv64_linux_hotspot_22_36.tar.gz",
+      "checksums": {
+        "sha256": "a190d6afbf93587f6095b2b41cebc3ab3c05f7d7d07fde8bea8fbed14cbe7d6a"
+      }
+    },
+    "22.0.1": {
+      "url": "https://github.com/adoptium/temurin22-binaries/releases/download/jdk-22.0.1%2B8/OpenJDK22U-jdk_riscv64_linux_hotspot_22.0.1_8.tar.gz",
+      "checksums": {
+        "sha256": "767bbe2b9581272b6ac435b8c62bb1c079041d6ff2a1c39552d4403b4d7170f5"
+      }
+    },
+    "22.0.2": {
+      "url": "https://github.com/adoptium/temurin22-binaries/releases/download/jdk-22.0.2%2B9/OpenJDK22U-jdk_riscv64_linux_hotspot_22.0.2_9.tar.gz",
+      "checksums": {
+        "sha256": "830a0d006c2dae95c0855aa70e193dba637831b491ccd67333322dea31bcf389"
+      }
+    },
+    "23.0.0": {
+      "url": "https://github.com/adoptium/temurin23-binaries/releases/download/jdk-23%2B37/OpenJDK23U-jdk_riscv64_linux_hotspot_23_37.tar.gz",
+      "checksums": {
+        "sha256": "d401699a92469de7bfb72909c1d11019537a0a2c21af01a8dce1831f09ef5165"
+      }
+    },
+    "23.0.1": {
+      "url": "https://github.com/adoptium/temurin23-binaries/releases/download/jdk-23.0.1%2B11/OpenJDK23U-jdk_riscv64_linux_hotspot_23.0.1_11.tar.gz",
+      "checksums": {
+        "sha256": "80d7bab9f9614bdf934c6bc441031bd1fead3aea85f16770123bd8a6bcdc52b6"
+      }
+    },
+    "23.0.2": {
+      "url": "https://github.com/adoptium/temurin23-binaries/releases/download/jdk-23.0.2%2B7/OpenJDK23U-jdk_riscv64_linux_hotspot_23.0.2_7.tar.gz",
+      "checksums": {
+        "sha256": "1e102e1e6653f8810ef6c275b0d38ea7036abd4a8709f0f916b339f65e76bb56"
+      }
+    },
+    "24.0.0": {
+      "url": "https://github.com/adoptium/temurin24-binaries/releases/download/jdk-24%2B36/OpenJDK24U-jdk_riscv64_linux_hotspot_24_36.tar.gz",
+      "checksums": {
+        "sha256": "a1d993ab0b4b80101ec2e2452bdd37735572b734c255576a47c5130eab55f09a"
+      }
+    },
+    "24.0.1": {
+      "url": "https://github.com/adoptium/temurin24-binaries/releases/download/jdk-24.0.1%2B9/OpenJDK24U-jdk_riscv64_linux_hotspot_24.0.1_9.tar.gz",
+      "checksums": {
+        "sha256": "4e953ec63e141b667e02f7179304c6553cbd13ba94b60dcadd8e45c7f309c89d"
+      }
+    },
+    "24.0.2": {
+      "url": "https://github.com/adoptium/temurin24-binaries/releases/download/jdk-24.0.2%2B12/OpenJDK24U-jdk_riscv64_linux_hotspot_24.0.2_12.tar.gz",
+      "checksums": {
+        "sha256": "93fb5af13491b5b05ac378002b8a997614dc0f422870c10d5fadcdfcbcd0b948"
+      }
+    },
+    "25.0.0": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25%2B36/OpenJDK25U-jdk_riscv64_linux_hotspot_25_36.tar.gz",
+      "checksums": {
+        "sha256": "3fc35759502b620f010a9cd2b3da8454f8a49a156ceaebb00de1fd8335682d40"
+      }
+    },
+    "25.0.1": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.1%2B8/OpenJDK25U-jdk_riscv64_linux_hotspot_25.0.1_8.tar.gz",
+      "checksums": {
+        "sha256": "6c11dfbe07ec0eb9e8c23f302dcd57c7e26f3fc7b62e15533c5e6640900e497b"
+      }
+    },
+    "25.0.2": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.2%2B10/OpenJDK25U-jdk_riscv64_linux_hotspot_25.0.2_10.tar.gz",
+      "checksums": {
+        "sha256": "168119e4fba350f4e6b3ca92450a2b90a8502b89a235a04415e9adf9f5d3164e"
+      }
+    },
+    "25.0.3": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.3%2B9/OpenJDK25U-jdk_riscv64_linux_hotspot_25.0.3_9.tar.gz",
+      "checksums": {
+        "sha256": "3b23af7f7dfe82e1dc66509cb825d82d08372f2e7f66ae85a7fdb42a4c84bfcc"
+      }
+    },
+    "25.0.4": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.4%2B7/OpenJDK25U-jdk_riscv64_linux_hotspot_25.0.4_7.tar.gz",
+      "checksums": {
+        "sha256": "c6a70ed1ebe5ff66614f71fa9070e26d5b21587f576a8cb4f818269f4f475191"
+      }
+    },
+    "25.0.4.1": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.4.1%2B1/OpenJDK25U-jdk_riscv64_linux_hotspot_25.0.4.1_1.tar.gz",
+      "checksums": {
+        "sha256": "8dbef2b12ceaecec9b5f00d7f568309b7e3525137777736abfc65900c054ccf9"
+      }
+    },
+    "25.0.5": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5%2B8/OpenJDK25U-jdk_riscv64_linux_hotspot_25.0.5_8.tar.gz",
+      "checksums": {
+        "sha256": "21d9ee84f64d845e7de888f86cc2abe3256c75853a0d5abe7fd42d6526374e90"
+      }
+    },
+    "25.0.5.1": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5.1%2B2/OpenJDK25U-jdk_riscv64_linux_hotspot_25.0.5.1_2.tar.gz",
+      "checksums": {
+        "sha256": "9da409a595a4ff2ea1159b61a3380b9c3926527a9cecf57220fd621b86150cea"
+      }
+    },
+    "26.0.0": {
+      "url": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26%2B35/OpenJDK26U-jdk_riscv64_linux_hotspot_26_35.tar.gz",
+      "checksums": {
+        "sha256": "044cd107152425e189c7094b0f1c566afddf255149c56a7758e300481923fec6"
+      }
+    },
+    "26.0.1": {
+      "url": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26.0.1%2B8/OpenJDK26U-jdk_riscv64_linux_hotspot_26.0.1_8.tar.gz",
+      "checksums": {
+        "sha256": "f1b762d6d86599627983df200f215bc970444a697159ca3fae93208756b44715"
+      }
+    },
+    "26.0.2": {
+      "url": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26.0.2%2B10/OpenJDK26U-jdk_riscv64_linux_hotspot_26.0.2_10.tar.gz",
+      "checksums": {
+        "sha256": "b247d7cb807d6b2be85c7e7bd2ba2c968cf7cbe2533a63689276c03ce51dc8d4"
+      }
+    },
+    "26.0.2.1": {
+      "url": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26.0.2.1%2B1/OpenJDK26U-jdk_riscv64_linux_hotspot_26.0.2.1_1.tar.gz",
+      "checksums": {
+        "sha256": "21812edf2d5f60e4de776d264b88d36863076e5f9e1e47e7ff66f3f939079998"
+      }
+    },
+    "27.0.0": {
+      "url": "https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27%2B35/OpenJDK27U-jdk_riscv64_linux_hotspot_27_35.tar.gz",
+      "checksums": {
+        "sha256": "270d74d7732adbaa7af4e153154126c144e6000bb736fd0985421f75075555aa"
+      }
+    },
+    "27.0.1.0.2": {
+      "url": "https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.0.2%2B1/OpenJDK27U-jdk_riscv64_linux_hotspot_27.0.1.0.2_1.tar.gz",
+      "checksums": {
+        "sha256": "e788df9ad7db79a2356539a170d09340d0fc354412ce23881eef6c6339928ce2"
+      }
+    },
+    "27.0.1.1": {
+      "url": "https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.1%2B4/OpenJDK27U-jdk_riscv64_linux_hotspot_27.0.1.1_4.tar.gz",
+      "checksums": {
+        "sha256": "8d03b2a87e5a9acf19b84d45d1195064656bbb17c5381a060d8d0ba7a3f409ed"
+      }
+    }
+  },
+  "temurin-debugimage": {
+    "17.0.11": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.11%2B9/OpenJDK17U-debugimage_riscv64_linux_hotspot_17.0.11_9.tar.gz",
+      "checksums": {
+        "sha256": "efbd87795fb77a93bd552e7948309946ce95ce8c7f3033e6d1e06a690691a162"
+      }
+    },
+    "17.0.12": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.12%2B7/OpenJDK17U-debugimage_riscv64_linux_hotspot_17.0.12_7.tar.gz",
+      "checksums": {
+        "sha256": "0a3e785b8d1519a899879dc56ab1803a88c23f67999ea6f5766da0a086ff0c7a"
+      }
+    },
+    "17.0.13": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.13%2B11/OpenJDK17U-debugimage_riscv64_linux_hotspot_17.0.13_11.tar.gz",
+      "checksums": {
+        "sha256": "f0bda1b57c3f16be67581ef34100f7f381513cd8ae8598d32041275da822760f"
+      }
+    },
+    "17.0.14": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.14%2B7/OpenJDK17U-debugimage_riscv64_linux_hotspot_17.0.14_7.tar.gz",
+      "checksums": {
+        "sha256": "c8ed7d7da492d5865aff91009c7b08448a167af761535acbff313b6a7ab14897"
+      }
+    },
+    "17.0.15": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.15%2B6/OpenJDK17U-debugimage_riscv64_linux_hotspot_17.0.15_6.tar.gz",
+      "checksums": {
+        "sha256": "d48a579c1ff5bf80cef5cc9499cc0b4ed61b32527c748116ade530f073876fce"
+      }
+    },
+    "17.0.16": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.16%2B8/OpenJDK17U-debugimage_riscv64_linux_hotspot_17.0.16_8.tar.gz",
+      "checksums": {
+        "sha256": "4da6cabe2c5370ce22042c7a00d4c659922f54f191a4916872ce7c760793fbc8"
+      }
+    },
+    "17.0.17": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.17%2B10/OpenJDK17U-debugimage_riscv64_linux_hotspot_17.0.17_10.tar.gz",
+      "checksums": {
+        "sha256": "be4468ce4fc9791bd880c5c6d927a11640abd9c2c1cea536fc761821ad8b9522"
+      }
+    },
+    "17.0.18": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.18%2B8/OpenJDK17U-debugimage_riscv64_linux_hotspot_17.0.18_8.tar.gz",
+      "checksums": {
+        "sha256": "d99a4d87a0087bf02e177925a623529d4ab4867722354561179a694d12a59fc6"
+      }
+    },
+    "17.0.19": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.19%2B10/OpenJDK17U-debugimage_riscv64_linux_hotspot_17.0.19_10.tar.gz",
+      "checksums": {
+        "sha256": "ed6eeb5fa4d1028160869a7fcf2532e491142edbeb00dcc15d072abef02205f8"
+      }
+    },
+    "17.0.20": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.20%2B8/OpenJDK17U-debugimage_riscv64_linux_hotspot_17.0.20_8.tar.gz",
+      "checksums": {
+        "sha256": "6210e82d15fbabdc7cdb6671734b6ce3594849d846a1c75c9508e83dd4cc0ff3"
+      }
+    },
+    "17.0.20.1": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.20.1%2B1/OpenJDK17U-debugimage_riscv64_linux_hotspot_17.0.20.1_1.tar.gz",
+      "checksums": {
+        "sha256": "92d73ebc1da42b5c5c07b0718e8b5f6bc8a11e189b114817a83579dd661d10ed"
+      }
+    },
+    "17.0.21": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21%2B9/OpenJDK17U-debugimage_riscv64_linux_hotspot_17.0.21_9.tar.gz",
+      "checksums": {
+        "sha256": "7e8a7bb72327ffbb28bcffe60f5513b392e78433fbef58ed0b866b8e137098d2"
+      }
+    },
+    "17.0.21.1": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21.1%2B2/OpenJDK17U-debugimage_riscv64_linux_hotspot_17.0.21.1_2.tar.gz",
+      "checksums": {
+        "sha256": "51db010691120332c6a25be3fa4ec886122904e07d6d9763154ba907b324256b"
+      }
+    },
+    "21.0.2": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.2%2B13/OpenJDK21U-debugimage_riscv64_linux_hotspot_21.0.2_13.tar.gz",
+      "checksums": {
+        "sha256": "aa8769187a96de440e9d31bb55a2bcd4e71595c120ac73d0e0230d6b2affdfbf"
+      }
+    },
+    "21.0.3": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.3%2B9/OpenJDK21U-debugimage_riscv64_linux_hotspot_21.0.3_9.tar.gz",
+      "checksums": {
+        "sha256": "b0becb8922ac27946f6e2c3e11642b039c28c8cfaa07381ea4e96939508e1cc3"
+      }
+    },
+    "21.0.4": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.4%2B7/OpenJDK21U-debugimage_riscv64_linux_hotspot_21.0.4_7.tar.gz",
+      "checksums": {
+        "sha256": "17e7de670d2c5ee1fad7a5eebe7e455eaa0f21ec9ab2a8a3cee4e3ea070c1728"
+      }
+    },
+    "21.0.5": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.5%2B11/OpenJDK21U-debugimage_riscv64_linux_hotspot_21.0.5_11.tar.gz",
+      "checksums": {
+        "sha256": "c63c63da28f1db92f31396458f000cab5566b376f5ac6b5ec5993c69247f0c1d"
+      }
+    },
+    "21.0.6": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.6%2B7/OpenJDK21U-debugimage_riscv64_linux_hotspot_21.0.6_7.tar.gz",
+      "checksums": {
+        "sha256": "ef9e97bcd9cb8b9537d888affcc0f660191e02b3f5e476b19b3bfddb3d480a8b"
+      }
+    },
+    "21.0.7": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.7%2B6/OpenJDK21U-debugimage_riscv64_linux_hotspot_21.0.7_6.tar.gz",
+      "checksums": {
+        "sha256": "79af4edec4f2d614ebbf66de57dba9c30a501b65a64c24237aaeb28aee9a11a6"
+      }
+    },
+    "21.0.8": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.8%2B9/OpenJDK21U-debugimage_riscv64_linux_hotspot_21.0.8_9.tar.gz",
+      "checksums": {
+        "sha256": "fdcb4dd50eeae8acb5501a2b7701a397b8fdbd6e5fec59e76217ecc94de173f6"
+      }
+    },
+    "21.0.9": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.9%2B10/OpenJDK21U-debugimage_riscv64_linux_hotspot_21.0.9_10.tar.gz",
+      "checksums": {
+        "sha256": "1a4913a3015f689721c870dbd99bcd6be38e9db7d3bc25fb3b505ef14893138a"
+      }
+    },
+    "21.0.10": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.10%2B7/OpenJDK21U-debugimage_riscv64_linux_hotspot_21.0.10_7.tar.gz",
+      "checksums": {
+        "sha256": "912ff780e18f0af95f8bbf4e94c445d78a121ff9ed86476d682341d6a28b8845"
+      }
+    },
+    "21.0.11": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.11%2B10/OpenJDK21U-debugimage_riscv64_linux_hotspot_21.0.11_10.tar.gz",
+      "checksums": {
+        "sha256": "eefbf2666ab157c6fd20737ce31edd670922ae97f619813dc2e431706467666f"
+      }
+    },
+    "21.0.12": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.12%2B8/OpenJDK21U-debugimage_riscv64_linux_hotspot_21.0.12_8.tar.gz",
+      "checksums": {
+        "sha256": "bed455f72243293b65611d58a0ce4417a5d2ce4693334921cf48cb25d992c724"
+      }
+    },
+    "21.0.12.1": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.12.1%2B1/OpenJDK21U-debugimage_riscv64_linux_hotspot_21.0.12.1_1.tar.gz",
+      "checksums": {
+        "sha256": "3cee94645b0eb76fa0ed8c5634983340398b9cc6c506ddde0290e59e07288052"
+      }
+    },
+    "21.0.13": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13%2B9/OpenJDK21U-debugimage_riscv64_linux_hotspot_21.0.13_9.tar.gz",
+      "checksums": {
+        "sha256": "e78ec92771d8202ff35350bed958162fa4fc78994fcda2397fb0353e68b33aa8"
+      }
+    },
+    "21.0.13.1": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-debugimage_riscv64_linux_hotspot_21.0.13.1_2.tar.gz",
+      "checksums": {
+        "sha256": "5e71a95a47ec88253ff93d4b30865de98b6f93f403f5abf21e6e00e3a789017e"
+      }
+    },
+    "22.0.0": {
+      "url": "https://github.com/adoptium/temurin22-binaries/releases/download/jdk-22%2B36/OpenJDK22U-debugimage_riscv64_linux_hotspot_22_36.tar.gz",
+      "checksums": {
+        "sha256": "cd4178cfacc79cd7b43b5263317ec0184e775f63ab44a49a52a081d0de590c30"
+      }
+    },
+    "22.0.1": {
+      "url": "https://github.com/adoptium/temurin22-binaries/releases/download/jdk-22.0.1%2B8/OpenJDK22U-debugimage_riscv64_linux_hotspot_22.0.1_8.tar.gz",
+      "checksums": {
+        "sha256": "7958cfa073df2c2242d688210f0121f3facf53c42a558c445f62c04f24df1417"
+      }
+    },
+    "22.0.2": {
+      "url": "https://github.com/adoptium/temurin22-binaries/releases/download/jdk-22.0.2%2B9/OpenJDK22U-debugimage_riscv64_linux_hotspot_22.0.2_9.tar.gz",
+      "checksums": {
+        "sha256": "d5ee98dca8a52d4228a3dd725f6df782ecd45ab9caf2e1313b0c0a4a8253cd62"
+      }
+    },
+    "23.0.0": {
+      "url": "https://github.com/adoptium/temurin23-binaries/releases/download/jdk-23%2B37/OpenJDK23U-debugimage_riscv64_linux_hotspot_23_37.tar.gz",
+      "checksums": {
+        "sha256": "55a6bfa8ecf95c3346fe7ed9e68b13996e5aef3ca7c9306e91ff416b864ee319"
+      }
+    },
+    "23.0.1": {
+      "url": "https://github.com/adoptium/temurin23-binaries/releases/download/jdk-23.0.1%2B11/OpenJDK23U-debugimage_riscv64_linux_hotspot_23.0.1_11.tar.gz",
+      "checksums": {
+        "sha256": "638cd35cacf218c3af45d85f013b10768e355a0055f1436c92f06b465c8c41e5"
+      }
+    },
+    "23.0.2": {
+      "url": "https://github.com/adoptium/temurin23-binaries/releases/download/jdk-23.0.2%2B7/OpenJDK23U-debugimage_riscv64_linux_hotspot_23.0.2_7.tar.gz",
+      "checksums": {
+        "sha256": "03ad22460ac265103b245d30d5ab7cbaa0c7a325d81fdefb4c4345da1a94badb"
+      }
+    },
+    "24.0.0": {
+      "url": "https://github.com/adoptium/temurin24-binaries/releases/download/jdk-24%2B36/OpenJDK24U-debugimage_riscv64_linux_hotspot_24_36.tar.gz",
+      "checksums": {
+        "sha256": "69cf9b2a914c8ba2ef2cc6fdef8b6bf01d786bc78c3d2ccd7b62baf1951b320a"
+      }
+    },
+    "24.0.1": {
+      "url": "https://github.com/adoptium/temurin24-binaries/releases/download/jdk-24.0.1%2B9/OpenJDK24U-debugimage_riscv64_linux_hotspot_24.0.1_9.tar.gz",
+      "checksums": {
+        "sha256": "9a25cdbf81ab9d3f347554ce706e9e8959b85df5c7728bb61c0be6a877ed9e97"
+      }
+    },
+    "24.0.2": {
+      "url": "https://github.com/adoptium/temurin24-binaries/releases/download/jdk-24.0.2%2B12/OpenJDK24U-debugimage_riscv64_linux_hotspot_24.0.2_12.tar.gz",
+      "checksums": {
+        "sha256": "876beaa1c1e8cece395ec8e2b699eda6ad9410f9cd0ed0594739eebe44f7b745"
+      }
+    },
+    "25.0.0": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25%2B36/OpenJDK25U-debugimage_riscv64_linux_hotspot_25_36.tar.gz",
+      "checksums": {
+        "sha256": "06f3fe4c549faa39c40d30e4cd2e7265a6ec9391fee6b79c762407760a0b0008"
+      }
+    },
+    "25.0.1": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.1%2B8/OpenJDK25U-debugimage_riscv64_linux_hotspot_25.0.1_8.tar.gz",
+      "checksums": {
+        "sha256": "7f317183b5e47289e5ffed32cd4180642b8a0124e760d3d259f9c3475f0d6414"
+      }
+    },
+    "25.0.2": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.2%2B10/OpenJDK25U-debugimage_riscv64_linux_hotspot_25.0.2_10.tar.gz",
+      "checksums": {
+        "sha256": "8ecf797b0a3f70190cabdff7145f513c7cdfef2fe806049d1597e1e75b8fd473"
+      }
+    },
+    "25.0.3": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.3%2B9/OpenJDK25U-debugimage_riscv64_linux_hotspot_25.0.3_9.tar.gz",
+      "checksums": {
+        "sha256": "0bb4fe6385057b4dc07ff9a037b017d0ef388f05fb07a0f2509b7a7a9addb457"
+      }
+    },
+    "25.0.4": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.4%2B7/OpenJDK25U-debugimage_riscv64_linux_hotspot_25.0.4_7.tar.gz",
+      "checksums": {
+        "sha256": "dd66d460fcec69efe2f52bc325ef17a6f4f0e632e4e0165e9fb811dfc95db714"
+      }
+    },
+    "25.0.4.1": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.4.1%2B1/OpenJDK25U-debugimage_riscv64_linux_hotspot_25.0.4.1_1.tar.gz",
+      "checksums": {
+        "sha256": "3767812ca6634c5c48013c92d311634b2ef41561a55d79d21db3665c1226ec14"
+      }
+    },
+    "25.0.5": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5%2B8/OpenJDK25U-debugimage_riscv64_linux_hotspot_25.0.5_8.tar.gz",
+      "checksums": {
+        "sha256": "495734a7bd47272602190b839188b7b1815a5e9375f7e9bb2c73b8f4cb15686b"
+      }
+    },
+    "25.0.5.1": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5.1%2B2/OpenJDK25U-debugimage_riscv64_linux_hotspot_25.0.5.1_2.tar.gz",
+      "checksums": {
+        "sha256": "c14e2e6ca03dc83d1fb954c39cf7f1b4be5a90aec8ba458f39ded6986796946a"
+      }
+    },
+    "26.0.0": {
+      "url": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26%2B35/OpenJDK26U-debugimage_riscv64_linux_hotspot_26_35.tar.gz",
+      "checksums": {
+        "sha256": "d9c054af893cef21af13e6b510aabf664d67806d083bd876e22361e84d37f450"
+      }
+    },
+    "26.0.1": {
+      "url": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26.0.1%2B8/OpenJDK26U-debugimage_riscv64_linux_hotspot_26.0.1_8.tar.gz",
+      "checksums": {
+        "sha256": "351f19fc1c6989760f52d5c41e0277761d71aa7c3655b62c3cf8ac576ac55443"
+      }
+    },
+    "26.0.2": {
+      "url": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26.0.2%2B10/OpenJDK26U-debugimage_riscv64_linux_hotspot_26.0.2_10.tar.gz",
+      "checksums": {
+        "sha256": "76b1371f3ab1395a9c3bf544bb3b5de38929dc517e9a8a378d8180b817e76bc6"
+      }
+    },
+    "26.0.2.1": {
+      "url": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26.0.2.1%2B1/OpenJDK26U-debugimage_riscv64_linux_hotspot_26.0.2.1_1.tar.gz",
+      "checksums": {
+        "sha256": "d341d840309ba43da374ea172779b9010f4a19998b083175974f6bc9ac57b84d"
+      }
+    },
+    "27.0.0": {
+      "url": "https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27%2B35/OpenJDK27U-debugimage_riscv64_linux_hotspot_27_35.tar.gz",
+      "checksums": {
+        "sha256": "1bfa1c2d69acf037d0a273e98bd9563fd4f4f4cf9c8ef86f87cffa2b86bfc673"
+      }
+    },
+    "27.0.1.0.2": {
+      "url": "https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.0.2%2B1/OpenJDK27U-debugimage_riscv64_linux_hotspot_27.0.1.0.2_1.tar.gz",
+      "checksums": {
+        "sha256": "c45c739b6384fa273e4966f7a8b49d18414e9611c92708f861508aa5816245ae"
+      }
+    },
+    "27.0.1.1": {
+      "url": "https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.1%2B4/OpenJDK27U-debugimage_riscv64_linux_hotspot_27.0.1.1_4.tar.gz",
+      "checksums": {
+        "sha256": "308f3dd39e40ccf56393ed43971a456f70676c8ef2678fa6326a648c40afb3ca"
+      }
+    }
+  },
+  "temurin-jre": {
+    "17.0.11": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.11%2B9/OpenJDK17U-jre_riscv64_linux_hotspot_17.0.11_9.tar.gz",
+      "checksums": {
+        "sha256": "e814bfe176ee1d1dc8054571070a0f98fc6a87477382d84df7c6bed27622f97e"
+      }
+    },
+    "17.0.12": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.12%2B7/OpenJDK17U-jre_riscv64_linux_hotspot_17.0.12_7.tar.gz",
+      "checksums": {
+        "sha256": "2d1ed42918305a1a0754a6e1e9294c7d4d7fda4bff6dba7bc5682037d860dbc9"
+      }
+    },
+    "17.0.13": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.13%2B11/OpenJDK17U-jre_riscv64_linux_hotspot_17.0.13_11.tar.gz",
+      "checksums": {
+        "sha256": "f6f3e71e5452b764aad47e6ffa4f0b26fcfe69bd9eb07fbd468343f9dd5f17b5"
+      }
+    },
+    "17.0.14": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.14%2B7/OpenJDK17U-jre_riscv64_linux_hotspot_17.0.14_7.tar.gz",
+      "checksums": {
+        "sha256": "2f77e44aa9fec9cf35b0b1fd492055e7fec0a3ea4d4338def6b42bd46d485e02"
+      }
+    },
+    "17.0.15": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.15%2B6/OpenJDK17U-jre_riscv64_linux_hotspot_17.0.15_6.tar.gz",
+      "checksums": {
+        "sha256": "392d179be0f9fde0b74aeb1f308be8324c2aa8c970a5c5ea456993fcbb7aa798"
+      }
+    },
+    "17.0.16": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.16%2B8/OpenJDK17U-jre_riscv64_linux_hotspot_17.0.16_8.tar.gz",
+      "checksums": {
+        "sha256": "f79ef9103ca89faae1d46794cd719b3a8d73079f63df977c92307b7ff9c3d726"
+      }
+    },
+    "17.0.17": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.17%2B10/OpenJDK17U-jre_riscv64_linux_hotspot_17.0.17_10.tar.gz",
+      "checksums": {
+        "sha256": "2876b04be597a748d5daaa5e1e73a32e9e84cb1b98c1760ff79fb3a53e032de7"
+      }
+    },
+    "17.0.18": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.18%2B8/OpenJDK17U-jre_riscv64_linux_hotspot_17.0.18_8.tar.gz",
+      "checksums": {
+        "sha256": "2c12bc1a94c04702935f61f5d15e4950c1ae3f02936931fcc15affc3d22f5d48"
+      }
+    },
+    "17.0.19": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.19%2B10/OpenJDK17U-jre_riscv64_linux_hotspot_17.0.19_10.tar.gz",
+      "checksums": {
+        "sha256": "08c8c193fc2e8e6eb4450d3ddcefa78889eef338b2bbc0b30e5a6d586fc6d646"
+      }
+    },
+    "17.0.20": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.20%2B8/OpenJDK17U-jre_riscv64_linux_hotspot_17.0.20_8.tar.gz",
+      "checksums": {
+        "sha256": "9c018e609c1f851018f053bb634e14473e8c0b6532aae400a105aa4d52c84d42"
+      }
+    },
+    "17.0.20.1": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.20.1%2B1/OpenJDK17U-jre_riscv64_linux_hotspot_17.0.20.1_1.tar.gz",
+      "checksums": {
+        "sha256": "79c40c11fbad2b6771d08b9d4a7328bedfe49660b711930d3fe6529e5f28f99f"
+      }
+    },
+    "17.0.21": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21%2B9/OpenJDK17U-jre_riscv64_linux_hotspot_17.0.21_9.tar.gz",
+      "checksums": {
+        "sha256": "106afdb1779c2187312717f76d116b6920b96bf8acf8c4b9055655cd7d01415a"
+      }
+    },
+    "17.0.21.1": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21.1%2B2/OpenJDK17U-jre_riscv64_linux_hotspot_17.0.21.1_2.tar.gz",
+      "checksums": {
+        "sha256": "60be47f13856b513ae19e546225ef6a5d869dc1e0efc67b60e7eb929033a418e"
+      }
+    },
+    "21.0.2": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.2%2B13/OpenJDK21U-jre_riscv64_linux_hotspot_21.0.2_13.tar.gz",
+      "checksums": {
+        "sha256": "efdeca282553229aa20d909ab9f5fb14eee52b56067a5598e6c649ef5f99a63d"
+      }
+    },
+    "21.0.3": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.3%2B9/OpenJDK21U-jre_riscv64_linux_hotspot_21.0.3_9.tar.gz",
+      "checksums": {
+        "sha256": "83cae236bf823b6d6525a255f1e4ebd7bdb2e40e3778d1eb4d34b43478a680f9"
+      }
+    },
+    "21.0.4": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.4%2B7/OpenJDK21U-jre_riscv64_linux_hotspot_21.0.4_7.tar.gz",
+      "checksums": {
+        "sha256": "bf814344429f53d11f8aace14d326e2580ea6e66dd81b109c79160bd41735237"
+      }
+    },
+    "21.0.5": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.5%2B11/OpenJDK21U-jre_riscv64_linux_hotspot_21.0.5_11.tar.gz",
+      "checksums": {
+        "sha256": "c6fe71bb6ce61366242073e3904c4f51613252a885d54be81c65d3fadd2c5b7c"
+      }
+    },
+    "21.0.6": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.6%2B7/OpenJDK21U-jre_riscv64_linux_hotspot_21.0.6_7.tar.gz",
+      "checksums": {
+        "sha256": "a8d219a4a97f9c53ba88cb8927910005d4f3d08a87ab1bdebff921ef41afa93d"
+      }
+    },
+    "21.0.7": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.7%2B6/OpenJDK21U-jre_riscv64_linux_hotspot_21.0.7_6.tar.gz",
+      "checksums": {
+        "sha256": "8fd14594d0ad8576ba9b698fd10df4a297c548cfdc81cfbe52ac660aeaf5e2b2"
+      }
+    },
+    "21.0.8": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.8%2B9/OpenJDK21U-jre_riscv64_linux_hotspot_21.0.8_9.tar.gz",
+      "checksums": {
+        "sha256": "1c87410971cd7c3cd175bfe81cfecbe83462a64291caf1055cdcc0feb56e907d"
+      }
+    },
+    "21.0.9": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.9%2B10/OpenJDK21U-jre_riscv64_linux_hotspot_21.0.9_10.tar.gz",
+      "checksums": {
+        "sha256": "bf821d8240e5d660f0c7e1ffa4f62e4b2dbf72c3d2245d9371160f61389b5fa4"
+      }
+    },
+    "21.0.10": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.10%2B7/OpenJDK21U-jre_riscv64_linux_hotspot_21.0.10_7.tar.gz",
+      "checksums": {
+        "sha256": "02cf763836c14bad4d689eb3b4efd691657de753dba07193cd1fb8691c8fe7b8"
+      }
+    },
+    "21.0.11": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.11%2B10/OpenJDK21U-jre_riscv64_linux_hotspot_21.0.11_10.tar.gz",
+      "checksums": {
+        "sha256": "f3d8843c5a1b77ded3353e0df85d803d84b9faa5ece20673564e7c47fc4591d9"
+      }
+    },
+    "21.0.12": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.12%2B8/OpenJDK21U-jre_riscv64_linux_hotspot_21.0.12_8.tar.gz",
+      "checksums": {
+        "sha256": "e1fabd17fd266409221323a754b0a5467a0bdc118b06302646f7b795cd49d95a"
+      }
+    },
+    "21.0.12.1": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.12.1%2B1/OpenJDK21U-jre_riscv64_linux_hotspot_21.0.12.1_1.tar.gz",
+      "checksums": {
+        "sha256": "7b0731083e1f298d2216b266bfbb2ea600482cc025362af4129aaed758afc611"
+      }
+    },
+    "21.0.13": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13%2B9/OpenJDK21U-jre_riscv64_linux_hotspot_21.0.13_9.tar.gz",
+      "checksums": {
+        "sha256": "40c66736338abeb8b633d50036e5f83e3a3f55654723f31589fa09c081eec118"
+      }
+    },
+    "21.0.13.1": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jre_riscv64_linux_hotspot_21.0.13.1_2.tar.gz",
+      "checksums": {
+        "sha256": "bc5acf3fb17a177e808cddad7c0b33613425fc0e5bf737212ab5de2a09283a80"
+      }
+    },
+    "22.0.0": {
+      "url": "https://github.com/adoptium/temurin22-binaries/releases/download/jdk-22%2B36/OpenJDK22U-jre_riscv64_linux_hotspot_22_36.tar.gz",
+      "checksums": {
+        "sha256": "a41a16ef998fa986fabe27588a435649eb7656a2235d546b5c8eb06938fb7a90"
+      }
+    },
+    "22.0.1": {
+      "url": "https://github.com/adoptium/temurin22-binaries/releases/download/jdk-22.0.1%2B8/OpenJDK22U-jre_riscv64_linux_hotspot_22.0.1_8.tar.gz",
+      "checksums": {
+        "sha256": "15193b64eac9a5ade9fc7d20fe90b9769887c0195afb20442d2a6adeb07c140f"
+      }
+    },
+    "22.0.2": {
+      "url": "https://github.com/adoptium/temurin22-binaries/releases/download/jdk-22.0.2%2B9/OpenJDK22U-jre_riscv64_linux_hotspot_22.0.2_9.tar.gz",
+      "checksums": {
+        "sha256": "81aacc0ae75e65846e6207edf41b8c5927673eba5588eebc5ba8076ca9a6041c"
+      }
+    },
+    "23.0.0": {
+      "url": "https://github.com/adoptium/temurin23-binaries/releases/download/jdk-23%2B37/OpenJDK23U-jre_riscv64_linux_hotspot_23_37.tar.gz",
+      "checksums": {
+        "sha256": "ca32d942ef5357fb948604cd8aea5c597130cf7fdf6ddee267b4aa99406ee471"
+      }
+    },
+    "23.0.1": {
+      "url": "https://github.com/adoptium/temurin23-binaries/releases/download/jdk-23.0.1%2B11/OpenJDK23U-jre_riscv64_linux_hotspot_23.0.1_11.tar.gz",
+      "checksums": {
+        "sha256": "cf65a926c2d7cbdbaa63242a8d20ce747335e7260eaaabd7bb52d51c099fda9a"
+      }
+    },
+    "23.0.2": {
+      "url": "https://github.com/adoptium/temurin23-binaries/releases/download/jdk-23.0.2%2B7/OpenJDK23U-jre_riscv64_linux_hotspot_23.0.2_7.tar.gz",
+      "checksums": {
+        "sha256": "c2c8f8add6af6518cfc565ec0a7410e031301b91f2d8bd594303d7f04680da4e"
+      }
+    },
+    "24.0.0": {
+      "url": "https://github.com/adoptium/temurin24-binaries/releases/download/jdk-24%2B36/OpenJDK24U-jre_riscv64_linux_hotspot_24_36.tar.gz",
+      "checksums": {
+        "sha256": "3a670b2116cfc7e806ebccf6ad3b5601936581afc666587653c47e642c0acf19"
+      }
+    },
+    "24.0.1": {
+      "url": "https://github.com/adoptium/temurin24-binaries/releases/download/jdk-24.0.1%2B9/OpenJDK24U-jre_riscv64_linux_hotspot_24.0.1_9.tar.gz",
+      "checksums": {
+        "sha256": "f61ecea7d2b74036b51ba5f173137344ea3909c92eebe75a1f2b0ecec2037fa0"
+      }
+    },
+    "24.0.2": {
+      "url": "https://github.com/adoptium/temurin24-binaries/releases/download/jdk-24.0.2%2B12/OpenJDK24U-jre_riscv64_linux_hotspot_24.0.2_12.tar.gz",
+      "checksums": {
+        "sha256": "4a1177077bc5937ec93cfaaff60fd212a8591af241827869c73f87949a1268e9"
+      }
+    },
+    "25.0.0": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25%2B36/OpenJDK25U-jre_riscv64_linux_hotspot_25_36.tar.gz",
+      "checksums": {
+        "sha256": "3ec1d5906104fb273821a5865235b673fcd2b55674c5aee68d15b429fdc7837c"
+      }
+    },
+    "25.0.1": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.1%2B8/OpenJDK25U-jre_riscv64_linux_hotspot_25.0.1_8.tar.gz",
+      "checksums": {
+        "sha256": "31af8beb1071d499bf4d55d4709aef49055e854c3f6b505d01296f947fde3b8f"
+      }
+    },
+    "25.0.2": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.2%2B10/OpenJDK25U-jre_riscv64_linux_hotspot_25.0.2_10.tar.gz",
+      "checksums": {
+        "sha256": "0be0aa0a9578d229c2de2e9e05741d1c0726185a2017f8ce2249989f79dc9562"
+      }
+    },
+    "25.0.3": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.3%2B9/OpenJDK25U-jre_riscv64_linux_hotspot_25.0.3_9.tar.gz",
+      "checksums": {
+        "sha256": "8325460857162b85050622962cee64cbc441ca9baf07f93a7535fd3f9962ca33"
+      }
+    },
+    "25.0.4": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.4%2B7/OpenJDK25U-jre_riscv64_linux_hotspot_25.0.4_7.tar.gz",
+      "checksums": {
+        "sha256": "ee3e62f50e2bdd5b65f9f8937b33d862846d0245bc1be0dd8e3a99ea10fce32a"
+      }
+    },
+    "25.0.4.1": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.4.1%2B1/OpenJDK25U-jre_riscv64_linux_hotspot_25.0.4.1_1.tar.gz",
+      "checksums": {
+        "sha256": "dcf12c8c5e0b49bbae7978f42ca6671e10671db7509f406a0f0e65e3b3dc65a9"
+      }
+    },
+    "25.0.5": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5%2B8/OpenJDK25U-jre_riscv64_linux_hotspot_25.0.5_8.tar.gz",
+      "checksums": {
+        "sha256": "224c72d235b0b9ae49e642ae75ade8d8ed69ff693b9ae2fa7cef8e0e48760289"
+      }
+    },
+    "25.0.5.1": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5.1%2B2/OpenJDK25U-jre_riscv64_linux_hotspot_25.0.5.1_2.tar.gz",
+      "checksums": {
+        "sha256": "0748da253ca1ed7a936d7149a553809217ae6e32f863047a258beb8bd44a4b70"
+      }
+    },
+    "26.0.0": {
+      "url": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26%2B35/OpenJDK26U-jre_riscv64_linux_hotspot_26_35.tar.gz",
+      "checksums": {
+        "sha256": "6b53b35f4995c1fe200e4ebd711393d8bcab18f948fcbbf4e0590b1825775630"
+      }
+    },
+    "26.0.1": {
+      "url": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26.0.1%2B8/OpenJDK26U-jre_riscv64_linux_hotspot_26.0.1_8.tar.gz",
+      "checksums": {
+        "sha256": "277d00ea87cf0ec0ede6736007b2fb44432fac754613df4649e61f385beb55f0"
+      }
+    },
+    "26.0.2": {
+      "url": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26.0.2%2B10/OpenJDK26U-jre_riscv64_linux_hotspot_26.0.2_10.tar.gz",
+      "checksums": {
+        "sha256": "781e70f2ae6c82a99d09cd2beeed55fc9f87f9ec998c12fc1bee7378c01d3fbe"
+      }
+    },
+    "26.0.2.1": {
+      "url": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26.0.2.1%2B1/OpenJDK26U-jre_riscv64_linux_hotspot_26.0.2.1_1.tar.gz",
+      "checksums": {
+        "sha256": "b3776588fe31947ea9234882203813187cf1b0449a4a98648bbacd6789c92f7f"
+      }
+    },
+    "27.0.0": {
+      "url": "https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27%2B35/OpenJDK27U-jre_riscv64_linux_hotspot_27_35.tar.gz",
+      "checksums": {
+        "sha256": "e3fda3a63acd66f70995b09016734f5f9b61d140f1c08207d2bd4195ef9b7267"
+      }
+    },
+    "27.0.1.0.2": {
+      "url": "https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.0.2%2B1/OpenJDK27U-jre_riscv64_linux_hotspot_27.0.1.0.2_1.tar.gz",
+      "checksums": {
+        "sha256": "1455db032a7eb3f004d6fa7bc95b8f6e4f4aeda4213ee5d4456b4a2b2bdf629d"
+      }
+    },
+    "27.0.1.1": {
+      "url": "https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.1%2B4/OpenJDK27U-jre_riscv64_linux_hotspot_27.0.1.1_4.tar.gz",
+      "checksums": {
+        "sha256": "0c5abe370f23c1899afc9d87c18fa5231282380b335ae1ac5125be23b9221b32"
+      }
+    }
+  },
+  "temurin-testimage": {
+    "17.0.11": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.11%2B9/OpenJDK17U-testimage_riscv64_linux_hotspot_17.0.11_9.tar.gz",
+      "checksums": {
+        "sha256": "a6a3a9778233850ac352b493e5a8511d5cf8a83007d9cf8f6dbebb540c921af3"
+      }
+    },
+    "17.0.12": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.12%2B7/OpenJDK17U-testimage_riscv64_linux_hotspot_17.0.12_7.tar.gz",
+      "checksums": {
+        "sha256": "adf826582a6a2c76a6a79f5a99f26a494f6a72f19723fc2429b93055373a2dea"
+      }
+    },
+    "17.0.13": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.13%2B11/OpenJDK17U-testimage_riscv64_linux_hotspot_17.0.13_11.tar.gz",
+      "checksums": {
+        "sha256": "c3fb01c87a5fcd959606478c478f50524c9f5ca0f02a35a8349d459f5a559deb"
+      }
+    },
+    "17.0.14": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.14%2B7/OpenJDK17U-testimage_riscv64_linux_hotspot_17.0.14_7.tar.gz",
+      "checksums": {
+        "sha256": "35578423eb4fb786c2d6e190d5e661d1b712b60fda647091c575413e24f73553"
+      }
+    },
+    "17.0.15": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.15%2B6/OpenJDK17U-testimage_riscv64_linux_hotspot_17.0.15_6.tar.gz",
+      "checksums": {
+        "sha256": "b0a1b960144429587d0e0ba79d971f7563640d381551129c5fac1c02f474d94a"
+      }
+    },
+    "17.0.16": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.16%2B8/OpenJDK17U-testimage_riscv64_linux_hotspot_17.0.16_8.tar.gz",
+      "checksums": {
+        "sha256": "91eb6b753ef40ad18b0451488ab923947eaa077b2e3fc263b8f7c8fe27858859"
+      }
+    },
+    "17.0.17": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.17%2B10/OpenJDK17U-testimage_riscv64_linux_hotspot_17.0.17_10.tar.gz",
+      "checksums": {
+        "sha256": "bcbb2997c8d16002969e441a3591d81ea4b368bebead1175305254f11adef30d"
+      }
+    },
+    "17.0.18": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.18%2B8/OpenJDK17U-testimage_riscv64_linux_hotspot_17.0.18_8.tar.gz",
+      "checksums": {
+        "sha256": "2d47890d3a3f36ae99fdde9f81934a554929d4f70678f721479dc42101b56d38"
+      }
+    },
+    "17.0.19": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.19%2B10/OpenJDK17U-testimage_riscv64_linux_hotspot_17.0.19_10.tar.gz",
+      "checksums": {
+        "sha256": "d5a81feb40ca7e6db5998a4fa66dac68e2b571d08b653a48ee7119b43def0395"
+      }
+    },
+    "17.0.20": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.20%2B8/OpenJDK17U-testimage_riscv64_linux_hotspot_17.0.20_8.tar.gz",
+      "checksums": {
+        "sha256": "d0684ad186a0b577f1da1666e02e4700122a85648fab5d7d3775643b2b06e868"
+      }
+    },
+    "17.0.20.1": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.20.1%2B1/OpenJDK17U-testimage_riscv64_linux_hotspot_17.0.20.1_1.tar.gz",
+      "checksums": {
+        "sha256": "95135835bc605aacbb2dc721a70feb74652b3009d0d48ddf647bb5c10c64b35c"
+      }
+    },
+    "17.0.21": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21%2B9/OpenJDK17U-testimage_riscv64_linux_hotspot_17.0.21_9.tar.gz",
+      "checksums": {
+        "sha256": "d51b596b9f8f461f198ed9a5d6fdd6b4996b9bda26df4e3a89056a1420700d3b"
+      }
+    },
+    "17.0.21.1": {
+      "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21.1%2B2/OpenJDK17U-testimage_riscv64_linux_hotspot_17.0.21.1_2.tar.gz",
+      "checksums": {
+        "sha256": "37119a558288ea6cf7f4c495f54d29fe30fe5e987b00a5051c31a8e910b27c8b"
+      }
+    },
+    "21.0.2": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.2%2B13/OpenJDK21U-testimage_riscv64_linux_hotspot_21.0.2_13.tar.gz",
+      "checksums": {
+        "sha256": "4e4e2f0ba2599cf4b39183f842f38f279b7be63470b612a555e6fb086d9fd70d"
+      }
+    },
+    "21.0.3": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.3%2B9/OpenJDK21U-testimage_riscv64_linux_hotspot_21.0.3_9.tar.gz",
+      "checksums": {
+        "sha256": "00c93529703cda3e6efee86169cd0666c1b15cac557eee06f5696f62867b53a8"
+      }
+    },
+    "21.0.4": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.4%2B7/OpenJDK21U-testimage_riscv64_linux_hotspot_21.0.4_7.tar.gz",
+      "checksums": {
+        "sha256": "6920570b06f8d29d3c1c8eabc6e9f6aa9b4eaa4585e035b3192d3ce6dec7fbab"
+      }
+    },
+    "21.0.5": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.5%2B11/OpenJDK21U-testimage_riscv64_linux_hotspot_21.0.5_11.tar.gz",
+      "checksums": {
+        "sha256": "5e67679c235a97a06089e889eff322926040d427defeb01497d441bee3a72372"
+      }
+    },
+    "21.0.6": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.6%2B7/OpenJDK21U-testimage_riscv64_linux_hotspot_21.0.6_7.tar.gz",
+      "checksums": {
+        "sha256": "97a9aecb7430123bfa5cda53f11b2e44bc3808612eb95c5e6a9f363582ef3e95"
+      }
+    },
+    "21.0.7": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.7%2B6/OpenJDK21U-testimage_riscv64_linux_hotspot_21.0.7_6.tar.gz",
+      "checksums": {
+        "sha256": "3e372e952de9050fcea8151ae563c7e44216acc9b35655713c88bda100118758"
+      }
+    },
+    "21.0.8": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.8%2B9/OpenJDK21U-testimage_riscv64_linux_hotspot_21.0.8_9.tar.gz",
+      "checksums": {
+        "sha256": "a83edb91276c3cb6f40f22ca3737ee9521737fc9b8b0a2d9d773987c97332023"
+      }
+    },
+    "21.0.9": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.9%2B10/OpenJDK21U-testimage_riscv64_linux_hotspot_21.0.9_10.tar.gz",
+      "checksums": {
+        "sha256": "05985562db26adc81d216928bae3e73f72795d5372be516b68b902f7d2c3dddc"
+      }
+    },
+    "21.0.10": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.10%2B7/OpenJDK21U-testimage_riscv64_linux_hotspot_21.0.10_7.tar.gz",
+      "checksums": {
+        "sha256": "aa9527c854831ed3532e6c91b728d1db11c8ef1fa4d79f632e0dab89359e206a"
+      }
+    },
+    "21.0.11": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.11%2B10/OpenJDK21U-testimage_riscv64_linux_hotspot_21.0.11_10.tar.gz",
+      "checksums": {
+        "sha256": "87185a379c9e0eebf2615a6960e66262be7deb0a6e3a549981e28731362a620b"
+      }
+    },
+    "21.0.12": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.12%2B8/OpenJDK21U-testimage_riscv64_linux_hotspot_21.0.12_8.tar.gz",
+      "checksums": {
+        "sha256": "4172dd7301b0c945d6fbaa95520569d62521329a3e4993976fb6727008d788ff"
+      }
+    },
+    "21.0.12.1": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.12.1%2B1/OpenJDK21U-testimage_riscv64_linux_hotspot_21.0.12.1_1.tar.gz",
+      "checksums": {
+        "sha256": "3c5531faf8c2c703d46cd874fdcafd78c949e4c3f302f0b828979447565069f2"
+      }
+    },
+    "21.0.13": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13%2B9/OpenJDK21U-testimage_riscv64_linux_hotspot_21.0.13_9.tar.gz",
+      "checksums": {
+        "sha256": "8edd30c7edf489f4c752db04376d35db4726d8282811085d852f3e583e91e746"
+      }
+    },
+    "21.0.13.1": {
+      "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-testimage_riscv64_linux_hotspot_21.0.13.1_2.tar.gz",
+      "checksums": {
+        "sha256": "590b9655423a4e4ffa1f7941d566a76725956d4e0837c5fd74f24e7a45c8a8cb"
+      }
+    },
+    "22.0.0": {
+      "url": "https://github.com/adoptium/temurin22-binaries/releases/download/jdk-22%2B36/OpenJDK22U-testimage_riscv64_linux_hotspot_22_36.tar.gz",
+      "checksums": {
+        "sha256": "c434f11af776afc1d0f72f19e2dc33d17cc3cedf76ef2012ff6bcf1f9f773a55"
+      }
+    },
+    "22.0.1": {
+      "url": "https://github.com/adoptium/temurin22-binaries/releases/download/jdk-22.0.1%2B8/OpenJDK22U-testimage_riscv64_linux_hotspot_22.0.1_8.tar.gz",
+      "checksums": {
+        "sha256": "aafb83094095e9a0c9abbf5ab25b7e07b41e4ed10d51704a5fe19d1d16bc9de9"
+      }
+    },
+    "22.0.2": {
+      "url": "https://github.com/adoptium/temurin22-binaries/releases/download/jdk-22.0.2%2B9/OpenJDK22U-testimage_riscv64_linux_hotspot_22.0.2_9.tar.gz",
+      "checksums": {
+        "sha256": "a2b32df4edc628b910d76898814e3e95cb75169447d4f7e861ede055ab3e1b58"
+      }
+    },
+    "23.0.0": {
+      "url": "https://github.com/adoptium/temurin23-binaries/releases/download/jdk-23%2B37/OpenJDK23U-testimage_riscv64_linux_hotspot_23_37.tar.gz",
+      "checksums": {
+        "sha256": "0354d85bf9204734adbe01ec84a7567decec80193f804bf8f0f37a962ab62dbb"
+      }
+    },
+    "23.0.1": {
+      "url": "https://github.com/adoptium/temurin23-binaries/releases/download/jdk-23.0.1%2B11/OpenJDK23U-testimage_riscv64_linux_hotspot_23.0.1_11.tar.gz",
+      "checksums": {
+        "sha256": "35fd73fcf9c96ece91563190e5f696a741527c758992c912bedd434b139f8610"
+      }
+    },
+    "23.0.2": {
+      "url": "https://github.com/adoptium/temurin23-binaries/releases/download/jdk-23.0.2%2B7/OpenJDK23U-testimage_riscv64_linux_hotspot_23.0.2_7.tar.gz",
+      "checksums": {
+        "sha256": "c97e819ba5b5e1b29c545fad5399d8e028aff72c1ab8a2be5cb883c9041870aa"
+      }
+    },
+    "24.0.0": {
+      "url": "https://github.com/adoptium/temurin24-binaries/releases/download/jdk-24%2B36/OpenJDK24U-testimage_riscv64_linux_hotspot_24_36.tar.gz",
+      "checksums": {
+        "sha256": "56b7790474bb9a05127cd1bd60da5b470fcfc198806932bd968309b6b2efb967"
+      }
+    },
+    "24.0.1": {
+      "url": "https://github.com/adoptium/temurin24-binaries/releases/download/jdk-24.0.1%2B9/OpenJDK24U-testimage_riscv64_linux_hotspot_24.0.1_9.tar.gz",
+      "checksums": {
+        "sha256": "95361a6667961c4baa106e95dfda13cd904bbcd1668b9697a063d70560176c35"
+      }
+    },
+    "24.0.2": {
+      "url": "https://github.com/adoptium/temurin24-binaries/releases/download/jdk-24.0.2%2B12/OpenJDK24U-testimage_riscv64_linux_hotspot_24.0.2_12.tar.gz",
+      "checksums": {
+        "sha256": "35bf817b5a825c5cedf62cbd5889e53ad54728968899b96285c90a0c3f9dfed0"
+      }
+    },
+    "25.0.0": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25%2B36/OpenJDK25U-testimage_riscv64_linux_hotspot_25_36.tar.gz",
+      "checksums": {
+        "sha256": "ca55eddfcca87e0e5016e01e3dc89ac29be60f2bf30b576dac800d25c46d97d0"
+      }
+    },
+    "25.0.1": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.1%2B8/OpenJDK25U-testimage_riscv64_linux_hotspot_25.0.1_8.tar.gz",
+      "checksums": {
+        "sha256": "d29feafb6321c9791988edeb20b1b3a06f37fc7993575b31eaff81975b4d3d15"
+      }
+    },
+    "25.0.2": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.2%2B10/OpenJDK25U-testimage_riscv64_linux_hotspot_25.0.2_10.tar.gz",
+      "checksums": {
+        "sha256": "e47105324bf0c7ee88b129ec68c5e592b4151b191690cae6e5481e6348b52cbc"
+      }
+    },
+    "25.0.3": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.3%2B9/OpenJDK25U-testimage_riscv64_linux_hotspot_25.0.3_9.tar.gz",
+      "checksums": {
+        "sha256": "d48d26ad93d0738a4312898206b55a0866b76e8dbf09ea197ca039900fa5c2bc"
+      }
+    },
+    "25.0.4": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.4%2B7/OpenJDK25U-testimage_riscv64_linux_hotspot_25.0.4_7.tar.gz",
+      "checksums": {
+        "sha256": "11ae0e3b8d5d964ae11133a22ea536517f93f1d091bec476698d179957056004"
+      }
+    },
+    "25.0.4.1": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.4.1%2B1/OpenJDK25U-testimage_riscv64_linux_hotspot_25.0.4.1_1.tar.gz",
+      "checksums": {
+        "sha256": "9fe3cd92c9aad60cfa5265f33bdb8fddd4ebdba4071958c83f9428ca6c0938fe"
+      }
+    },
+    "25.0.5": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5%2B8/OpenJDK25U-testimage_riscv64_linux_hotspot_25.0.5_8.tar.gz",
+      "checksums": {
+        "sha256": "ca6ee553f5f9709e89a2fd06abc0e6274cd250682878cd0f89db5b51d5d98b59"
+      }
+    },
+    "25.0.5.1": {
+      "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5.1%2B2/OpenJDK25U-testimage_riscv64_linux_hotspot_25.0.5.1_2.tar.gz",
+      "checksums": {
+        "sha256": "9f00eefbcca6fab9d227745df2dbcdf2809e74df7a97b06cd7a0bd92725d5401"
+      }
+    },
+    "26.0.0": {
+      "url": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26%2B35/OpenJDK26U-testimage_riscv64_linux_hotspot_26_35.tar.gz",
+      "checksums": {
+        "sha256": "ae81517b9de80d0921fca0e5efd4017aecd848de2637002b8698e03d99cbb29d"
+      }
+    },
+    "26.0.1": {
+      "url": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26.0.1%2B8/OpenJDK26U-testimage_riscv64_linux_hotspot_26.0.1_8.tar.gz",
+      "checksums": {
+        "sha256": "537898d87e41d3eab78bfb4adf53c0a9a6598d64cef4411bb92e4059b575e29d"
+      }
+    },
+    "26.0.2": {
+      "url": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26.0.2%2B10/OpenJDK26U-testimage_riscv64_linux_hotspot_26.0.2_10.tar.gz",
+      "checksums": {
+        "sha256": "39a88fe320f8d693367ad157fa098f3cb6353985ece71e4e5665a0e706805407"
+      }
+    },
+    "26.0.2.1": {
+      "url": "https://github.com/adoptium/temurin26-binaries/releases/download/jdk-26.0.2.1%2B1/OpenJDK26U-testimage_riscv64_linux_hotspot_26.0.2.1_1.tar.gz",
+      "checksums": {
+        "sha256": "00d495b83ec27e7516c8f807f40b48b7f294618292830e7ccc92a7942630fd8b"
+      }
+    },
+    "27.0.0": {
+      "url": "https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27%2B35/OpenJDK27U-testimage_riscv64_linux_hotspot_27_35.tar.gz",
+      "checksums": {
+        "sha256": "90009144a0ee88e2c58727672d8b24e5e7853d5bf8a06c573fefb5e0cfaf573d"
+      }
+    },
+    "27.0.1.0.2": {
+      "url": "https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.0.2%2B1/OpenJDK27U-testimage_riscv64_linux_hotspot_27.0.1.0.2_1.tar.gz",
+      "checksums": {
+        "sha256": "5c1a8599d6a20f59ef778da1df5a60231b82ecce618ca1b4f727ee7c15abca7d"
+      }
+    },
+    "27.0.1.1": {
+      "url": "https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.1%2B4/OpenJDK27U-testimage_riscv64_linux_hotspot_27.0.1.1_4.tar.gz",
+      "checksums": {
+        "sha256": "b410179f48114ca8cff303f87715b3fb8e6062132ce8fdd462b11cd7538f2939"
+      }
+    }
+  }
+}

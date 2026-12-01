@@ -618,6 +618,90 @@
     }
   },
   "adoptium": {
+    "8.0-181": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u181-b13/OpenJDK8U-jdk_x86-32_windows_hotspot_8u181b13.zip",
+      "checksums": {
+        "sha256": "f56ad16dc6926fd98d706e6c6fb4a632b154193127552a1f752a30acf0024c20"
+      }
+    },
+    "8.0-192": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u192-b12/OpenJDK8U-jdk_x86-32_windows_hotspot_8u192b12.zip",
+      "checksums": {
+        "sha256": "b66af9af7440788c364029d209aec568cbdd2b097f85b7c7c65961e4ff1a1c7f"
+      }
+    },
+    "8.0-202": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u202-b08/OpenJDK8U-jdk_x86-32_windows_hotspot_8u202b08.zip",
+      "checksums": {
+        "sha256": "5c79d4b324b4d5c40317427a95fd5d1f42b329e948b1307c7d93cd4ec2a12b42"
+      }
+    },
+    "8.0-212": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u212-b03/OpenJDK8U-jdk_x86-32_windows_hotspot_8u212b03.zip",
+      "checksums": {
+        "sha256": "3d7af196f7bcba68f047dbe702bc7ff32431b7bd8148a52df55a71d07a8fa255"
+      }
+    },
+    "8.0-222": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u222-b10/OpenJDK8U-jdk_x86-32_windows_hotspot_8u222b10.zip",
+      "checksums": {
+        "sha256": "fa7205a08a84474f591784849e89224eafdd7d3354d780db3a191534b787b5b8"
+      }
+    },
+    "8.0-232": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u232-b09/OpenJDK8U-jdk_x86-32_windows_hotspot_8u232b09.zip",
+      "checksums": {
+        "sha256": "a92a397429d9a15f5e9cda7c247c04e5e642d0fa5bd8ce7cdb2f2d511a73687c"
+      }
+    },
+    "8.0-242": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u242-b08/OpenJDK8U-jdk_x86-32_windows_hotspot_8u242b08.zip",
+      "checksums": {
+        "sha256": "83d288a9c8674b1ebafbab5783c79e0532267cef8c0ecbff48a4fb46f2a6713d"
+      }
+    },
+    "8.0-252": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u252-b09/OpenJDK8U-jdk_x86-32_windows_hotspot_8u252b09.zip",
+      "checksums": {
+        "sha256": "8579284bcb9e6f9adbb994973ad8c0e23b5b77f845e958736160f58841af5aa9"
+      }
+    },
+    "8.0-262": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u262-b10/OpenJDK8U-jdk_x86-32_windows_hotspot_8u262b10.zip",
+      "checksums": {
+        "sha256": "d562bd177a39679d3696f8d851d35f5df46c208746885d92f3eb6226a48f3c93"
+      }
+    },
+    "8.0-265": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u265-b01/OpenJDK8U-jdk_x86-32_windows_hotspot_8u265b01.zip",
+      "checksums": {
+        "sha256": "e4ae66bbaf046fa80eeabda1521b444366d88dad9c5da6d4846298511f17b43a"
+      }
+    },
+    "8.0-272": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u272-b10/OpenJDK8U-jdk_x86-32_windows_hotspot_8u272b10.zip",
+      "checksums": {
+        "sha256": "2910766138763c6e9e2e9a16f042e91588f25ebdec15d30aca0cddb3ba09debc"
+      }
+    },
+    "8.0-275": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u275-b01/OpenJDK8U-jdk_x86-32_windows_hotspot_8u275b01.zip",
+      "checksums": {
+        "sha256": "c3ebdbb1d4d9508ccba827e3e09c138fc1ba0232fbde909ec7212bfd4b1752e1"
+      }
+    },
+    "8.0-282": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u282-b08/OpenJDK8U-jdk_x86-32_windows_hotspot_8u282b08.zip",
+      "checksums": {
+        "sha256": "4c4516d3d58023b091d487f9d596101f809fd84781c6a20bdc4e013e0f13cd04"
+      }
+    },
+    "8.0-292": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u292-b10/OpenJDK8U-jdk_x86-32_windows_hotspot_8u292b10.zip",
+      "checksums": {
+        "sha256": "beb02f3446c25aa8f16bebdbc29f479c1204e6e194d0c927fb69b2e447371749"
+      }
+    },
     "8.0-302": {
       "url": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u302-b08/OpenJDK8U-jdk_x86-32_windows_hotspot_8u302b08.zip",
       "checksums": {
@@ -730,6 +814,76 @@
       "url": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u472-b08/OpenJDK8U-jdk_x86-32_windows_hotspot_8u472b08.zip",
       "checksums": {
         "sha256": "15df042dcb03bac23a0b2d8d010bf26c49e1247a9a7b58deea19c85d29039f2d"
+      }
+    },
+    "11.0.1": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.1%2B13/OpenJDK11U-jdk_x86-32_windows_hotspot_11.0.1_13.zip",
+      "checksums": {
+        "sha256": "119bd9d9faf1bb596b9ca74740f12cc23c20fe9331d312f1c2b59eb15a76625f"
+      }
+    },
+    "11.0.2": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.2%2B7/OpenJDK11U-jdk_x86-32_windows_hotspot_11.0.2_7.zip",
+      "checksums": {}
+    },
+    "11.0.3": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.3%2B7/OpenJDK11U-jdk_x86-32_windows_hotspot_11.0.3_7.zip",
+      "checksums": {
+        "sha256": "fe2ef3096432b3de6be7b554250be7dfb94868d11f3c6341fa6d902edafc3e3b"
+      }
+    },
+    "11.0.4": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.4%2B11/OpenJDK11U-jdk_x86-32_windows_hotspot_11.0.4_11.zip",
+      "checksums": {
+        "sha256": "a1028aed1234e27e1260d3adb6d28400f362a49c91716ca208cdcf470b0d2c84"
+      }
+    },
+    "11.0.5": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.5%2B10/OpenJDK11U-jdk_x86-32_windows_hotspot_11.0.5_10.zip",
+      "checksums": {
+        "sha256": "522c3b55e0699f830078adfdfa4fddd06e19d5669aecff44966cf1b1a033f6e9"
+      }
+    },
+    "11.0.6": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.6%2B10/OpenJDK11U-jdk_x86-32_windows_hotspot_11.0.6_10.zip",
+      "checksums": {
+        "sha256": "80eae2d4417669039879a93bfb56dfbef71285adaa26fa85b80eac8f342ae9f0"
+      }
+    },
+    "11.0.7": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.7%2B10/OpenJDK11U-jdk_x86-32_windows_hotspot_11.0.7_10.zip",
+      "checksums": {
+        "sha256": "1c3b44cdaf739cc7d18039273f6730f21135e6d7398e84459fcebb3f7a2cc2db"
+      }
+    },
+    "11.0.8": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.8%2B10/OpenJDK11U-jdk_x86-32_windows_hotspot_11.0.8_10.zip",
+      "checksums": {
+        "sha256": "02d0f9aca8dd75a02bfaf26f7e4088673a07483ecc546bd1bae2727d46845270"
+      }
+    },
+    "11.0.9": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.9%2B11/OpenJDK11U-jdk_x86-32_windows_hotspot_11.0.9_11.zip",
+      "checksums": {
+        "sha256": "8a1ff3e19256ad5393482138c66db7a270f3c72f530dc87e35a45cebc7610fb3"
+      }
+    },
+    "11.0.9.1": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.9.1%2B1/OpenJDK11U-jdk_x86-32_windows_hotspot_11.0.9.1_1.zip",
+      "checksums": {
+        "sha256": "b48e2763151c7eae6ee59730fec8d96f62f081f3b7e4b3549309bb482c3182f4"
+      }
+    },
+    "11.0.10": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.10%2B9/OpenJDK11U-jdk_x86-32_windows_hotspot_11.0.10_9.zip",
+      "checksums": {
+        "sha256": "6fbe2c6256db7dff9f46fa7d18133e9cd8010ef24199e1846376c78ea3dce8e4"
+      }
+    },
+    "11.0.11": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.11%2B9/OpenJDK11U-jdk_x86-32_windows_hotspot_11.0.11_9.zip",
+      "checksums": {
+        "sha256": "8202c7f9bbcf46ed0b778ef768b3c8a3c32fe0841fa19e6720ce7a777ee29bf9"
       }
     },
     "11.0.12": {
@@ -930,6 +1084,18 @@
         "sha256": "22e914d85a102364ea3eb1963ce21ef4a8946eb7626632755dc8c092df065df0"
       }
     },
+    "16.0.0": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk16-binaries/releases/download/jdk-16%2B36/OpenJDK16-jdk_x86-32_windows_hotspot_16_36.zip",
+      "checksums": {
+        "sha256": "fc56973b89db7f1b08ee031af32b5d943570aa9b330285f14d8f32fdf97c8cba"
+      }
+    },
+    "16.0.1": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk16-binaries/releases/download/jdk-16.0.1%2B9/OpenJDK16U-jdk_x86-32_windows_hotspot_16.0.1_9.zip",
+      "checksums": {
+        "sha256": "e82061d5c77c66ec24593c9bb119210b6334e932c7a0340974b92d158a229168"
+      }
+    },
     "16.0.2": {
       "url": "https://github.com/adoptium/temurin16-binaries/releases/download/jdk-16.0.2%2B7/OpenJDK16U-jdk_x86-32_windows_hotspot_16.0.2_7.zip",
       "checksums": {
@@ -1100,6 +1266,12 @@
     }
   },
   "adoptium-debugimage": {
+    "8.0-292": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u292-b10/OpenJDK8U-debugimage_x86-32_windows_hotspot_8u292b10.zip",
+      "checksums": {
+        "sha256": "dd0b6dde5ce040f8451c114cbfdd33014b085d69db6851da86c111efea3a8c80"
+      }
+    },
     "8.0-302": {
       "url": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u302-b08/OpenJDK8U-debugimage_x86-32_windows_hotspot_8u302b08.zip",
       "checksums": {
@@ -1212,6 +1384,12 @@
       "url": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u472-b08/OpenJDK8U-debugimage_x86-32_windows_hotspot_8u472b08.zip",
       "checksums": {
         "sha256": "429a1faf4fd865a19e85f821aa56c31c0fb1990f79a9e0ca5567984a06143192"
+      }
+    },
+    "11.0.11": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.11%2B9/OpenJDK11U-debugimage_x86-32_windows_hotspot_11.0.11_9.zip",
+      "checksums": {
+        "sha256": "ade975d42292c98aadad7f63a26a974a8a64499511e924854815d12c93655b0c"
       }
     },
     "11.0.13": {
@@ -1332,6 +1510,18 @@
       "url": "https://github.com/adoptium/temurin11-binaries/releases/download/jdk-11.0.29%2B7/OpenJDK11U-debugimage_x86-32_windows_hotspot_11.0.29_7.zip",
       "checksums": {
         "sha256": "8852cfb06d3af5b0c8d0c5987bd00a078956fb3a4eb685f84f8228bd0a04cd29"
+      }
+    },
+    "16.0.0": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk16-binaries/releases/download/jdk-16%2B36/OpenJDK16-debugimage_x86-32_windows_hotspot_16_36.zip",
+      "checksums": {
+        "sha256": "952af7002a3eb6ad8285899707d7c73a215e4ed0fb0b3854f5ad1f245c8e1636"
+      }
+    },
+    "16.0.1": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk16-binaries/releases/download/jdk-16.0.1%2B9/OpenJDK16U-debugimage_x86-32_windows_hotspot_16.0.1_9.zip",
+      "checksums": {
+        "sha256": "59a22f7ceb4807bc4684dd18f8667a13d5c5528b60e777f6f6c0e7e8dd71a6f7"
       }
     },
     "16.0.2": {
@@ -1504,6 +1694,90 @@
     }
   },
   "adoptium-jre": {
+    "8.0-181": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u181-b13/OpenJDK8U-jre_x86-32_windows_hotspot_8u181b13.zip",
+      "checksums": {
+        "sha256": "1f7c6f98d6a412e10d29f9d4558288c32776b1c45d69c9205912b2de4ef5259c"
+      }
+    },
+    "8.0-192": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u192-b12/OpenJDK8U-jre_x86-32_windows_hotspot_8u192b12.zip",
+      "checksums": {
+        "sha256": "0381785c407b8f74bd2f85ef4fb7e4ca3db6f9ba72873bd5cdb5baf45d5d725a"
+      }
+    },
+    "8.0-202": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u202-b08/OpenJDK8U-jre_x86-32_windows_hotspot_8u202b08.zip",
+      "checksums": {
+        "sha256": "968fe8c3ef2f15590a0c8757b7dff851a435212fea73b41bc0d6adedf5706aa8"
+      }
+    },
+    "8.0-212": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u212-b03/OpenJDK8U-jre_x86-32_windows_hotspot_8u212b03.zip",
+      "checksums": {
+        "sha256": "359abd23a559addf535f82e92525e6086edf0596a105dfb803b2d8cd83e39284"
+      }
+    },
+    "8.0-222": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u222-b10/OpenJDK8U-jre_x86-32_windows_hotspot_8u222b10.zip",
+      "checksums": {
+        "sha256": "67613547e663b4427014d3ab1bce107ba4d4fdb458d8832d62d8bdde41973ae7"
+      }
+    },
+    "8.0-232": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u232-b09/OpenJDK8U-jre_x86-32_windows_hotspot_8u232b09.zip",
+      "checksums": {
+        "sha256": "d75fe844374c6ee76150c2b5047f492870c0a2f21586506f04095fcbe513c953"
+      }
+    },
+    "8.0-242": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u242-b08/OpenJDK8U-jre_x86-32_windows_hotspot_8u242b08.zip",
+      "checksums": {
+        "sha256": "d601ea517a0dab3358dfac44158ca3cdbc8aeab3023ef00fb3cc0b571e5a5e33"
+      }
+    },
+    "8.0-252": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u252-b09/OpenJDK8U-jre_x86-32_windows_hotspot_8u252b09.zip",
+      "checksums": {
+        "sha256": "67edfeb1dcec7fc7ddb7ff6941955f15558786a61e4e492b1b5273f74070d98c"
+      }
+    },
+    "8.0-262": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u262-b10/OpenJDK8U-jre_x86-32_windows_hotspot_8u262b10.zip",
+      "checksums": {
+        "sha256": "713d2720b57c2cb1fa7942ec5ae580da7679a70e334128b1acf4de7168aa39ba"
+      }
+    },
+    "8.0-265": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u265-b01/OpenJDK8U-jre_x86-32_windows_hotspot_8u265b01.zip",
+      "checksums": {
+        "sha256": "1d1624afe2aaa811e2bf09fb1c432f3f0ad4b8a7b6243db2245390f1b59a17cf"
+      }
+    },
+    "8.0-272": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u272-b10/OpenJDK8U-jre_x86-32_windows_hotspot_8u272b10.zip",
+      "checksums": {
+        "sha256": "a78e5d8130ad95b8d03f598b888e8770017fa5ca080df74b9f46039353cf3c04"
+      }
+    },
+    "8.0-275": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u275-b01/OpenJDK8U-jre_x86-32_windows_hotspot_8u275b01.zip",
+      "checksums": {
+        "sha256": "f2e6247e6f646f15e5ac01c3237cc2ad239c80782394a66c3468440cb6ac3ef0"
+      }
+    },
+    "8.0-282": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u282-b08/OpenJDK8U-jre_x86-32_windows_hotspot_8u282b08.zip",
+      "checksums": {
+        "sha256": "f7748dbdfc904a7e713aebec1aabdaf7b0a18b90517adec55b93f921dce8dd65"
+      }
+    },
+    "8.0-292": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u292-b10/OpenJDK8U-jre_x86-32_windows_hotspot_8u292b10.zip",
+      "checksums": {
+        "sha256": "ee1c52c109bb5b05acb3304f9a9494de01ee7e9a95f33e16627ea916e0f48a2f"
+      }
+    },
     "8.0-302": {
       "url": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u302-b08/OpenJDK8U-jre_x86-32_windows_hotspot_8u302b08.zip",
       "checksums": {
@@ -1616,6 +1890,72 @@
       "url": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u472-b08/OpenJDK8U-jre_x86-32_windows_hotspot_8u472b08.zip",
       "checksums": {
         "sha256": "21a2c5af684a658f1484daa85eabf4961ab9de28c0efbf31da2381d77fce3b5f"
+      }
+    },
+    "11.0.2": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.2%2B9/OpenJDK11U-jre_x86-32_windows_hotspot_11.0.2_9.zip",
+      "checksums": {
+        "sha256": "51b0e3bfcc24225c0336925310ba61e16afe766f26aba758c33c0ee358276be7"
+      }
+    },
+    "11.0.3": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.3%2B7/OpenJDK11U-jre_x86-32_windows_hotspot_11.0.3_7.zip",
+      "checksums": {
+        "sha256": "3aa0f682b39eaf9ef0578c62c778f029ba26a28786f624d6fa454e4663ddf0ae"
+      }
+    },
+    "11.0.4": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.4%2B11/OpenJDK11U-jre_x86-32_windows_hotspot_11.0.4_11.zip",
+      "checksums": {
+        "sha256": "24eb66c5858c09c58a50b51df98b8dd6f75151a2b9f8e2e822441fa9f29009b6"
+      }
+    },
+    "11.0.5": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.5%2B10/OpenJDK11U-jre_x86-32_windows_hotspot_11.0.5_10.zip",
+      "checksums": {
+        "sha256": "f3a7bac17e92170d96a7a5169b4a8c1e7acc9b00254f937b40f4fdf47c885040"
+      }
+    },
+    "11.0.6": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.6%2B10/OpenJDK11U-jre_x86-32_windows_hotspot_11.0.6_10.zip",
+      "checksums": {
+        "sha256": "1a1abdba58f409b0e66ec2fdc09f1ee534381e7b1c324a9d8760d4bc9d0fe25a"
+      }
+    },
+    "11.0.7": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.7%2B10/OpenJDK11U-jre_x86-32_windows_hotspot_11.0.7_10.zip",
+      "checksums": {
+        "sha256": "15af59a14afdfb01bb2b7a5430865bd4c1dfb0d33594445e4884f289484ca432"
+      }
+    },
+    "11.0.8": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.8%2B10/OpenJDK11U-jre_x86-32_windows_hotspot_11.0.8_10.zip",
+      "checksums": {
+        "sha256": "00e0eb7112a4cdbaae663110e4c7af6377d2fa01f69c20222790293b4f427f26"
+      }
+    },
+    "11.0.9": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.9%2B11/OpenJDK11U-jre_x86-32_windows_hotspot_11.0.9_11.zip",
+      "checksums": {
+        "sha256": "29614c7df6fac8cb2613b5e5d98bc055bafd77ff587fd21dd3cde4d12b9e2938"
+      }
+    },
+    "11.0.9.1": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.9.1%2B1/OpenJDK11U-jre_x86-32_windows_hotspot_11.0.9.1_1.zip",
+      "checksums": {
+        "sha256": "f2509d229c97d67aea5f680fc256ef1dd515e73aefa8e6024b6dd10b402f365b"
+      }
+    },
+    "11.0.10": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.10%2B9/OpenJDK11U-jre_x86-32_windows_hotspot_11.0.10_9.zip",
+      "checksums": {
+        "sha256": "bfeef4db7942f920d3f08ff7cf6a618728df6c0dcdf23323ea68f33f912ce881"
+      }
+    },
+    "11.0.11": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.11%2B9/OpenJDK11U-jre_x86-32_windows_hotspot_11.0.11_9.zip",
+      "checksums": {
+        "sha256": "e874c6643d74db10c53db1de608d4115e91e2b0f5cb2ed64bfb632212a78b361"
       }
     },
     "11.0.12": {
@@ -1816,6 +2156,18 @@
         "sha256": "57b3b5a81fdd0d57cba20d3efe4e930a5eb09b5c63f8d1b836d248674de03368"
       }
     },
+    "16.0.0": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk16-binaries/releases/download/jdk-16%2B36/OpenJDK16-jre_x86-32_windows_hotspot_16_36.zip",
+      "checksums": {
+        "sha256": "ee5c5fb3ff8ae7855f0a19d75f382b0787d7adff92be4829b4bf26d2ba48383c"
+      }
+    },
+    "16.0.1": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk16-binaries/releases/download/jdk-16.0.1%2B9/OpenJDK16U-jre_x86-32_windows_hotspot_16.0.1_9.zip",
+      "checksums": {
+        "sha256": "b58fa948e50d1822c50bf45cc34e58eaf4018e0ae41d0221746313077ac336fe"
+      }
+    },
     "17.0.1": {
       "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.1%2B12/OpenJDK17U-jre_x86-32_windows_hotspot_17.0.1_12.zip",
       "checksums": {
@@ -1968,6 +2320,54 @@
     }
   },
   "adoptium-testimage": {
+    "11.0.5": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.5%2B10/OpenJDK11U-testimage_x86-32_windows_hotspot_11.0.5_10.zip",
+      "checksums": {
+        "sha256": "389c0188a959e5d426ff34799c0bebe025ba82d861d5e84cdca180e5809793eb"
+      }
+    },
+    "11.0.6": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.6%2B10/OpenJDK11U-testimage_x86-32_windows_hotspot_11.0.6_10.zip",
+      "checksums": {
+        "sha256": "99c403086f24dd6e5c9e740b1611b05b3ded2713bf521be7ef6dc24f6ed02485"
+      }
+    },
+    "11.0.7": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.7%2B10/OpenJDK11U-testimage_x86-32_windows_hotspot_11.0.7_10.zip",
+      "checksums": {
+        "sha256": "23e8e2dd2a7894c8f868fe18d1eeb08c60cf95e770489d9fedf855fbc309c3ab"
+      }
+    },
+    "11.0.8": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.8%2B10/OpenJDK11U-testimage_x86-32_windows_hotspot_11.0.8_10.zip",
+      "checksums": {
+        "sha256": "93b4f95238fd18492270b005c6430b7403c4f54798e750dbe947730355e7815f"
+      }
+    },
+    "11.0.9": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.9%2B11/OpenJDK11U-testimage_x86-32_windows_hotspot_11.0.9_11.zip",
+      "checksums": {
+        "sha256": "c872449d23a6f9d30e8054301a9d5951a3b07c7d11e15113300bc931e919656f"
+      }
+    },
+    "11.0.9.1": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.9.1%2B1/OpenJDK11U-testimage_x86-32_windows_hotspot_11.0.9.1_1.zip",
+      "checksums": {
+        "sha256": "488d7843e9b24cbdfa880970972783c63f4fa8326f8013fe08b6acb02cbefc6f"
+      }
+    },
+    "11.0.10": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.10%2B9/OpenJDK11U-testimage_x86-32_windows_hotspot_11.0.10_9.zip",
+      "checksums": {
+        "sha256": "66744004225869b4a681f8fb844180c6658220404a71fedb2dbd43ef42271e88"
+      }
+    },
+    "11.0.11": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.11%2B9/OpenJDK11U-testimage_x86-32_windows_hotspot_11.0.11_9.zip",
+      "checksums": {
+        "sha256": "0449b5dfbcbb4162a589323bd9b7826ed9eb60aa8ecd93ae23378afd1383fdce"
+      }
+    },
     "11.0.18": {
       "url": "https://github.com/adoptium/temurin11-binaries/releases/download/jdk-11.0.18%2B10/OpenJDK11U-testimage_x86-32_windows_hotspot_11.0.18_10.zip",
       "checksums": {
@@ -2092,6 +2492,18 @@
       "url": "https://github.com/AdoptOpenJDK/openjdk15-binaries/releases/download/jdk-15.0.2%2B7/OpenJDK15U-testimage_x86-32_windows_hotspot_15.0.2_7.zip",
       "checksums": {
         "sha256": "f6fe5773f163ee9c44fd025baaa37932c232bd1996ac4e9a5d4765b4c6eeb777"
+      }
+    },
+    "16.0.0": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk16-binaries/releases/download/jdk-16%2B36/OpenJDK16-testimage_x86-32_windows_hotspot_16_36.zip",
+      "checksums": {
+        "sha256": "848520391b5aada5a568d03d5586c21a0a5b99885d65d98ca7b82fc7108b3f19"
+      }
+    },
+    "16.0.1": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk16-binaries/releases/download/jdk-16.0.1%2B9/OpenJDK16U-testimage_x86-32_windows_hotspot_16.0.1_9.zip",
+      "checksums": {
+        "sha256": "8af16580b33524bb6ca4a91e2e87e841a6807881b6ba49067cf1d1437ecd9680"
       }
     },
     "16.0.2": {

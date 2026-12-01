@@ -578,6 +578,60 @@
     }
   },
   "adoptium": {
+    "8.0-191": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u191-b12/OpenJDK8U-jdk_aarch64_linux_hotspot_8u191b12.tar.gz",
+      "checksums": {
+        "sha256": "8eee0aede947b804f9a5f49c8a38b52aace8a30a9ebd9383b7d06042fb5a237c"
+      }
+    },
+    "8.0-222": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u222-b10/OpenJDK8U-jdk_aarch64_linux_hotspot_8u222b10.tar.gz",
+      "checksums": {
+        "sha256": "652776586ede124189dc218174b5922cc97feac81021ad81905900b349a352d2"
+      }
+    },
+    "8.0-232": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u232-b09/OpenJDK8U-jdk_aarch64_linux_hotspot_8u232b09.tar.gz",
+      "checksums": {
+        "sha256": "35799a2fd4b467115aff1bc3a54853b5131ba9068e53e1ab0fbe5521a3f2ba83"
+      }
+    },
+    "8.0-252": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u252-b09/OpenJDK8U-jdk_aarch64_linux_hotspot_8u252b09.tar.gz",
+      "checksums": {
+        "sha256": "536bf397d98174b376da9ed49d2f659d65c7310318d8211444f4b7ba7c15e453"
+      }
+    },
+    "8.0-262": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u262-b10/OpenJDK8U-jdk_aarch64_linux_hotspot_8u262b10.tar.gz",
+      "checksums": {
+        "sha256": "7be0b2a4c749a277302a54b456624c076b3a5b990ad502e2a72d803ab31aecab"
+      }
+    },
+    "8.0-265": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u265-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u265b01.tar.gz",
+      "checksums": {
+        "sha256": "87d16dac293d2a9abbb559a277bfaded702f28d1bfdc526f8613bb9cfed84a12"
+      }
+    },
+    "8.0-272": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u272-b10/OpenJDK8U-jdk_aarch64_linux_hotspot_8u272b10.tar.gz",
+      "checksums": {
+        "sha256": "cfbde5191027c6d25af44af8a3d64625c6e22422dea8c4af6fe9240e7e249baa"
+      }
+    },
+    "8.0-275": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u275-b01/OpenJDK8U-jdk_aarch64_linux_hotspot_8u275b01.tar.gz",
+      "checksums": {
+        "sha256": "aeade06192ce4544f998b4957cd2c0ed3f9f8eac08b0de5d2ed55c55283364af"
+      }
+    },
+    "8.0-292": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u292-b10/OpenJDK8U-jdk_aarch64_linux_hotspot_8u292b10.tar.gz",
+      "checksums": {
+        "sha256": "a29edaf66221f7a51353d3f28e1ecf4221268848260417bc562d797e514082a8"
+      }
+    },
     "8.0-302": {
       "url": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u302-b08/OpenJDK8U-jdk_aarch64_linux_hotspot_8u302b08.tar.gz",
       "checksums": {
@@ -738,6 +792,78 @@
       "url": "https://github.com/AdoptOpenJDK/openjdk10-binaries/releases/download/jdk-10.0.2%2B13.1/OpenJDK10U-jdk_aarch64_linux_hotspot_10.0.2_13.tar.gz",
       "checksums": {
         "sha256": "a4fc4e7a9204d6f450c71f0e82f3bf77571a6c52ae612227f99733848e893612"
+      }
+    },
+    "11.0.0": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11%2B28/OpenJDK11-jdk_aarch64_linux_hotspot_11_28.tar.gz",
+      "checksums": {
+        "sha256": "07332180068756f3afd287701499ed7e9194fd9e5797a3104f57b21291eae7ea"
+      }
+    },
+    "11.0.1": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.1%2B13/OpenJDK11U-jdk_aarch64_linux_hotspot_11.0.1_13.tar.gz",
+      "checksums": {
+        "sha256": "b66121b9a0c2e7176373e670a499b9d55344bcb326f67140ad6d0dc24d13d3e2"
+      }
+    },
+    "11.0.2": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.2%2B7/OpenJDK11U-jdk_aarch64_linux_hotspot_11.0.2_7.tar.gz",
+      "checksums": {
+        "sha256": "95b14e954f96185d02afda1a3ab146011076a4d97b457c9333556bd5d9263c41"
+      }
+    },
+    "11.0.3": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.3%2B7/OpenJDK11U-jdk_aarch64_linux_hotspot_11.0.3_7.tar.gz",
+      "checksums": {
+        "sha256": "894a846600ddb0df474350037a2fb43e3343dc3606809a20c65e750580d8f2b9"
+      }
+    },
+    "11.0.4": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.4%2B11/OpenJDK11U-jdk_aarch64_linux_hotspot_11.0.4_11.tar.gz",
+      "checksums": {
+        "sha256": "10e33e1862638e11a9158947b3d7b461727d8e396e378b171be1eb4dfe12f1ed"
+      }
+    },
+    "11.0.6": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.6%2B10/OpenJDK11U-jdk_aarch64_linux_hotspot_11.0.6_10.tar.gz",
+      "checksums": {
+        "sha256": "04b77f6754aed68528f39750c5cfd6a439190206aff216aa081d62a0e1a794fa"
+      }
+    },
+    "11.0.7": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.7%2B10/OpenJDK11U-jdk_aarch64_linux_hotspot_11.0.7_10.tar.gz",
+      "checksums": {
+        "sha256": "3b8b8bba6a0472ec7de5271cbf67f11e6ab525de6dd5d4729300375f1d56b7a1"
+      }
+    },
+    "11.0.8": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.8%2B10/OpenJDK11U-jdk_aarch64_linux_hotspot_11.0.8_10.tar.gz",
+      "checksums": {
+        "sha256": "fb27ea52ed901c14c9fe8ad2fc10b338b8cf47d6762571be1fe3fb7c426bab7c"
+      }
+    },
+    "11.0.9": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.9%2B11/OpenJDK11U-jdk_aarch64_linux_hotspot_11.0.9_11.tar.gz",
+      "checksums": {
+        "sha256": "95e36ec2365a9fa00dac98521778e551cb542deacc3da653f0ed008c711e3a17"
+      }
+    },
+    "11.0.9.1": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.9.1%2B1/OpenJDK11U-jdk_aarch64_linux_hotspot_11.0.9.1_1.tar.gz",
+      "checksums": {
+        "sha256": "e9cea040cdf5d9b0a2986feaf87662e1aef68e876f4d66664cb2be36e26db412"
+      }
+    },
+    "11.0.10": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.10%2B9/OpenJDK11U-jdk_aarch64_linux_hotspot_11.0.10_9.tar.gz",
+      "checksums": {
+        "sha256": "420c5d1e5dc66b2ed7dedd30a7bdf94bfaed10d5e1b07dc579722bf60a8114a9"
+      }
+    },
+    "11.0.11": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.11%2B9/OpenJDK11U-jdk_aarch64_linux_hotspot_11.0.11_9.tar.gz",
+      "checksums": {
+        "sha256": "4966b0df9406b7041e14316e04c9579806832fafa02c5d3bd1842163b7f2353a"
       }
     },
     "11.0.12": {
@@ -972,6 +1098,18 @@
       "url": "https://github.com/AdoptOpenJDK/openjdk15-binaries/releases/download/jdk-15.0.2%2B7/OpenJDK15U-jdk_aarch64_linux_hotspot_15.0.2_7.tar.gz",
       "checksums": {
         "sha256": "6e8b6b037148cf20a284b5b257ec7bfdf9cc31ccc87778d0dfd95a2fddf228d4"
+      }
+    },
+    "16.0.0": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk16-binaries/releases/download/jdk-16%2B36/OpenJDK16-jdk_aarch64_linux_hotspot_16_36.tar.gz",
+      "checksums": {
+        "sha256": "7217a9f9be3b0c8dfc78538f95fd2deb493eb651152d975062920566492b2574"
+      }
+    },
+    "16.0.1": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk16-binaries/releases/download/jdk-16.0.1%2B9/OpenJDK16U-jdk_aarch64_linux_hotspot_16.0.1_9.tar.gz",
+      "checksums": {
+        "sha256": "3447ec27a6dbd4f3a6180a0d4371bb09aa428c16eea9983e515a7400cc9f5c85"
       }
     },
     "16.0.2": {
@@ -1436,6 +1574,12 @@
     }
   },
   "adoptium-debugimage": {
+    "8.0-292": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u292-b10/OpenJDK8U-debugimage_aarch64_linux_hotspot_8u292b10.tar.gz",
+      "checksums": {
+        "sha256": "b37a7c20ecb4ea85a995f0de83c8b30b9f818cc7fb434e10b47f09278af58464"
+      }
+    },
     "8.0-302": {
       "url": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u302-b08/OpenJDK8U-debugimage_aarch64_linux_hotspot_8u302b08.tar.gz",
       "checksums": {
@@ -1584,6 +1728,12 @@
       "url": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-debugimage_aarch64_linux_hotspot_8u514b01.tar.gz",
       "checksums": {
         "sha256": "2c0fef1fbdbefde76819548f2044a76c5212df6d0dceba735dacbc30b4efc21f"
+      }
+    },
+    "11.0.11": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.11%2B9/OpenJDK11U-debugimage_aarch64_linux_hotspot_11.0.11_9.tar.gz",
+      "checksums": {
+        "sha256": "91d17660e50459e46c9f04d6484a6976330c72860b3a25c2eabbb724187b265d"
       }
     },
     "11.0.12": {
@@ -1746,6 +1896,18 @@
       "url": "https://github.com/adoptium/temurin11-binaries/releases/download/jdk-11.0.33.1%2B1/OpenJDK11U-debugimage_aarch64_linux_hotspot_11.0.33.1_1.tar.gz",
       "checksums": {
         "sha256": "1264d87a9a1637b26aa507dc06fddb2f1c1a338fb92f1cf687f26a508eb353de"
+      }
+    },
+    "16.0.0": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk16-binaries/releases/download/jdk-16%2B36/OpenJDK16-debugimage_aarch64_linux_hotspot_16_36.tar.gz",
+      "checksums": {
+        "sha256": "fbf0a7f2b0a3dedd4c920ca61f51e6200c6e50234d13efe57ca4b2772c5a5ba2"
+      }
+    },
+    "16.0.1": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk16-binaries/releases/download/jdk-16.0.1%2B9/OpenJDK16U-debugimage_aarch64_linux_hotspot_16.0.1_9.tar.gz",
+      "checksums": {
+        "sha256": "daf9d193465b2430352fdf12e739c276fb1f92249205f3e7e6029221048b4067"
       }
     },
     "16.0.2": {
@@ -2212,6 +2374,60 @@
     }
   },
   "adoptium-jre": {
+    "8.0-191": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u191-b12/OpenJDK8U-jre_aarch64_linux_hotspot_8u191b12.tar.gz",
+      "checksums": {
+        "sha256": "b0b3923a48243fa98b71c7fd8ff96def453e07b33156e90cb6851b7b7cacd4b1"
+      }
+    },
+    "8.0-222": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u222-b10/OpenJDK8U-jre_aarch64_linux_hotspot_8u222b10.tar.gz",
+      "checksums": {
+        "sha256": "dfaf5a121f7606c54bd6232793677a4267eddf65d29cde352b84d84edbccbb51"
+      }
+    },
+    "8.0-232": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u232-b09/OpenJDK8U-jre_aarch64_linux_hotspot_8u232b09.tar.gz",
+      "checksums": {
+        "sha256": "4540db665260fdc84ae2f191e21beec9168a70a4227718bee5edd317707e2fda"
+      }
+    },
+    "8.0-252": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u252-b09/OpenJDK8U-jre_aarch64_linux_hotspot_8u252b09.tar.gz",
+      "checksums": {
+        "sha256": "30bba4425497f5b4aabcba7b45db69d582d278fb17357d64c22c9dc6b2d29ca1"
+      }
+    },
+    "8.0-262": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u262-b10/OpenJDK8U-jre_aarch64_linux_hotspot_8u262b10.tar.gz",
+      "checksums": {
+        "sha256": "0ad1ff282ad034a613c64313c885edef5dfbc5dd51f2eda705bbeb7fa822f238"
+      }
+    },
+    "8.0-265": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u265-b01/OpenJDK8U-jre_aarch64_linux_hotspot_8u265b01.tar.gz",
+      "checksums": {
+        "sha256": "2f9c5be1bf704f1233bcf96b8c02524c14dc4d43dc80c4926856091961b79948"
+      }
+    },
+    "8.0-272": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u272-b10/OpenJDK8U-jre_aarch64_linux_hotspot_8u272b10.tar.gz",
+      "checksums": {
+        "sha256": "ed3a862d83dd1f19037fc6ccf73500f2ecf453eb245af8b70bec3fb80d084289"
+      }
+    },
+    "8.0-275": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u275-b01/OpenJDK8U-jre_aarch64_linux_hotspot_8u275b01.tar.gz",
+      "checksums": {
+        "sha256": "e5de2bad40eb5859141d6f43c80a729089c2d69ba5dc2b698750a5d1f43f3c74"
+      }
+    },
+    "8.0-292": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u292-b10/OpenJDK8U-jre_aarch64_linux_hotspot_8u292b10.tar.gz",
+      "checksums": {
+        "sha256": "b062ec775e6c2961532d9afeae4027fe3ac2cf4344cbc912a401be5bfb6ca221"
+      }
+    },
     "8.0-302": {
       "url": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u302-b08/OpenJDK8U-jre_aarch64_linux_hotspot_8u302b08.tar.gz",
       "checksums": {
@@ -2372,6 +2588,72 @@
       "url": "https://github.com/AdoptOpenJDK/openjdk10-binaries/releases/download/jdk-10.0.2%2B13.1/OpenJDK10U-jre_aarch64_linux_hotspot_10.0.2_13.tar.gz",
       "checksums": {
         "sha256": "f9316a2ca4cd0253004165eef39544b3fddb7d5927f941f8504b506ec88724c2"
+      }
+    },
+    "11.0.0": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11%2B28/OpenJDK11-jre_aarch64_linux_hotspot_11_28.tar.gz",
+      "checksums": {
+        "sha256": "6fd756bda392e3fddb48382460daae263c6fb5708683a691c8d30af2eb870bb8"
+      }
+    },
+    "11.0.2": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.2%2B7/OpenJDK11U-jre_aarch64_linux_hotspot_11.0.2_7.tar.gz",
+      "checksums": {
+        "sha256": "b101c86948742a5a580f94596654ef7d200f629cfc1ffdded10fb6a0cbe34c34"
+      }
+    },
+    "11.0.3": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.3%2B7/OpenJDK11U-jre_aarch64_linux_hotspot_11.0.3_7.tar.gz",
+      "checksums": {
+        "sha256": "de31fab70640c6d5099de5fc8fa8b4d6b484a7352fa48a9fafbdc088ca708564"
+      }
+    },
+    "11.0.4": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.4%2B11/OpenJDK11U-jre_aarch64_linux_hotspot_11.0.4_11.tar.gz",
+      "checksums": {
+        "sha256": "5f7b5c110fc0f344a549cb11784a6d76838061a2b6f654f7841f60e0cd286c6a"
+      }
+    },
+    "11.0.6": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.6%2B10/OpenJDK11U-jre_aarch64_linux_hotspot_11.0.6_10.tar.gz",
+      "checksums": {
+        "sha256": "7ed04ed9ed7271528e7f03490f1fd7dfbbc2d391414bd6fe4dd80ec3bad76d30"
+      }
+    },
+    "11.0.7": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.7%2B10/OpenJDK11U-jre_aarch64_linux_hotspot_11.0.7_10.tar.gz",
+      "checksums": {
+        "sha256": "cfe504e9e9621b831a5cfd800a2005dafe90a1d11aa14ee35d7b674d68685698"
+      }
+    },
+    "11.0.8": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.8%2B10/OpenJDK11U-jre_aarch64_linux_hotspot_11.0.8_10.tar.gz",
+      "checksums": {
+        "sha256": "286c869dbaefda9b470ae71d1250fdecf9f06d8da97c0f7df9021d381d749106"
+      }
+    },
+    "11.0.9": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.9%2B11/OpenJDK11U-jre_aarch64_linux_hotspot_11.0.9_11.tar.gz",
+      "checksums": {
+        "sha256": "69de813552b33859dc28034de69d5c3cedc13480cba4e9b2a29a5752ad8cbbaa"
+      }
+    },
+    "11.0.9.1": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.9.1%2B1/OpenJDK11U-jre_aarch64_linux_hotspot_11.0.9.1_1.tar.gz",
+      "checksums": {
+        "sha256": "e96d665a39800b160f8ed4de03eada2969c650752faaf7cc83fa643e28dce337"
+      }
+    },
+    "11.0.10": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.10%2B9/OpenJDK11U-jre_aarch64_linux_hotspot_11.0.10_9.tar.gz",
+      "checksums": {
+        "sha256": "5f9a894bd694f598f2befa4a605169685ac8bcb8ec68d25e587e8db4d2307b74"
+      }
+    },
+    "11.0.11": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.11%2B9/OpenJDK11U-jre_aarch64_linux_hotspot_11.0.11_9.tar.gz",
+      "checksums": {
+        "sha256": "fde6b29df23b6e7ed6e16a237a0f44273fb9e267fdfbd0b3de5add98e55649f6"
       }
     },
     "11.0.12": {
@@ -2606,6 +2888,18 @@
       "url": "https://github.com/AdoptOpenJDK/openjdk15-binaries/releases/download/jdk-15.0.2%2B7/OpenJDK15U-jre_aarch64_linux_hotspot_15.0.2_7.tar.gz",
       "checksums": {
         "sha256": "1c1fc968d76004b0be0042027712835dcbe3570a6fc3a208157a4ab6adabbef2"
+      }
+    },
+    "16.0.0": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk16-binaries/releases/download/jdk-16%2B36/OpenJDK16-jre_aarch64_linux_hotspot_16_36.tar.gz",
+      "checksums": {
+        "sha256": "947b02342513b085946b2e7c376cc1f1cfe89600bc3d30455160f88d41da3509"
+      }
+    },
+    "16.0.1": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk16-binaries/releases/download/jdk-16.0.1%2B9/OpenJDK16U-jre_aarch64_linux_hotspot_16.0.1_9.tar.gz",
+      "checksums": {
+        "sha256": "4e47f1cbf46190727be74cd73445ec2b693f5ba4a74542c554d6b3285811cab5"
       }
     },
     "17.0.1": {
@@ -3054,6 +3348,48 @@
     }
   },
   "adoptium-testimage": {
+    "11.0.6": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.6%2B10/OpenJDK11U-testimage_aarch64_linux_hotspot_11.0.6_10.tar.gz",
+      "checksums": {
+        "sha256": "30d01bd3f56b6e8619b66fa8ded293f2d68942e0eb5e3ba63a989c30e1e07965"
+      }
+    },
+    "11.0.7": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.7%2B10/OpenJDK11U-testimage_aarch64_linux_hotspot_11.0.7_10.tar.gz",
+      "checksums": {
+        "sha256": "89f07161f0fb35815b56b3aec43bac6526ca17bc92d97e2d2ef769d93cd80802"
+      }
+    },
+    "11.0.8": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.8%2B10/OpenJDK11U-testimage_aarch64_linux_hotspot_11.0.8_10.tar.gz",
+      "checksums": {
+        "sha256": "b2ba62e3814723cabff4fe8690f84f351fbe755b1b80c5f39eb5323c59725c54"
+      }
+    },
+    "11.0.9": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.9%2B11/OpenJDK11U-testimage_aarch64_linux_hotspot_11.0.9_11.tar.gz",
+      "checksums": {
+        "sha256": "d7a4b83939fe176ff0e79b2ae4ce5d58f446e08ad3591cce864dcbcd9e317070"
+      }
+    },
+    "11.0.9.1": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.9.1%2B1/OpenJDK11U-testimage_aarch64_linux_hotspot_11.0.9.1_1.tar.gz",
+      "checksums": {
+        "sha256": "db70ca323552d817cf70382c2d66cf7c65f23b2485d934601acd7ca3dfc09928"
+      }
+    },
+    "11.0.10": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.10%2B9/OpenJDK11U-testimage_aarch64_linux_hotspot_11.0.10_9.tar.gz",
+      "checksums": {
+        "sha256": "ec6748a5704398f24e5662bf162359c3603b8bb3f82f42e82f93dd2f083995b7"
+      }
+    },
+    "11.0.11": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.11%2B9/OpenJDK11U-testimage_aarch64_linux_hotspot_11.0.11_9.tar.gz",
+      "checksums": {
+        "sha256": "0e4c1ca30d8db31f391c60bedfdeb318fab8583c750355c9f5781219acfdc5d8"
+      }
+    },
     "11.0.12": {
       "url": "https://github.com/adoptium/temurin11-binaries/releases/download/jdk-11.0.12%2B7/OpenJDK11U-testimage_aarch64_linux_hotspot_11.0.12_7.tar.gz",
       "checksums": {
@@ -3226,6 +3562,18 @@
       "url": "https://github.com/AdoptOpenJDK/openjdk15-binaries/releases/download/jdk-15.0.2%2B7/OpenJDK15U-testimage_aarch64_linux_hotspot_15.0.2_7.tar.gz",
       "checksums": {
         "sha256": "6c7cd386f01c7fb1d736a68d67ab46d88f2fecc5eb1d75e275111c3166c04dd6"
+      }
+    },
+    "16.0.0": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk16-binaries/releases/download/jdk-16%2B36/OpenJDK16-testimage_aarch64_linux_hotspot_16_36.tar.gz",
+      "checksums": {
+        "sha256": "d0d79befdc510ed28e400837c6d51cb38c0fe73450f9733e8ef11b8121dc0910"
+      }
+    },
+    "16.0.1": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk16-binaries/releases/download/jdk-16.0.1%2B9/OpenJDK16U-testimage_aarch64_linux_hotspot_16.0.1_9.tar.gz",
+      "checksums": {
+        "sha256": "1aeed66ba8b9ae2ab4c91f84942b625badde3b0c1b9be14f75bebacd4a6bc4b4"
       }
     },
     "16.0.2": {

@@ -348,6 +348,18 @@
         "sha256": "9c178fe99090ae4fe67f2af3642f053757b54008ad1d538d8e871156050145d7"
       }
     },
+    "16.0.0": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk16-binaries/releases/download/jdk-16%2B36/OpenJDK16-jdk_x64_alpine-linux_hotspot_16_36.tar.gz",
+      "checksums": {
+        "sha256": "588c2bc69e3007663308f3913819edeb552ea186c4069b8b59341d742d98ae38"
+      }
+    },
+    "16.0.1": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk16-binaries/releases/download/jdk-16.0.1%2B9/OpenJDK16U-jdk_x64_alpine-linux_hotspot_16.0.1_9.tar.gz",
+      "checksums": {
+        "sha256": "6a3e93ca05ea9c4062e8086baea68101748c5a1b433c7aac0cac48b4a7a7f2c7"
+      }
+    },
     "16.0.2": {
       "url": "https://github.com/adoptium/temurin16-binaries/releases/download/jdk-16.0.2%2B7/OpenJDK16U-jdk_x64_alpine-linux_hotspot_16.0.2_7.tar.gz",
       "checksums": {
@@ -1102,6 +1114,18 @@
       "url": "https://github.com/adoptium/temurin11-binaries/releases/download/jdk-11.0.33.1%2B1/OpenJDK11U-debugimage_x64_alpine-linux_hotspot_11.0.33.1_1.tar.gz",
       "checksums": {
         "sha256": "3ef395cb3833e7e71fdc4f10b78e468755ff97b3df9c29218174ad635317e006"
+      }
+    },
+    "16.0.0": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk16-binaries/releases/download/jdk-16%2B36/OpenJDK16-debugimage_x64_alpine-linux_hotspot_16_36.tar.gz",
+      "checksums": {
+        "sha256": "1575ab42bdb58dcdc160e21fdebdbac927ada22ce22d33decaedc5e88a33e50c"
+      }
+    },
+    "16.0.1": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk16-binaries/releases/download/jdk-16.0.1%2B9/OpenJDK16U-debugimage_x64_alpine-linux_hotspot_16.0.1_9.tar.gz",
+      "checksums": {
+        "sha256": "1ffb16582a0a0808aaa953e026ffe415b66a824c0cb2dc0e1af0605bb7290967"
       }
     },
     "16.0.2": {
@@ -1860,6 +1884,18 @@
         "sha256": "6cb33b6a9b5f89e73c843eca7d588ba17187c3a2443a36992c55669b1115a3d3"
       }
     },
+    "16.0.0": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk16-binaries/releases/download/jdk-16%2B36/OpenJDK16-jre_x64_alpine-linux_hotspot_16_36.tar.gz",
+      "checksums": {
+        "sha256": "8b3130d9eb5261898b7d5641280356bb3fb6774f966caf317cae324b4ff5f0e0"
+      }
+    },
+    "16.0.1": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk16-binaries/releases/download/jdk-16.0.1%2B9/OpenJDK16U-jre_x64_alpine-linux_hotspot_16.0.1_9.tar.gz",
+      "checksums": {
+        "sha256": "5f10ffc12056b735f5fe505ec6c481fff94de27e80c1d77ea9f9e2830669cc1d"
+      }
+    },
     "17.0.1": {
       "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.1%2B12/OpenJDK17U-jre_x64_alpine-linux_hotspot_17.0.1_12.tar.gz",
       "checksums": {
@@ -2418,6 +2454,18 @@
       "url": "https://github.com/adoptium/temurin11-binaries/releases/download/jdk-11.0.33.1%2B1/OpenJDK11U-testimage_x64_alpine-linux_hotspot_11.0.33.1_1.tar.gz",
       "checksums": {
         "sha256": "02f5d9886d5265678072298871cd49d84dbeededed1564ce0a93d75c3130f966"
+      }
+    },
+    "16.0.0": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk16-binaries/releases/download/jdk-16%2B36/OpenJDK16-testimage_x64_alpine-linux_hotspot_16_36.tar.gz",
+      "checksums": {
+        "sha256": "b771ab95396b1cdec5f134acf3f9ef26a93b53e3ff02c413c1c1f6e6f7ee00b0"
+      }
+    },
+    "16.0.1": {
+      "url": "https://github.com/AdoptOpenJDK/openjdk16-binaries/releases/download/jdk-16.0.1%2B9/OpenJDK16U-testimage_x64_alpine-linux_hotspot_16.0.1_9.tar.gz",
+      "checksums": {
+        "sha256": "57e34efdbf7940af2bc27539afc7834827989da5957387dece0a2def6235bcb5"
       }
     },
     "16.0.2": {
