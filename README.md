@@ -61,6 +61,7 @@ That index consists in 4 nested JSON objects, with the successive keys of these 
   - `ppc64`
   - `ppc64le`
   - `s390x`
+  - `riscv64`
 - the JDK name, prefixed by `jdk@`, like
   - `jdk@temurin`
   - `jdk@graalvm-community`
@@ -207,6 +208,7 @@ io.get-coursier.jvm.indices:index-${OS}-${CPU}:${INDEX_VERSION}
   - `ppc64`
   - `ppc64le`
   - `s390x`
+  - `riscv64`
 
 `${INDEX_VERSION}` can be found from [directory listings](https://repo1.maven.org/maven2/io/get-coursier/jvm/indices/index-darwin-arm64/)
 or [`maven-metadata.xml`](https://repo1.maven.org/maven2/io/get-coursier/jvm/indices/index-darwin-arm64/maven-metadata.xml) files on Maven Central.

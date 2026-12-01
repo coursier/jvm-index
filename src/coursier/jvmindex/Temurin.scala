@@ -59,7 +59,8 @@ object Temurin {
         Arch("arm")     -> "arm_",
         Arch("s390x")   -> "s390x_",
         Arch("ppc64")   -> "ppc64_",
-        Arch("ppc64le") -> "ppc64le_"
+        Arch("ppc64le") -> "ppc64le_",
+        Arch("riscv64") -> "riscv64_"
       ).collectFirst {
         case (k, v) if input.startsWith(v) =>
           k -> input.stripPrefix(v)
