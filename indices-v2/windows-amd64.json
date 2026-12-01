@@ -1525,6 +1525,12 @@
       "checksums": {
         "sha256": "5fac419f00d2256941a6b1253a827bb8b904da215a1ec0667035e5592811c1dc"
       }
+    },
+    "27.0.1.1": {
+      "url": "https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.1%2B4/OpenJDK27U-jdk_x64_windows_hotspot_27.0.1.1_4.zip",
+      "checksums": {
+        "sha256": "e3e9ac4d0f9213ae8b79021063bcfe3111aabf42b94b9a28e836fe75e719fd87"
+      }
     }
   },
   "adoptium-debugimage": {
@@ -2294,6 +2300,12 @@
       "url": "https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.0.2%2B1/OpenJDK27U-debugimage_x64_windows_hotspot_27.0.1.0.2_1.zip",
       "checksums": {
         "sha256": "c084e15d34074d68a3c6d75dba720a0fc10c43196d4aed1d691447b22c7722ba"
+      }
+    },
+    "27.0.1.1": {
+      "url": "https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.1%2B4/OpenJDK27U-debugimage_x64_windows_hotspot_27.0.1.1_4.zip",
+      "checksums": {
+        "sha256": "dff9bf7ac9a0a895ccb672ce39ea9383b403d96e4feffcc19d2cbaab68c7d625"
       }
     }
   },
@@ -3137,6 +3149,12 @@
       "checksums": {
         "sha256": "92b5019de93f4712115a5b81b9b625e63b0ad45084ccd3b45feceeb064387f0d"
       }
+    },
+    "27.0.1.1": {
+      "url": "https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.1%2B4/OpenJDK27U-jre_x64_windows_hotspot_27.0.1.1_4.zip",
+      "checksums": {
+        "sha256": "422b8f88a4bcb3a174fe5b4ff755c0532b26d98d11f2f67cb6349359880ca7a7"
+      }
     }
   },
   "adoptium-testimage": {
@@ -3678,6 +3696,12 @@
       "url": "https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.0.2%2B1/OpenJDK27U-testimage_x64_windows_hotspot_27.0.1.0.2_1.zip",
       "checksums": {
         "sha256": "1c75b970258794c5743a1251465585347502679f367d18117bb013366132596f"
+      }
+    },
+    "27.0.1.1": {
+      "url": "https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.1%2B4/OpenJDK27U-testimage_x64_windows_hotspot_27.0.1.1_4.zip",
+      "checksums": {
+        "sha256": "c11ac3abb95cf80c3ac3955fc2779e31497cc94a4c507d3b24d5ee1561dfe8a1"
       }
     }
   },
@@ -16381,6 +16405,12 @@
       "checksums": {
         "sha256": "5fac419f00d2256941a6b1253a827bb8b904da215a1ec0667035e5592811c1dc"
       }
+    },
+    "27.0.1.1": {
+      "url": "https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.1%2B4/OpenJDK27U-jdk_x64_windows_hotspot_27.0.1.1_4.zip",
+      "checksums": {
+        "sha256": "e3e9ac4d0f9213ae8b79021063bcfe3111aabf42b94b9a28e836fe75e719fd87"
+      }
     }
   },
   "temurin-debugimage": {
@@ -17151,6 +17181,12 @@
       "checksums": {
         "sha256": "c084e15d34074d68a3c6d75dba720a0fc10c43196d4aed1d691447b22c7722ba"
       }
+    },
+    "27.0.1.1": {
+      "url": "https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.1%2B4/OpenJDK27U-debugimage_x64_windows_hotspot_27.0.1.1_4.zip",
+      "checksums": {
+        "sha256": "dff9bf7ac9a0a895ccb672ce39ea9383b403d96e4feffcc19d2cbaab68c7d625"
+      }
     }
   },
   "temurin-jre": {
@@ -17903,6 +17939,12 @@
       "checksums": {
         "sha256": "92b5019de93f4712115a5b81b9b625e63b0ad45084ccd3b45feceeb064387f0d"
       }
+    },
+    "27.0.1.1": {
+      "url": "https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.1%2B4/OpenJDK27U-jre_x64_windows_hotspot_27.0.1.1_4.zip",
+      "checksums": {
+        "sha256": "422b8f88a4bcb3a174fe5b4ff755c0532b26d98d11f2f67cb6349359880ca7a7"
+      }
     }
   },
   "temurin-testimage": {
@@ -18390,6 +18432,12 @@
       "url": "https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.0.2%2B1/OpenJDK27U-testimage_x64_windows_hotspot_27.0.1.0.2_1.zip",
       "checksums": {
         "sha256": "1c75b970258794c5743a1251465585347502679f367d18117bb013366132596f"
+      }
+    },
+    "27.0.1.1": {
+      "url": "https://github.com/adoptium/temurin27-binaries/releases/download/jdk-27.0.1.1%2B4/OpenJDK27U-testimage_x64_windows_hotspot_27.0.1.1_4.zip",
+      "checksums": {
+        "sha256": "c11ac3abb95cf80c3ac3955fc2779e31497cc94a4c507d3b24d5ee1561dfe8a1"
       }
     }
   },
