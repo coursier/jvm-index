@@ -11,9 +11,11 @@ object Temurin {
       .takeWhile(!_._2.isEmpty)
       .toVector
 
-    val adoptiumIndices = (adoptIndices.toMap ++ temurinIndices)
-      .toVector
-      .sortBy(_._1)
+    // Temurin entries take precedence over AdoptOpenJDK ones, but AdoptOpenJDK entries are
+    // kept for the platforms and versions Temurin doesn't provide (like JDK 8 on s390x, or
+    // versions older than the first Temurin release). Index#+ keeps the value on the right
+    // when both sides have the same entry.
+    val adoptiumIndices = (adoptIndices.iterator ++ temurinIndices.iterator)
       .map(_._2)
       .map { index0 =>
         index0.mapJdkName { name =>
@@ -57,7 +59,8 @@ object Temurin {
         Arch("arm")     -> "arm_",
         Arch("s390x")   -> "s390x_",
         Arch("ppc64")   -> "ppc64_",
-        Arch("ppc64le") -> "ppc64le_"
+        Arch("ppc64le") -> "ppc64le_",
+        Arch("riscv64") -> "riscv64_"
       ).collectFirst {
         case (k, v) if input.startsWith(v) =>
           k -> input.stripPrefix(v)

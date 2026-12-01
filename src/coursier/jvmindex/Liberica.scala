@@ -45,12 +45,13 @@ object Liberica {
       case x       => Os(x)
     }
     def indexArchOpt = (architecture, bitness) match {
-      case ("arm", 32) => Some(Arch("arm"))
-      case ("arm", 64) => Some(Arch("arm64"))
-      case ("x86", 32) => Some(Arch("x86"))
-      case ("x86", 64) => Some(Arch("amd64"))
-      case ("ppc", 64) => Some(Arch("ppc64"))
-      case _           => None
+      case ("arm", 32)   => Some(Arch("arm"))
+      case ("arm", 64)   => Some(Arch("arm64"))
+      case ("x86", 32)   => Some(Arch("x86"))
+      case ("x86", 64)   => Some(Arch("amd64"))
+      case ("ppc", 64)   => Some(Arch("ppc64"))
+      case ("riscv", 64) => Some(Arch("riscv64"))
+      case _             => None
     }
 
     def indexJdkName = bundleType match {
