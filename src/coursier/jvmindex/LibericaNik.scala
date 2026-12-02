@@ -29,13 +29,12 @@ object LibericaNik {
       case ("arm", 64) => Some(Arch("arm64"))
       case ("x86", 32) => Some(Arch("x86"))
       case ("x86", 64) => Some(Arch("amd64"))
-      case ("ppc", 64) => Some(Arch("ppc64"))
-      case _           => None
+      // The API reports little-endian ppc64le packages as "ppc" with a 64 bitness too
+      case ("ppc", 64) if url.contains("ppc64le") => Some(Arch("ppc64le"))
+      case ("ppc", 64)                            => Some(Arch("ppc64"))
+      case ("riscv", 64)                          => Some(Arch("riscv64"))
+      case _                                      => None
     }
-
-    def javaVersion: Int =
-      val semver = jdkVersion.split('+').head
-      semver.split('.').head.toInt
 
     def indexJdkName = bundleType match {
       case "core"     => "jdk@liberica-nik-core"
