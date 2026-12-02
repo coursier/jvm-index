@@ -6,10 +6,12 @@ import scala.math.Ordering.Implicits.seqOrdering
 
 object IbmSemeru {
 
-  def fullIndex(ghToken: String): Index = (Iterator("8", "11") ++ Iterator.from(16).map(_.toString))
-    .map(index(ghToken, _))
-    .takeWhile(!_.isEmpty)
-    .foldLeft(Index.empty)(_ + _)
+  // Java versions are read from the repositories of the ibmruntimes organization, rather than
+  // probed one after the other, so that a missing version doesn't stop the indexing
+  def fullIndex(ghToken: String): Index =
+    GitHub.javaVersionRepositories("ibmruntimes", ghToken, "semeru([0-9]+)-binaries".r)
+      .map(v => index(ghToken, v.toString))
+      .foldLeft(Index.empty)(_ + _)
 
   // Like jdk-23.0.1+11_openj9-0.49.0-m2. Newer milestone releases are flagged as pre-releases
   // on GitHub, but older ones aren't.
