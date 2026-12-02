@@ -14,7 +14,8 @@ capabilities of coursier.
 | ------------------------------------------------------------------------------------ | ------------------- |
 | [Eclipse Temurin](https://adoptium.net/temurin/releases) (recommended / default)     | `temurin`           |
 | [GraalVM community](https://github.com/graalvm/graalvm-ce-builds/releases)           | `graalvm-community` |
-| [Oracle JDKs](https://www.oracle.com/java/technologies/downloads/)                   | `oracle`            |
+| [Oracle JDKs](https://www.oracle.com/java/technologies/downloads/)                   | `java-oracle`       |
+| [Oracle GraalVM](https://www.oracle.com/java/technologies/downloads/)                | `graalvm-oracle`    |
 | [Azul Zulu](https://www.azul.com/downloads/?package=jdk#zulu)                        | `zulu`              |
 | [bellsoft Liberica](https://bell-sw.com/pages/downloads/)                            | `liberica`          |
 | [bellsoft Liberica Native Image Kit](https://bell-sw.com/liberica-native-image-kit/) | `liberica-nik`      |
@@ -30,6 +31,12 @@ capabilities of coursier.
 | ---------------------------------------------- | ----------- |
 | AdoptOpenJDK                                   | `adopt`     |
 | Merge of AdoptOpenJDK and Eclipse Temurin JDKs | `adoptium`  |
+
+Note that `graalvm-java17` lists both GraalVM CE releases from before GraalVM for JDK 17,
+versioned with the GraalVM version (`21.3.0` to `22.3.3`), and GraalVM for JDK 17 releases,
+versioned with the JDK version (`17.0.7` and later). As `22.3.3` is greater than `17.0.x`,
+the former are picked by default. Pass a version explicitly, like `graalvm-java17:17.0.9`,
+or use `graalvm-community:17`, to get the latter.
 
 ## Index structure
 
@@ -401,7 +408,8 @@ scala-cli src
 Just `./scala-cli.sh src` can work if `GH_TOKEN` is not set, but it usually gets
 rate-limited by the GitHub API. You can read more about creating a token
 [here](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens).
-Just having the `public_repo` scope will be enough for the access you need.
+The token only needs read access to public repositories: a fine-grained token with
+"Public repositories (read-only)" access, or a classic token with no scope, is enough.
 
 The index is written in `index.json` in the current directory, and the per-OS and CPU
 architecture indices are written under `indices/` and `indices-v2/`.
