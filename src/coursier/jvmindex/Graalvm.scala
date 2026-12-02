@@ -7,19 +7,22 @@ object Graalvm {
   private def ghOrg  = "graalvm"
   private def ghProj = "graalvm-ce-builds"
 
-  def fullIndex(ghToken: String): Index = {
-
-    val releases = Release.releaseIds(ghOrg, ghProj, ghToken)
+  /** Tags of the non-pre-releases of graalvm/graalvm-ce-builds, used by both [[Graalvm]] and
+    * [[GraalvmLegacy]]
+    */
+  def releases(ghToken: String): Seq[String] =
+    Release.releaseIds(ghOrg, ghProj, ghToken)
       .filter(!_.prerelease)
       .map(_.tagName)
       .toVector
+
+  def fullIndex(releases: Seq[String], ghToken: String): Index =
 
     // Java versions are read from the release tags, rather than probed one after the
     // other, as some of them get no release (there's no GraalVM Community for Java 26)
     javaVersions(releases)
       .map(v => index(releases, ghToken, v.toString))
       .foldLeft(Index.empty)(_ + _)
-  }
 
   // Java versions of tags like jdk-25.0.2 or graal-25.5.5.0.3 (see index below)
   private val javaVersionTagRegex = "(?:jdk-([0-9]+)|graal-([0-9]+)\\.[1-9][0-9]*)\\..*".r
@@ -50,9 +53,9 @@ object Graalvm {
         None
 
     def archOpt(input: String): Option[(Arch, String)] =
-      if (input.startsWith("x64_"))
+      if (input.startsWith("x64_bin"))
         Some((Arch("amd64"), input.stripPrefix("x64_bin")))
-      else if (input.startsWith("aarch64_"))
+      else if (input.startsWith("aarch64_bin"))
         Some((Arch("arm64"), input.stripPrefix("aarch64_bin")))
       else
         None
@@ -94,7 +97,7 @@ object Graalvm {
     // graalvm-community-jdk-25.0.2_linux-x64_bin.tar.gz
     // Indexed with the JDK version (25.0.2 here)
     val regularIndices = releases
-      .filter(_.startsWith(s"jdk-$javaVersion"))
+      .filter(_.startsWith(s"jdk-$javaVersion."))
       .flatMap { tagName =>
         val version = tagName.stripPrefix("jdk-")
         entries(

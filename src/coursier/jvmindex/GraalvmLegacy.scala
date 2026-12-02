@@ -9,21 +9,23 @@ object GraalvmLegacy {
 
   private def javaVersions = Seq("8", "11", "16", "17", "19")
 
-  def fullIndex(ghToken: String): Index = {
-
-    val releases = Release.releaseIds(ghOrg, ghProj, ghToken)
-      .filter(!_.prerelease)
-      .map(_.tagName)
-      .toVector
-
-    val indices = javaVersions.map(v => index(releases, ghToken, v))
-
-    indices.foldLeft(Index.empty)(_ + _)
-  }
+  /** @param releases
+    *   tags of the releases of graalvm/graalvm-ce-builds, see [[Graalvm.releases]]
+    */
+  def fullIndex(releases: Seq[String], ghToken: String): Index =
+    // Each release has archives for several Java versions: its assets are fetched once, and
+    // looked at for each Java version
+    releases
+      .filter(_.startsWith("vm-"))
+      .flatMap { tagName =>
+        val assets = Asset.releaseAssets(ghOrg, ghProj, ghToken, tagName).toVector
+        javaVersions.map(v => index(tagName, assets, v))
+      }
+      .foldLeft(Index.empty)(_ + _)
 
   def index(
-    releases: Seq[String],
-    ghToken: String,
+    tagName: String,
+    assets: Seq[Asset],
     javaVersion: String
   ): Index = {
 
@@ -59,33 +61,30 @@ object GraalvmLegacy {
       else if (input == "tar.gz") Some("tgz")
       else None
 
-    val indices = releases
-      .filter(_.startsWith("vm-"))
-      .flatMap { tagName =>
-        val version      = tagName.stripPrefix("vm-")
-        val assets       = Asset.releaseAssets(ghOrg, ghProj, ghToken, tagName).toVector
-        val assetsByName = assets.map(asset => asset.name -> asset).toMap
-        assets
-          .filter(asset => asset.name.startsWith(assetNamePrefix))
-          .flatMap { asset =>
-            val name0 = asset.name.stripPrefix(assetNamePrefix)
-            val opt   = for {
-              (os, rem)    <- osOpt(name0)
-              (arch, rem0) <- archOpt(rem)
-              ext          <- Some(rem0)
-                .filter(_.startsWith(version + "."))
-                .map(_.stripPrefix(version + "."))
-              archiveType <- archiveTypeOpt(ext)
-            } yield Index(
-              os,
-              arch,
-              name,
-              version,
-              Asset.indexEntry(asset, archiveType, assetsByName)
-            )
-            opt.toSeq
-          }
-      }
+    val indices = {
+      val version      = tagName.stripPrefix("vm-")
+      val assetsByName = assets.map(asset => asset.name -> asset).toMap
+      assets
+        .filter(asset => asset.name.startsWith(assetNamePrefix))
+        .flatMap { asset =>
+          val name0 = asset.name.stripPrefix(assetNamePrefix)
+          val opt   = for {
+            (os, rem)    <- osOpt(name0)
+            (arch, rem0) <- archOpt(rem)
+            ext          <- Some(rem0)
+              .filter(_.startsWith(version + "."))
+              .map(_.stripPrefix(version + "."))
+            archiveType <- archiveTypeOpt(ext)
+          } yield Index(
+            os,
+            arch,
+            name,
+            version,
+            Asset.indexEntry(asset, archiveType, assetsByName)
+          )
+          opt.toSeq
+        }
+    }
 
     indices.foldLeft(Index.empty)(_ + _)
   }
