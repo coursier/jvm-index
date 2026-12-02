@@ -4,60 +4,10 @@ import coursier.version.Version
 import sttp.client3.quick._
 import Index.{Arch, Os}
 
-import scala.util.control.NonFatal
-
 object JetBrains {
 
   private def ghOrg  = "JetBrains"
   private def ghProj = "JetBrainsRuntime"
-
-  // JetBrains Runtime releases don't have GitHub assets: download links are
-  // listed in tables in the release descriptions instead
-  private final case class JbrRelease(
-    tagName: String,
-    prerelease: Boolean,
-    description: String
-  )
-
-  private def releases(ghToken: String): Iterator[JbrRelease] = {
-    def helper(before: Option[String]): Iterator[JbrRelease] = {
-      System.err.println(s"Getting releases of $ghOrg/$ghProj${before.fold("")(" before " + _)} …")
-      val resp = GitHub.queryRepo(ghOrg, ghProj, ghToken)(
-        """|releases(
-           |  before: $cursor
-           |  orderBy: {field: CREATED_AT, direction: DESC}
-           |  last: 50
-           |) {
-           |  nodes { tagName isPrerelease description }
-           |  pageInfo { hasPreviousPage, startCursor }
-           |}""".stripMargin,
-        ("cursor", "String", before.fold(ujson.Null)(ujson.Str(_)))
-      )
-
-      val json = resp("releases")
-      val res  =
-        try json("nodes").arr.map { obj =>
-            JbrRelease(
-              obj("tagName").str,
-              obj("isPrerelease").bool,
-              obj("description").strOpt.getOrElse("")
-            )
-          }
-        catch {
-          case NonFatal(e) =>
-            System.err.println(json)
-            throw e
-        }
-
-      val pageInfo = json("pageInfo")
-      if (pageInfo("hasPreviousPage").bool)
-        res.iterator ++ helper(Some(pageInfo("startCursor").str))
-      else
-        res.iterator
-    }
-
-    helper(None)
-  }
 
   private val urlRegex = """https://cache-redirector\.jetbrains\.com/intellij-jbr/[^)\s]+""".r
 
@@ -122,7 +72,10 @@ object JetBrains {
 
   def fullIndex(ghToken: String): Index = {
 
-    val urls = releases(ghToken)
+    // JetBrains Runtime releases don't have GitHub assets: download links are
+    // listed in tables in the release descriptions instead. As these descriptions
+    // are large, releases are requested by smaller pages.
+    val urls = Release.releaseIds(ghOrg, ghProj, ghToken, withDescription = true, pageSize = 50)
       .filter(!_.prerelease)
       .flatMap(release => urlRegex.findAllIn(release.description))
       .toVector
