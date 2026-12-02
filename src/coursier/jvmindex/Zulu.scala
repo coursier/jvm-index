@@ -172,12 +172,16 @@ object Zulu {
       .toVector
   }
 
-  def index(packages: Seq[Package]): Index =
-    packages
+  def index(packages: Seq[Package]): Index = {
+    val index0 = packages
       .sortBy(_.sortKey)
       .iterator
       .flatMap(_.indexOpt.iterator)
       .foldLeft(Index.empty)(_ + _)
+    for (entry <- index0.entries if entry.checksums.isEmpty)
+      Warnings.add(s"no checksum found for ${entry.url}")
+    index0
+  }
 
   def index(): Index = {
     val all = packages("tar.gz") ++ packages("zip")

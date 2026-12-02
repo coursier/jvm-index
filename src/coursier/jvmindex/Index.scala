@@ -207,8 +207,8 @@ object Index {
               val retained = candidates
                 .find(_._2 == version)
                 .getOrElse(candidates.maxBy(c => versions(c._2)))
-              System.err.println(
-                s"Warning: versions ${candidates.map(_._2).sorted.mkString(", ")} all become " +
+              Warnings.add(
+                s"versions ${candidates.map(_._2).sorted.mkString(", ")} all become " +
                   s"$version once padded, keeping the entry of ${retained._2}"
               )
               version -> retained._3

@@ -105,12 +105,13 @@ object Mandrel {
       case _        => None
     }
 
-  /** Index of all Mandrel releases, along with warnings about them
+  /** Index of all Mandrel releases
     *
-    * Warnings are about releases whose release notes can't be read as expected. These are still in
-    * the index, but only as `jdk@mandrel-java$javaVersion`, not as `jdk@mandrel`.
+    * Releases whose release notes can't be read as expected result in warnings (see [[Warnings]]).
+    * These are still in the index, but only as `jdk@mandrel-java$javaVersion`, not as
+    * `jdk@mandrel`.
     */
-  def fullIndex(ghToken: String): (Index, Seq[String]) = {
+  def fullIndex(ghToken: String): Index = {
 
     // Some versions were released twice, as both `mandrel-X.Final` and later as
     // `mandrel-X-Final` (re-spins). We keep only the latter in that case.
@@ -135,11 +136,10 @@ object Mandrel {
       index(ghToken, version, release.tagName, release.description)
     }
 
-    val warnings = results.flatMap(_._2)
-    for (warning <- warnings)
-      System.err.println(s"Warning: $warning")
+    for (warning <- results.flatMap(_._2))
+      Warnings.add(warning)
 
-    (results.map(_._1).foldLeft(Index.empty)(_ + _), warnings)
+    results.map(_._1).foldLeft(Index.empty)(_ + _)
   }
 
   /** Index of a Mandrel release, along with a warning if its release notes can't be read */

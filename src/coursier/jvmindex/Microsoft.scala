@@ -72,7 +72,7 @@ object Microsoft {
             if build.nonEmpty && build.forall(_.isDigit) && osArchOpt(os, arch).nonEmpty =>
           osArchOpt(os, arch).map((os0, arch0) => (os0, arch0, version.takeWhile(_ != '_')))
         case _ =>
-          System.err.println(s"Warning: unrecognized Microsoft JDK URL $url")
+          Warnings.add(s"unrecognized Microsoft JDK URL $url")
           None
       }
     }
