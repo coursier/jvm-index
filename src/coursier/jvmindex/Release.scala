@@ -16,6 +16,15 @@ object Release {
     * other, so that the most recent releases win when several ones have the same version, might
     * want to sort them by version too, as creation dates don't always follow versions.
     */
+  /** Key to sort release tags by version
+    *
+    * Tags are compared component by component, like jdk-18.0.2+9_openj9-0.33.1 after
+    * jdk-18.0.2+9_openj9-0.33.0, or jdk-21.0.10+7.1 after jdk-21.0.10+7 (coursier.version.Version
+    * ignores what's after "+" otherwise). Use with `scala.math.Ordering.Implicits.seqOrdering`.
+    */
+  def tagVersionKey(tagName: String): Seq[coursier.version.Version] =
+    tagName.replace('+', '.').split('_').toSeq.map(coursier.version.Version(_))
+
   def releaseIds(
     ghOrg: String,
     ghProj: String,

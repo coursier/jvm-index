@@ -84,16 +84,10 @@ object IbmSemeru {
 
   /** Sort key for releases, so that the most recent ones come last
     *
-    * Tags are compared component by component, like jdk-18.0.2+9_openj9-0.33.1 after
-    * jdk-18.0.2+9_openj9-0.33.0, or jdk-21.0.10+7.1_openj9-0.57.0 after jdk-21.0.10+7_openj9-0.57.0
-    * (coursier.version.Version ignores what's after "+" otherwise). Milestones come before other
-    * releases, so that the latter win when they have the same version.
+    * Milestones come before other releases, so that the latter win when they have the same version.
     */
   def sortKey(tagName: String): (Boolean, Seq[coursier.version.Version]) =
-    (
-      !isMilestone(tagName),
-      tagName.replace('+', '.').split('_').toSeq.map(coursier.version.Version(_))
-    )
+    (!isMilestone(tagName), Release.tagVersionKey(tagName))
 
   def index(
     ghToken: String,
