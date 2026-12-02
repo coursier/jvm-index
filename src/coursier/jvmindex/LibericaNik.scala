@@ -16,8 +16,17 @@ object LibericaNik {
     packageType: String,
     architecture: String
   ) {
-    lazy val sortKey =
-      (coursier.version.Version(version), coursier.version.Version(jdkVersion), packageType)
+    lazy val sortKey = (
+      coursier.version.Version(version),
+      coursier.version.Version(jdkVersion),
+      // Index#+ keeps the entry on the right, so preferred archives need to come last
+      packageType == preferredPackageType
+    )
+
+    // When both are available, we prefer zip archives on Windows, and tar.gz ones elsewhere,
+    // that keep file permissions and symlinks, like for other JDKs
+    private def preferredPackageType =
+      if (os == "windows") "zip" else "tar.gz"
 
     def indexOs: Os = os match {
       case "macos" => Os("darwin")

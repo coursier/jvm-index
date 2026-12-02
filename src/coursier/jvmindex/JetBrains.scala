@@ -70,6 +70,9 @@ object JetBrains {
     }
   }
 
+  private def preferredArchiveType(os: Os): String =
+    if (os == Os("windows")) "zip" else "tgz"
+
   def fullIndex(ghToken: String): Index = {
 
     // JetBrains Runtime releases don't have GitHub assets: download links are
@@ -86,14 +89,14 @@ object JetBrains {
     // The same JDK version can be published in several releases, with different build numbers.
     // We only keep the most recent build that can actually be downloaded (some archives,
     // like a few x86 ones, are listed in release descriptions but were never uploaded).
-    // On Windows, both zip and tar.gz archives are sometimes available, and we prefer
-    // zip archives, like for other JDKs.
+    // Both zip and tar.gz archives are sometimes available. Like for other JDKs, we prefer
+    // zip archives on Windows, and tar.gz ones elsewhere, that keep file permissions and symlinks.
     val retained = entries
       .groupBy(e => (e.os, e.arch, e.jdkName, e.version))
       .valuesIterator
       .flatMap { candidates =>
         candidates
-          .sortBy(e => (Version(e.build), e.archiveType == "zip"))
+          .sortBy(e => (Version(e.build), e.archiveType == preferredArchiveType(e.os)))
           .reverseIterator
           .find(e => isAvailable(e.url))
       }
