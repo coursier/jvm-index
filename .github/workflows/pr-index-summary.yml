@@ -8,6 +8,7 @@ on:
     paths:
       - 'index.json'
       - 'indices/**'
+      - 'indices-v2/**'
 
 permissions:
   pull-requests: write
@@ -27,38 +28,44 @@ jobs:
         with:
           jvm: 21
 
+      # github.base_ref is passed via the environment, rather than interpolated in the
+      # script, so that branch names can't inject shell commands
       - name: Extract base indices
+        env:
+          BASE_REF: ${{ github.base_ref }}
         run: |
-          git fetch origin ${{ github.base_ref }}
-          mkdir -p /tmp/base
-          git archive origin/${{ github.base_ref }} -- indices/ | tar -x -C /tmp/base/ || true
+          set -euo pipefail
+          git fetch origin "+refs/heads/${BASE_REF}:refs/remotes/origin/${BASE_REF}"
+          mkdir -p "$RUNNER_TEMP/base/indices"
+          if git cat-file -e "origin/${BASE_REF}:indices" 2>/dev/null; then
+            git archive "origin/${BASE_REF}" -- indices/ | tar -x -C "$RUNNER_TEMP/base/"
+          else
+            echo "No indices/ directory on ${BASE_REF}, comparing against empty indices"
+          fi
 
       - name: Generate summary
-        id: summary
         run: |
-          SUMMARY=$(./scala-cli.sh .github/scripts/summarize-index-changes.scala -- /tmp/base/indices indices/)
-          {
-            echo 'summary<<EOF'
-            echo "$SUMMARY"
-            echo 'EOF'
-          } >> "$GITHUB_OUTPUT"
+          set -euo pipefail
+          ./scala-cli.sh .github/scripts/summarize-index-changes.scala -- "$RUNNER_TEMP/base/indices" indices/ > "$RUNNER_TEMP/index-summary.md"
 
       - name: Post or update PR comment
         uses: actions/github-script@v9
         env:
-          SUMMARY: ${{ steps.summary.outputs.summary }}
+          SUMMARY_FILE: ${{ runner.temp }}/index-summary.md
         with:
           script: |
+            const fs = require('fs');
             const marker = '<!-- pr-index-summary -->';
-            const body = `${marker}\n## Index Changes Summary\n\n${process.env.SUMMARY}`;
+            const summary = fs.readFileSync(process.env.SUMMARY_FILE, 'utf8');
+            const body = `${marker}\n## Index Changes Summary\n\n${summary}`;
 
-            const { data: comments } = await github.rest.issues.listComments({
+            const comments = await github.paginate(github.rest.issues.listComments, {
               owner: context.repo.owner,
               repo: context.repo.repo,
               issue_number: context.issue.number,
             });
 
-            const existing = comments.find(c => c.body.startsWith(marker));
+            const existing = comments.find(c => (c.body || '').startsWith(marker));
 
             if (existing) {
               await github.rest.issues.updateComment({
