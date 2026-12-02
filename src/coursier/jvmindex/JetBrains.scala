@@ -9,7 +9,12 @@ object JetBrains {
   private def ghOrg  = "JetBrains"
   private def ghProj = "JetBrainsRuntime"
 
-  private val urlRegex = """https://cache-redirector\.jetbrains\.com/intellij-jbr/[^)\s]+""".r
+  // Only characters that can appear in archive names, so that the punctuation around links
+  // in release descriptions (like ">", "]", or quotes in HTML or Markdown) isn't captured
+  private val urlRegex = """https://cache-redirector\.jetbrains\.com/intellij-jbr/[\w.%+-]+""".r
+
+  def descriptionUrls(description: String): Seq[String] =
+    urlRegex.findAllIn(description).toVector
 
   // Like jbrsdk_jcef-21.0.11-linux-x64-b1163.116.tar.gz or jbr-11_0_16-osx-aarch64-b2043.64.tar.gz.
   // fastdebug builds, debug symbols (_diz / _pdb), and macOS .pkg installers don't match this.
@@ -58,16 +63,12 @@ object JetBrains {
     }
   }
 
+  // Http.exists retries on transient errors, rather than failing the whole run
   private def isAvailable(url: String): Boolean = {
-    val resp = quickRequest.head(uri"$url").send(backend)
-    resp.code.code match {
-      case 200       => true
-      case 403 | 404 =>
-        System.err.println(s"Warning: $url not found (${resp.code.code}), ignoring it")
-        false
-      case other =>
-        sys.error(s"Unexpected status code $other when checking $url")
-    }
+    val available = Http.exists(uri"$url", followRedirects = true)
+    if (!available)
+      System.err.println(s"Warning: $url not found, ignoring it")
+    available
   }
 
   private def preferredArchiveType(os: Os): String =
@@ -80,7 +81,7 @@ object JetBrains {
     // are large, releases are requested by smaller pages.
     val urls = Release.releaseIds(ghOrg, ghProj, ghToken, withDescription = true, pageSize = 50)
       .filter(!_.prerelease)
-      .flatMap(release => urlRegex.findAllIn(release.description))
+      .flatMap(release => descriptionUrls(release.description))
       .toVector
     val entries = urls.flatMap(entryOpt(_).iterator)
 
@@ -91,17 +92,20 @@ object JetBrains {
     // like a few x86 ones, are listed in release descriptions but were never uploaded).
     // Both zip and tar.gz archives are sometimes available. Like for other JDKs, we prefer
     // zip archives on Windows, and tar.gz ones elsewhere, that keep file permissions and symlinks.
-    val retained = entries
+    // As this needs more than a thousand requests, several versions are checked at once.
+    val groups = entries
       .groupBy(e => (e.os, e.arch, e.jdkName, e.version))
-      .valuesIterator
-      .flatMap { candidates =>
-        candidates
-          .sortBy(e => (Version(e.build), e.archiveType == preferredArchiveType(e.os)))
-          .reverseIterator
-          .find(e => isAvailable(e.url))
-      }
+      .values
+      .toVector
+    val retained = Parallel.map(groups, "jetbrains", 8) { candidates =>
+      candidates
+        .sortBy(e => (Version(e.build), e.archiveType == preferredArchiveType(e.os)))
+        .reverseIterator
+        .find(e => isAvailable(e.url))
+    }
 
     retained
+      .flatten
       .map(e => Index(e.os, e.arch, e.jdkName, e.version, e.indexEntry(checksumFileUrls)))
       .foldLeft(Index.empty)(_ + _)
   }
