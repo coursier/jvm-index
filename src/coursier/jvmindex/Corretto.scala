@@ -57,7 +57,7 @@ object Corretto {
         .foldLeft(Index.empty)(_ + _)
   }
 
-  private val backQuotedHexRegex = "`([0-9a-f]+)`".r
+  private val backQuotedHexRegex = "`([0-9a-fA-F]+)`".r
 
   // Release descriptions have a table listing the downloads, with their checksums, like
   // |[Linux x64](…)|JDK|[amazon-corretto-….tar.gz](https://corretto.aws/…/amazon-corretto-….tar.gz)|`md5` /<br /> `sha256`|[Download](….sig)|
