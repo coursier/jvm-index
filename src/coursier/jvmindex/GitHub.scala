@@ -1,58 +1,156 @@
 package coursier.jvmindex
 
 import sttp.client3.quick._
-import sttp.model.HeaderNames
 
 import scala.annotation.tailrec
+import scala.concurrent.duration.*
 import scala.util.control.NonFatal
 
 object GitHub {
-  @tailrec
-  def queryRepo(
-    owner: String,
-    name: String,
-    ghToken: String
-  )(
-    q: String
-  ): ujson.Value = {
+
+  private def maxRateLimitWaits = 5
+  private def maxRateLimitWait  = 1.hour
+
+  /** Result of a GraphQL query, whose data can be partial if there are errors */
+  final case class Result(data: ujson.Value, errors: Seq[ujson.Value]) {
+    def errorTypes: Seq[String] =
+      errors.map(_.obj.get("type").flatMap(_.strOpt).getOrElse("(unknown)"))
+    def errorMessages: String =
+      errors
+        .map(_.obj.get("message").flatMap(_.strOpt).getOrElse("(no message)"))
+        .mkString(", ")
+  }
+
+  /** How long to wait before retrying a rate-limited request, if it was rate-limited */
+  private def rateLimitWait(
+    code: Int,
+    headers: Seq[sttp.model.Header],
+    body: String,
+    errorTypes: Seq[String]
+  ): Option[FiniteDuration] = {
+    def header(name: String) = headers.find(_.is(name)).map(_.value.trim)
+    val rateLimited          =
+      errorTypes.contains("RATE_LIMITED") ||
+      ((code == 403 || code == 429) &&
+      (header("x-ratelimit-remaining").contains("0") ||
+      header("retry-after").nonEmpty ||
+      body.toLowerCase.contains("rate limit")))
+    Option.when(rateLimited) {
+      val fromReset = header("x-ratelimit-reset")
+        .flatMap(_.toLongOption)
+        .map(reset => (reset * 1000L - System.currentTimeMillis()).max(0L).millis + 1.second)
+        .filter(_ => header("x-ratelimit-remaining").contains("0"))
+      Http.retryAfter(headers)
+        .orElse(fromReset)
+        .getOrElse(1.minute)
+        .min(maxRateLimitWait)
+    }
+  }
+
+  /** Runs a GraphQL query
+    *
+    * Values are passed as GraphQL variables, rather than interpolated in the query, so that they
+    * don't need to be escaped.
+    *
+    * Transient errors and rate limits are retried a bounded number of times. Responses are never
+    * logged as a whole, as these contain the `Authorization` header with the GitHub token.
+    */
+  def query(ghToken: String)(query: String, variables: (String, ujson.Value)*): Result = {
     val body = ujson.Obj(
-      "query" -> ujson.Str(s"""query { repository(owner: "$owner" name: "$name") { $q } }""")
+      "query"     -> ujson.Str(query),
+      "variables" -> ujson.Obj.from(variables)
     )
 
-    val resp = quickRequest
+    val request = quickRequest
       .headers {
         if (ghToken.isEmpty) Map[String, String]()
         else Map("Authorization" -> s"token $ghToken")
       }
       .body(body.render())
       .post(uri"https://api.github.com/graphql")
-      .send(backend)
 
-    val json = ujson.read(resp.body)
+    @tailrec
+    def loop(rateLimitWaits: Int): Result = {
+      val resp = Http.send(request)
 
-    if (!json.obj.contains("data"))
-      pprint.err.log(resp)
+      val jsonOpt =
+        if (resp.code.isSuccess)
+          try Some(ujson.read(resp.body))
+          catch { case NonFatal(_) => None }
+        else None
+      val errors = jsonOpt
+        .flatMap(_.objOpt)
+        .flatMap(_.get("errors"))
+        .flatMap(_.arrOpt)
+        .map(_.toSeq)
+        .getOrElse(Nil)
+      val errorTypes = errors.map(_.obj.get("type").flatMap(_.strOpt).getOrElse(""))
 
-    val retryDelayOpt = resp.header(HeaderNames.RetryAfter)
-      .filter(_ => !json.obj.contains("data"))
-      .flatMap(_.toIntOption)
-    retryDelayOpt match {
-      case Some(delaySeconds) =>
-        System.err.println(s"GitHub rate limit exceeded, waiting $delaySeconds seconds")
-        Thread.sleep(delaySeconds * 1000L)
-        queryRepo(owner, name, ghToken)(q)
-      case None =>
-        if (
-          !json.obj.contains("data") &&
-          json.obj.get("message").exists(_.str.contains("API rate limit exceeded"))
-        ) {
-          System.err.println("GitHub rate limit exceeded, waiting one minute")
-          Thread.sleep(60L * 1000L)
-          queryRepo(owner, name, ghToken)(q)
-        }
-        else
-          try json("data")("repository")
-          catch { case NonFatal(e) => println(body); println(resp); throw e }
+      rateLimitWait(resp.code.code, resp.headers, resp.body, errorTypes) match {
+        case Some(delay) if rateLimitWaits < maxRateLimitWaits =>
+          System.err.println(
+            s"GitHub rate limit exceeded, waiting ${delay.toSeconds} s " +
+              s"(${rateLimitWaits + 1} / $maxRateLimitWaits)"
+          )
+          Thread.sleep(delay.toMillis)
+          loop(rateLimitWaits + 1)
+        case _ =>
+          def fail(reason: String): Nothing =
+            throw new Exception(
+              s"GitHub GraphQL query failed ($reason, status code ${resp.code}): " +
+                resp.body.take(1000)
+            )
+          jsonOpt match {
+            case None if !resp.code.isSuccess => fail("unsuccessful response")
+            case None                         => fail("invalid JSON")
+            case Some(json)                   =>
+              json.obj.get("data") match {
+                case Some(data) if !data.isNull => Result(data, errors)
+                case _                          => fail("no data in response")
+              }
+          }
+      }
     }
+
+    loop(0)
+  }
+
+  /** Runs a GraphQL query about a repository, and returns the `repository` field of its result
+    *
+    * Returns `ujson.Null` if the repository doesn't exist. Throws on any other error, so that
+    * errors (like expired tokens) aren't mistaken for missing repositories.
+    *
+    * @param q
+    *   fields to get from the repository, that can refer to `variables`
+    * @param variables
+    *   GraphQL variables, as name, type, and value, like `("cursor", "String", ujson.Null)`
+    */
+  def queryRepo(
+    owner: String,
+    name: String,
+    ghToken: String
+  )(
+    q: String,
+    variables: (String, String, ujson.Value)*
+  ): ujson.Value = {
+    val allVariables =
+      Seq(("owner", "String!", ujson.Str(owner)), ("name", "String!", ujson.Str(name))) ++
+        variables
+    val declarations = allVariables.map((n, t, _) => s"$$$n: $t").mkString(", ")
+    val result       = query(ghToken)(
+      s"query($declarations) { repository(owner: $$owner, name: $$name) { $q } }",
+      allVariables.map((n, _, v) => n -> v)*
+    )
+    val repo = result.data.obj.get("repository").getOrElse(ujson.Null)
+    if (result.errors.isEmpty)
+      repo
+    else if (repo.isNull && result.errorTypes.forall(_ == "NOT_FOUND")) {
+      System.err.println(s"Repository $owner/$name not found")
+      ujson.Null
+    }
+    else
+      throw new Exception(
+        s"GitHub GraphQL query about $owner/$name failed: ${result.errorMessages}"
+      )
   }
 }

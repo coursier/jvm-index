@@ -22,16 +22,17 @@ object JetBrains {
   private def releases(ghToken: String): Iterator[JbrRelease] = {
     def helper(before: Option[String]): Iterator[JbrRelease] = {
       System.err.println(s"Getting releases of $ghOrg/$ghProj${before.fold("")(" before " + _)} …")
-      val resp = GitHub.queryRepo(ghOrg, ghProj, ghToken) {
-        s"""|releases(
-            |  ${before.fold("")(cursor => s"before: \"$cursor\"")}
-            |  orderBy: {field: CREATED_AT, direction: DESC}
-            |  last: 50
-            |) {
-            |  nodes { tagName isPrerelease description }
-            |  pageInfo { hasPreviousPage, startCursor }
-            |}""".stripMargin
-      }
+      val resp = GitHub.queryRepo(ghOrg, ghProj, ghToken)(
+        """|releases(
+           |  before: $cursor
+           |  orderBy: {field: CREATED_AT, direction: DESC}
+           |  last: 50
+           |) {
+           |  nodes { tagName isPrerelease description }
+           |  pageInfo { hasPreviousPage, startCursor }
+           |}""".stripMargin,
+        ("cursor", "String", before.fold(ujson.Null)(ujson.Str(_)))
+      )
 
       val json = resp("releases")
       val res  =
