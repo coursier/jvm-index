@@ -1,7 +1,6 @@
 package coursier.jvmindex
 
 import sttp.client3.quick._
-import scala.util.control.NonFatal
 import Index.{Arch, Os}
 
 object LibericaNik {
@@ -83,24 +82,10 @@ object LibericaNik {
       }
   }
 
-  def index(): Index = {
+  def index(): Index =
+    index(Liberica.getJson(uri"https://api.bell-sw.com/v1/nik/releases"))
 
-    val url = uri"https://api.bell-sw.com/v1/nik/releases"
-    System.err.println(s"Getting $url")
-    val ua =
-      "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_9_5) AppleWebKit/601.7.8 (KHTML, like Gecko) Version/9.1.3 Safari/537.86.7"
-    val resp = quickRequest
-      .header("User-Agent", ua)
-      .get(url)
-      .send(backend)
-    val json =
-      try ujson.read(resp.body)
-      catch {
-        case NonFatal(e) =>
-          System.err.println(s"Error parsing '${resp.body}'")
-          throw e
-      }
-
+  def index(json: ujson.Value): Index = {
     val count = json.arr.length
     System.err.println(s"Found $count elements")
 
