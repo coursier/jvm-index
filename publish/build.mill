@@ -15,7 +15,13 @@ trait IndexModule extends Cross.Module[String] with PublishModule {
     organization = "io.get-coursier.jvm.indices",
     url = "https://github.com/coursier/jvm-index",
     licenses = Seq(License.`Apache-2.0`),
-    versionControl = VersionControl.github("io.get-coursier", "jvm-index"),
+    // not VersionControl.github, whose connection URLs git can't use (GitHub dropped git://, and
+    // ssh://git@github.com:owner/repo.git makes git look for a host named github.com:owner)
+    versionControl = VersionControl(
+      browsableRepository = Some("https://github.com/coursier/jvm-index"),
+      connection = Some("scm:git:https://github.com/coursier/jvm-index.git"),
+      developerConnection = Some("scm:git:ssh://git@github.com/coursier/jvm-index.git")
+    ),
     developers = Seq(
       Developer("alexarchambault", "Alex Archambault", "https://github.com/alexarchambault")
     )
