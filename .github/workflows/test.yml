@@ -15,6 +15,7 @@ jobs:
         with:
           jvm: 21
       - run: ./scala-cli.sh compile src
+      - run: ./scala-cli.sh test src
 
   check-indices:
     runs-on: ubuntu-latest

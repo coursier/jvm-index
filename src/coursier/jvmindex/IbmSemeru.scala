@@ -2,12 +2,94 @@ package coursier.jvmindex
 
 import Index.{Arch, Os}
 
+import scala.math.Ordering.Implicits.seqOrdering
+
 object IbmSemeru {
 
-  def fullIndex(ghToken: String): Index = (Iterator("8", "11") ++ Iterator.from(16).map(_.toString))
-    .map(index(ghToken, _))
-    .takeWhile(!_.isEmpty)
-    .foldLeft(Index.empty)(_ + _)
+  // Java versions are read from the repositories of the ibmruntimes organization, rather than
+  // probed one after the other, so that a missing version doesn't stop the indexing
+  def fullIndex(ghToken: String): Index =
+    GitHub.javaVersionRepositories("ibmruntimes", ghToken, "semeru([0-9]+)-binaries".r)
+      .map(v => index(ghToken, v.toString))
+      .foldLeft(Index.empty)(_ + _)
+
+  // Like jdk-23.0.1+11_openj9-0.49.0-m2. Newer milestone releases are flagged as pre-releases
+  // on GitHub, but older ones aren't.
+  private val milestoneRegex = ".*-m[0-9]+[a-z]?".r
+
+  def isMilestone(tagName: String): Boolean =
+    milestoneRegex.matches(tagName)
+
+  /** Whether a release tag is a release of a given Java version
+    *
+    * Tags look like jdk-21.0.1+12_openj9-0.42.0 or jdk-21.0.13.0 (or jdk8u392-b08_openj9-0.41.0 and
+    * jdk-8.0.512.0 for Java 8).
+    */
+  def isReleaseOf(tagName: String, javaVersion: String): Boolean =
+    tagName.startsWith(s"jdk-$javaVersion.") ||
+    tagName.startsWith(s"jdk-$javaVersion+") ||
+    (javaVersion == "8" && tagName.startsWith("jdk8u"))
+
+  /** Version of a release, like 21.0.1+12_openj9-0.42.0, 21.0.13.0, or 8.0.392 */
+  def version(tagName: String): String =
+    if (tagName.startsWith("jdk8u"))
+      tagName.stripPrefix("jdk").split("-b").apply(0).replace("8u", "8.0.")
+    else
+      tagName.stripPrefix("jdk-")
+
+  def osOpt(input: String): Option[(Os, String)] =
+    Seq(
+      "linux_"   -> Os("linux"),
+      "mac_"     -> Os("darwin"),
+      "windows_" -> Os("windows"),
+      "aix_"     -> Os("aix")
+    )
+      .collectFirst {
+        case (prefix, os) if input.startsWith(prefix) =>
+          (os, input.stripPrefix(prefix))
+      }
+
+  def archOpt(input: String): Option[(Arch, String)] =
+    Seq(
+      "x64_"     -> Arch("amd64"),
+      "x86-32_"  -> Arch("x86"),
+      "aarch64_" -> Arch("arm64"),
+      "ppc64le_" -> Arch("ppc64le"),
+      "ppc64_"   -> Arch("ppc64"),
+      "s390x_"   -> Arch("s390x")
+    ).collectFirst {
+      case (prefix, arch) if input.startsWith(prefix) =>
+        (arch, input.stripPrefix(prefix))
+    }
+
+  def archiveTypeOpt(input: String): Option[(String, String)] =
+    input match
+      case input if input.endsWith(".zip")    => Some(("zip", input.stripSuffix(".zip")))
+      case input if input.endsWith(".tar.gz") => Some(("tgz", input.stripSuffix(".tar.gz")))
+      case _                                  => None
+
+  /** OS, CPU, and archive type of a JDK archive, like
+    * ibm-semeru-open-jdk_x64_linux_21.0.1_12_openj9-0.42.0.tar.gz
+    */
+  def assetDetailsOpt(assetName: String, javaVersion: String): Option[(Os, Arch, String)] =
+    for {
+      name                    <- Some(assetName).filter(_.startsWith(assetNamePrefix))
+      (arch, rem)             <- archOpt(name.stripPrefix(assetNamePrefix))
+      (os, rem0)              <- osOpt(rem)
+      (archiveType, version0) <- archiveTypeOpt(rem0)
+      // like 21.0.1_12_openj9-0.42.0, 21.0.10.1, 8u392b08_openj9-0.41.0, or 8.0.512.0
+      if version0.startsWith(javaVersion) &&
+      version0.lift(javaVersion.length).exists(c => c == '.' || c == '_' || c == 'u')
+    } yield (os, arch, archiveType)
+
+  private def assetNamePrefix = "ibm-semeru-open-jdk_"
+
+  /** Sort key for releases, so that the most recent ones come last
+    *
+    * Milestones come before other releases, so that the latter win when they have the same version.
+    */
+  def sortKey(tagName: String): (Boolean, Seq[coursier.version.Version]) =
+    (!isMilestone(tagName), Release.tagVersionKey(tagName))
 
   def index(
     ghToken: String,
@@ -18,67 +100,28 @@ object IbmSemeru {
     val ghProj    = s"semeru$javaVersion-binaries"
     val releases0 = Release.releaseIds(ghOrg, ghProj, ghToken)
       .filter(!_.prerelease)
-
-    def osOpt(input: String): Option[(Os, String)] =
-      input match
-        case input if input.startsWith("linux") => Some((Os("linux"), input.stripPrefix("linux_")))
-        case input if input.startsWith("mac")   => Some((Os("darwin"), input.stripPrefix("mac_")))
-        case input if input.startsWith("windows") =>
-          Some((Os("windows"), input.stripPrefix("windows_")))
-        case input if input.startsWith("aix") => Some((Os("aix"), input.stripPrefix("aix_")))
-        case _                                => None
-
-    def archOpt(input: String): Option[(Arch, String)] =
-      input match
-        case input if input.startsWith("x64") => Some((Arch("amd64"), input.stripPrefix("x64_")))
-        case input if input.startsWith("aarch64") =>
-          Some((Arch("arm64"), input.stripPrefix("aarch64_")))
-        case input if input.startsWith("ppc64le") =>
-          Some((Arch("ppc64le"), input.stripPrefix("ppc64le_")))
-        case input if input.startsWith("ppc64") =>
-          Some((Arch("ppc64"), input.stripPrefix("ppc64_")))
-        case input if input.startsWith("s390x") =>
-          Some((Arch("s390x"), input.stripPrefix("s390x_")))
-        case _ => None
-
-    def archiveTypeOpt(input: String): Option[(String, String)] =
-      input match
-        case input if input.endsWith(".zip")    => Some(("zip", input.stripSuffix(".zip")))
-        case input if input.endsWith(".tar.gz") => Some(("tgz", input.stripSuffix(".tar.gz")))
-        case _                                  => None
+      .filter(release => isReleaseOf(release.tagName, javaVersion))
+      .toVector
+      .sortBy(release => sortKey(release.tagName))
 
     val indices = releases0
-      .filter { release =>
-        release.tagName.startsWith((if (javaVersion == "8") "jdk" else "jdk-") + javaVersion)
-      }
       .flatMap { release =>
-        val version =
-          if (javaVersion == "8")
-            release.tagName.stripPrefix("jdk").split("-b").apply(0).replace("8u", "8.0.")
-          else
-            release.tagName.stripPrefix("jdk-")
-        val shortVersion    = version.takeWhile(_ != '+')
-        val assetNamePrefix = "ibm-semeru-open-jdk_"
-        val assets          = Asset.releaseAssets(ghOrg, ghProj, ghToken, release.tagName).toVector
-        val assetsByName    = assets.map(asset => asset.name -> asset).toMap
-        assets
-          .filter(asset => asset.name.startsWith(assetNamePrefix))
-          .flatMap { asset =>
-            val assetName = asset.name.stripPrefix(assetNamePrefix)
-            val name      = s"jdk@ibm-semeru-openj9-java$javaVersion"
-            val shortName = "jdk@ibm-semeru"
-            val opt       =
-              for {
-                (arch, rem)      <- archOpt(assetName).toSeq
-                (os, rem0)       <- osOpt(rem).toSeq
-                (archiveType, _) <- archiveTypeOpt(rem0).toSeq
-                entry = Asset.indexEntry(asset, archiveType, assetsByName)
-              } yield Seq(
+        val version      = this.version(release.tagName)
+        val shortVersion = version.takeWhile(_ != '+')
+        val assets       = Asset.releaseAssets(ghOrg, ghProj, ghToken, release.tagName).toVector
+        val assetsByName = assets.map(asset => asset.name -> asset).toMap
+        val name         = s"jdk@ibm-semeru-openj9-java$javaVersion"
+        val shortName    = "jdk@ibm-semeru"
+        assets.flatMap { asset =>
+          assetDetailsOpt(asset.name, javaVersion).toSeq.flatMap {
+            case (os, arch, archiveType) =>
+              val entry = Asset.indexEntry(asset, archiveType, assetsByName)
+              Seq(
                 Index(os, arch, name, version, entry),
                 Index(os, arch, shortName, shortVersion, entry)
               )
-            opt.flatten
           }
+        }
       }
 
     indices.foldLeft(Index.empty)(_ + _)

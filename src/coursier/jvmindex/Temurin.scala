@@ -2,14 +2,36 @@ package coursier.jvmindex
 
 import Index.{Arch, Os}
 
+import scala.math.Ordering.Implicits.seqOrdering
+
 object Temurin {
 
+  /** Possible versions of a release in its archive names
+    *
+    * Tags look like jdk-17.0.9+9, jdk8u352-b08, or for respins jdk-17.0.9+9.1 or jdk8u352-b08.1.
+    * Archives are named like …_17.0.9_9.tar.gz or …_8u352b08.tar.gz, without the respin suffix most
+    * of the time, but we accept names with it too.
+    */
+  def versionsInFileName(tagName: String): Seq[String] = {
+    val version0   = tagName.stripPrefix("jdk-").stripPrefix("jdk")
+    val withRespin = version0.split('+') match {
+      case Array(before, after) => s"${before}_$after"
+      case _                    => version0
+    }
+    val withoutRespin = version0.split('+') match {
+      case Array(before, after) => s"${before}_${after.takeWhile(_ != '.')}"
+      case _                    => version0.replaceAll("(-b[0-9]+)\\.[0-9]+$", "$1")
+    }
+    Seq(withoutRespin, withRespin).distinct.map(_.filter(_ != '-'))
+  }
+
   def fullIndex(ghToken: String): Index = {
-    val adoptIndices   = (8 to 16).map(ver => ver -> index(ghToken, ver, adopt = true))
-    val temurinIndices = (Iterator(8, 11) ++ Iterator.from(16))
-      .map(ver => ver -> index(ghToken, ver, adopt = false))
-      .takeWhile(!_._2.isEmpty)
-      .toVector
+    val adoptIndices = (8 to 16).map(ver => ver -> index(ghToken, ver, adopt = true))
+    // Java versions are read from the repositories of the adoptium organization, rather than
+    // probed one after the other, so that a missing version doesn't stop the indexing
+    val temurinIndices =
+      GitHub.javaVersionRepositories("adoptium", ghToken, "temurin([0-9]+)-binaries".r)
+        .map(ver => ver -> index(ghToken, ver, adopt = false))
 
     // Temurin entries take precedence over AdoptOpenJDK ones, but AdoptOpenJDK entries are
     // kept for the platforms and versions Temurin doesn't provide (like JDK 8 on s390x, or
@@ -40,8 +62,12 @@ object Temurin {
     val ghOrg         = if (adopt) "AdoptOpenJDK" else "adoptium"
     val projectPrefix = if (adopt) "openjdk" else "temurin"
     val ghProj        = s"$projectPrefix$baseVersion-binaries"
-    val releases0     = Release.releaseIds(ghOrg, ghProj, ghToken)
+    // Sorting releases by version, so that respins (like jdk-17.0.9+9.1) win over the
+    // releases they respin (jdk-17.0.9+9), as both get the same version in the index
+    val releases0 = Release.releaseIds(ghOrg, ghProj, ghToken)
       .filter(!_.prerelease)
+      .toVector
+      .sortBy(release => Release.tagVersionKey(release.tagName))
 
     def jdkName(suffix: String = ""): String =
       "jdk@" + (if (adopt) "adopt" else "temurin") + suffix
@@ -98,14 +124,8 @@ object Temurin {
         prefixes.exists(prefix => release.tagName.startsWith(prefix))
       }
       .flatMap { release =>
-        val version0          = release.tagName.stripPrefix("jdk-").stripPrefix("jdk")
-        val versionInFileName =
-          if (version0.contains("+"))
-            version0.split('+') match {
-              case Array(before, after) => s"${before}_${after.takeWhile(_ != '.')}"
-              case _                    => version0
-            }
-          else version0
+        val version0           = release.tagName.stripPrefix("jdk-").stripPrefix("jdk")
+        val versionsInFileName = Temurin.versionsInFileName(release.tagName)
         val assets = Asset.releaseAssets(ghOrg, ghProj, ghToken, release.tagName).to(LazyList)
         lazy val assetsByName = assets.map(asset => asset.name -> asset).toMap
         def index(jdkName: String, assetNamePrefix: Seq[String]) = assets
@@ -116,12 +136,11 @@ object Temurin {
             for {
               (arch, rem) <- archOpt(name0).toSeq
               (os, rem0)  <- oses(rem)
-              ext         <- {
-                val prefix = "hotspot_" + versionInFileName.filter(_ != '-') + "."
-                Seq(rem0)
-                  .filter(_.startsWith(prefix))
-                  .map(_.stripPrefix(prefix))
-              }
+              ext         <- versionsInFileName
+                .map(version => "hotspot_" + version + ".")
+                .find(rem0.startsWith)
+                .map(rem0.stripPrefix(_))
+                .toSeq
               archiveType <- archiveTypeOpt(ext).toSeq
             } yield Index(
               os,

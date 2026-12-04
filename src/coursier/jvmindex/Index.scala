@@ -1,71 +1,80 @@
 package coursier.jvmindex
 
+import coursier.version.Version
 import Index.{Arch, Os}
 
 final case class Index(map: Map[Os, Map[Arch, Map[String, Map[String, IndexEntry]]]]) {
 
+  /** Renames JDKs, merging the versions of JDKs that end up with the same name
+    *
+    * When merging, JDKs are processed in the order of their original names, and the entries of the
+    * last ones win when several of them have the same version.
+    */
   def mapJdkName(f: String => String): Index =
     Index(
-      map.map {
-        case (os, map0) =>
-          os -> map0.map {
-            case (arch, map1) =>
-              arch -> map1.map {
-                case (jdkName, map2) =>
-                  f(jdkName) -> map2
-              }
-          }
+      Index.mapValues(map) { archMap =>
+        Index.mapValues(archMap) { jdkMap =>
+          jdkMap
+            .toVector
+            .sortBy(_._1)
+            .map((name, versions) => f(name) -> versions)
+            .foldLeft(Map.empty[String, Map[String, IndexEntry]]) {
+              case (acc, (name, versions)) =>
+                acc.updated(name, acc.get(name).fold(versions)(Index.mergeVersions(_, versions)))
+            }
+        }
       }
     )
 
+  /** Merges two indices, keeping the entries of `other` when both have the same JDK version */
   def +(other: Index): Index =
-    Index(Index.merge4(map, other.map))
+    Index(Index.merge(map, other.map))
 
+  /** The index.json content */
   def json: String =
-    Index.json4(map, _.v1Value).render(indent = 2)
+    Index.render(padded.map, _.v1Value).render(indent = 2)
 
   def entries: Iterator[IndexEntry] =
     map.valuesIterator.flatMap(_.valuesIterator).flatMap(_.valuesIterator).flatMap(_.valuesIterator)
 
   def mapEntries(f: IndexEntry => IndexEntry): Index =
     Index(
-      map.view.mapValues(_.view.mapValues(_.view.mapValues(_.view.mapValues(f).toMap).toMap).toMap)
-        .toMap
+      Index.mapValues(map)(Index.mapValues(_)(Index.mapValues(_)(Index.mapValues(_)(f))))
     )
 
+  /** This index, with versions padded with `.0`, like in index.json (see [[Index.padVersions]]) */
+  def padded: Index =
+    Index(Index.mapValues(map)(Index.mapValues(_)(Index.mapValues(_)(Index.padVersions(_)))))
+
+  /** The per-OS and CPU indices, written under indices/ and indices-v2/
+    *
+    * These are computed from the same padded versions as index.json, so that both have the same
+    * versions, `1.` prefixes aside.
+    */
   def osArchIndices: Map[(Os, Arch), OsArchIndex] =
-    map
-      .toSeq
+    padded
+      .map
+      .toVector
+      .sortBy(_._1)
       .flatMap {
         case (os, osMap) =>
-          osMap.toSeq.map {
+          val cleanedUpOs =
+            if (os == Os("alpine-linux")) Os("linux-musl")
+            else os
+          osMap.toVector.map {
             case (arch, osArchMap) =>
-              val cleanedUpOs =
-                if (os == Os("alpine-linux")) Os("linux-musl")
-                else os
-              val cleanedUp = osArchMap.map {
-                case (jdkName, map) =>
-                  jdkName.stripPrefix("jdk@") -> map.map {
-                    case (version, entry) =>
-                      (version.stripPrefix("1."), entry)
-                  }
+              val cleanedUp = Index.mapValues(osArchMap) { versions =>
+                versions.map((version, entry) => (version.stripPrefix("1."), entry))
               }
-              ((cleanedUpOs, arch), OsArchIndex(cleanedUp))
+              val cleanedUp0 = cleanedUp.map((jdkName, map) => jdkName.stripPrefix("jdk@") -> map)
+              ((cleanedUpOs, arch), cleanedUp0)
           }
       }
-      .groupBy(_._1)
-      .map {
-        case (_, Seq())          => sys.error("Cannot happen after a groupMap")
-        case (k, Seq((_, v)))    => k -> v
-        case (k, Seq(h, t @ _*)) =>
-          k -> OsArchIndex(t.map(_._2.map).foldLeft(h._2.map)(Index.merge2))
-      }
+      .groupMapReduce(_._1)(_._2)(Index.mergeMaps(_, _)(Index.mergeVersions))
+      .map((k, v) => k -> OsArchIndex(v))
 
   def isEmpty: Boolean =
-    map.isEmpty ||
-    map.forall(_._2.isEmpty) ||
-    map.forall(_._2.forall(_._2.isEmpty)) ||
-    map.forall(_._2.forall(_._2.forall(_._2.isEmpty)))
+    entries.isEmpty
 }
 
 object Index {
@@ -97,167 +106,113 @@ object Index {
   ): Index =
     Index(Map(os -> Map(architecture -> Map(jdkName -> Map(jdkVersion -> entry)))))
 
-  private def merge4(
-    a: Map[Os, Map[Arch, Map[String, Map[String, IndexEntry]]]],
-    b: Map[Os, Map[Arch, Map[String, Map[String, IndexEntry]]]]
-  ): Map[Os, Map[Arch, Map[String, Map[String, IndexEntry]]]] = (a.keySet ++ b.keySet)
-    .iterator
-    .map { key =>
-      val m = (a.get(key), b.get(key)) match {
-        case (Some(a0), Some(b0)) =>
-          merge3(a0, b0)
-        case (Some(a0), None) =>
-          a0
-        case (None, Some(b0)) =>
-          b0
-        case (None, None) =>
-          sys.error("cannot happen")
-      }
-      key -> m
-    }
-    .toMap
+  private def mapValues[K, V, W](map: Map[K, V])(f: V => W): Map[K, W] =
+    map.map((k, v) => k -> f(v))
 
-  private def merge3(
-    a: Map[String, Map[String, Map[String, IndexEntry]]],
-    b: Map[String, Map[String, Map[String, IndexEntry]]]
-  ): Map[String, Map[String, Map[String, IndexEntry]]] = (a.keySet ++ b.keySet)
-    .iterator
-    .map { key =>
-      val m = (a.get(key), b.get(key)) match {
-        case (Some(a0), Some(b0)) =>
-          merge2(a0, b0)
-        case (Some(a0), None) =>
-          a0
-        case (None, Some(b0)) =>
-          b0
-        case (None, None) =>
-          sys.error("cannot happen")
-      }
-      key -> m
+  /** Merges two maps, with `f` merging the values of keys present in both */
+  private def mergeMaps[K, V](a: Map[K, V], b: Map[K, V])(f: (V, V) => V): Map[K, V] =
+    b.foldLeft(a) {
+      case (acc, (k, vb)) =>
+        acc.updated(k, acc.get(k).fold(vb)(f(_, vb)))
     }
-    .toMap
 
-  private def merge2(
-    a: Map[String, Map[String, IndexEntry]],
-    b: Map[String, Map[String, IndexEntry]]
-  ): Map[String, Map[String, IndexEntry]] = (a.keySet ++ b.keySet)
-    .iterator
-    .map { key =>
-      val m = (a.get(key), b.get(key)) match {
-        case (Some(a0), Some(b0)) =>
-          merge1(a0, b0)
-        case (Some(a0), None) =>
-          a0
-        case (None, Some(b0)) =>
-          b0
-        case (None, None) =>
-          sys.error("cannot happen")
-      }
-      key -> m
-    }
-    .toMap
-
-  private def merge1(
+  /** Merges the versions of a JDK, keeping the entries on the right for versions on both sides */
+  private def mergeVersions(
     a: Map[String, IndexEntry],
     b: Map[String, IndexEntry]
-  ): Map[String, IndexEntry] = (a.keySet ++ b.keySet)
-    .iterator
-    .map { key =>
-      val m = (a.get(key), b.get(key)) match {
-        case (Some(_), Some(b0)) =>
-          b0 // keeping value from the map on the right
-        case (Some(a0), None) =>
-          a0
-        case (None, Some(b0)) =>
-          b0
-        case (None, None) =>
-          sys.error("cannot happen")
-      }
-      key -> m
-    }
-    .toMap
+  ): Map[String, IndexEntry] =
+    mergeMaps(a, b)((_, b0) => b0)
 
-  private def json4(
+  private def merge(
+    a: Map[Os, Map[Arch, Map[String, Map[String, IndexEntry]]]],
+    b: Map[Os, Map[Arch, Map[String, Map[String, IndexEntry]]]]
+  ): Map[Os, Map[Arch, Map[String, Map[String, IndexEntry]]]] =
+    mergeMaps(a, b)(mergeMaps(_, _)(mergeMaps(_, _)(mergeVersions)))
+
+  private def obj(fields: Iterable[(String, ujson.Value)]): ujson.Obj =
+    ujson.Obj.from(fields)
+
+  private def render(
     map: Map[Os, Map[Arch, Map[String, Map[String, IndexEntry]]]],
     render: IndexEntry => ujson.Value
-  ) = {
-    val l = map
-      .toVector
-      .sortBy(_._1)
-      .map {
-        case (os, m) =>
-          os.toString() -> json3(m, render)
+  ): ujson.Obj =
+    obj(
+      map.toVector.sortBy(_._1).map { (os, osMap) =>
+        os.toString -> obj(
+          osMap.toVector.sortBy(_._1).map { (arch, archMap) =>
+            arch.toString -> renderJdks(archMap, render)
+          }
+        )
       }
-    if (l.isEmpty)
-      ujson.Obj()
-    else
-      ujson.Obj(l.head, l.tail*)
-  }
+    )
 
-  private def json3(
-    map: Map[Arch, Map[String, Map[String, IndexEntry]]],
-    render: IndexEntry => ujson.Value
-  ) = {
-    val l = map
-      .toVector
-      .sortBy(_._1)
-      .map {
-        case (k, m) =>
-          k -> json2(m, render)
-      }
-    if (l.isEmpty)
-      ujson.Obj()
-    else
-      ujson.Obj(l.head, l.tail*)
-  }
-
-  def json2(
+  /** Renders JDK versions, sorting JDKs by name, and versions with [[Version]] */
+  def renderJdks(
     map: Map[String, Map[String, IndexEntry]],
     render: IndexEntry => ujson.Value
-  ) = {
-    val l = map
-      .toVector
-      .sortBy(_._1)
-      .map {
-        case (k, m) =>
-          k -> json1(m, render)
+  ): ujson.Obj =
+    obj(
+      map.toVector.sortBy(_._1).map { (jdkName, versions) =>
+        jdkName -> obj(
+          versions
+            .toVector
+            .sortBy((version, _) => (Version(version), version))
+            .map((version, entry) => version -> render(entry))
+        )
       }
-    if (l.isEmpty)
-      ujson.Obj()
-    else
-      ujson.Obj(l.head, l.tail*)
-  }
+    )
 
-  private def json1(
-    map: Map[String, IndexEntry],
-    render: IndexEntry => ujson.Value
-  ) = {
-    val list = map
-      .toVector
-      .map {
-        case (k, v) =>
-          coursier.version.Version(k) -> v
-      }
-      .sortBy(_._1)
-    val requiredVersionLengthOpt = {
-      val versionLengthMap =
-        list.groupMap(_._1.items.length)(_ => ()).view.mapValues(_.length).toMap
-      if (versionLengthMap.size > 1) Some(versionLengthMap.maxBy(_._2)._1.min(4))
-      else None
+  private def maxPaddedLength = 4
+
+  /** Pads the shortest versions of a JDK with `.0`
+    *
+    * The versions of a JDK don't always have the same number of components, like `17` or `17.0.1`.
+    * The shorter ones are padded with `.0` to the most frequent number of components (if there are
+    * as many versions with several numbers of components, the largest one is picked), up to 4
+    * components. `.0` components are inserted before build metadata, like `+36_openj9-0.55.0`.
+    *
+    * If a padded version is already a version of the JDK (like when padding `17` to `17.0.0` while
+    * `17.0.0` is there too), the entry of the version that already had that value wins.
+    */
+  def padVersions(map: Map[String, IndexEntry]): Map[String, IndexEntry] = {
+    val versions          = map.keysIterator.map(v => v -> Version(v)).toMap
+    val requiredLengthOpt = {
+      val countByLength = versions.valuesIterator.toVector.groupMapReduce(_.items.length)(_ => 1)(
+        _ + _
+      )
+      if (countByLength.size > 1)
+        Some(countByLength.maxBy((length, count) => (count, length))._1.min(maxPaddedLength))
+      else
+        None
     }
-    val list0 = list.map {
-      case (k, v) =>
-        val version = requiredVersionLengthOpt match {
-          case Some(requiredVersionLength) if k.items.length < requiredVersionLength =>
-            k.repr + (".0" * (requiredVersionLength - k.items.length))
-          case _ => k.repr
+    requiredLengthOpt match {
+      case None                 => map
+      case Some(requiredLength) =>
+        val padded = map.toVector.map {
+          case (version, entry) =>
+            val missing  = requiredLength - versions(version).items.length
+            val version0 =
+              if (missing > 0) {
+                val (base, metadata) = version.span(_ != '+')
+                base + (".0" * missing) + metadata
+              }
+              else version
+            (version0, version, entry)
         }
-        version -> render(v)
+        padded
+          .groupBy(_._1)
+          .map {
+            case (version, Seq((_, _, entry))) => version -> entry
+            case (version, candidates)         =>
+              val retained = candidates
+                .find(_._2 == version)
+                .getOrElse(candidates.maxBy(c => versions(c._2)))
+              Warnings.add(
+                s"versions ${candidates.map(_._2).sorted.mkString(", ")} all become " +
+                  s"$version once padded, keeping the entry of ${retained._2}"
+              )
+              version -> retained._3
+          }
     }
-    if (list0.isEmpty)
-      ujson.Obj()
-    else
-      ujson.Obj(list0.head, list0.tail*)
   }
-
 }

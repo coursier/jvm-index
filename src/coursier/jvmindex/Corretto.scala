@@ -12,10 +12,10 @@ import Index.{Arch, Os}
     - e.g. https://corretto.aws/downloads/resources/17.0.6.10.1/amazon-corretto-17.0.6.10.1-linux-x64.tar.gz
 - Based on this, we used a mix of approaches based on e.g. Graalvm (GitHub path) and Zulu (try combinations of downloads)
   - 1. use GitHub to get the tag names for a given JDK version
-  - 2. Make requests to the Corretto site, to check for valid combinations
+  - 2. Make HEAD requests to the Corretto site, to check for valid combinations
   - This lets us verify downloads are valid
-    - Invalid combinations give HTTP 301, and a redirect (if enabled)
-    - Valid combinations give HTTP 200, and we can ignore the download to move on quickly
+    - Invalid combinations give HTTP 403 (or 301 and a redirect, for GET requests)
+    - Valid combinations give HTTP 200
  */
 object Corretto {
 
@@ -46,11 +46,18 @@ object Corretto {
       case _             => ""
     }
 
+    // linux-musl archives are also listed under the deprecated alpine-linux OS
+    private def indexOses: Seq[Os] =
+      if (indexOs == Os("linux-musl")) Seq(Os("alpine-linux"), indexOs)
+      else Seq(indexOs)
+
     def index(jdkTagVersion: String, entry: IndexEntry): Index =
-      Index(indexOs, indexArch, "jdk@corretto", jdkTagVersion, entry)
+      indexOses
+        .map(os => Index(os, indexArch, "jdk@corretto", jdkTagVersion, entry))
+        .foldLeft(Index.empty)(_ + _)
   }
 
-  private val backQuotedHexRegex = "`([0-9a-f]+)`".r
+  private val backQuotedHexRegex = "`([0-9a-fA-F]+)`".r
 
   // Release descriptions have a table listing the downloads, with their checksums, like
   // |[Linux x64](…)|JDK|[amazon-corretto-….tar.gz](https://corretto.aws/…/amazon-corretto-….tar.gz)|`md5` /<br /> `sha256`|[Download](….sig)|
@@ -65,10 +72,12 @@ object Corretto {
       .flatMap(hex => Checksums.checksumTypeOpt(hex).map(_ -> hex))
       .toMap
 
-  def fullIndex(ghToken: String): Index = (Iterator("8", "11") ++ Iterator.from(17).map(_.toString))
-    .map(v => index(ghToken, v))
-    .takeWhile(!_.isEmpty)
-    .foldLeft(Index.empty)(_ + _)
+  // Java versions are read from the repositories of the corretto organization, rather than
+  // probed one after the other, so that a missing version doesn't stop the indexing
+  def fullIndex(ghToken: String): Index =
+    GitHub.javaVersionRepositories("corretto", ghToken, "corretto-([0-9]+)".r)
+      .map(v => index(ghToken, v.toString))
+      .foldLeft(Index.empty)(_ + _)
 
   def index(
     ghToken: String,
@@ -79,51 +88,41 @@ object Corretto {
     val releases0 = Release.releaseIds(ghOrg, ghProj, ghToken, withDescription = true)
       .filter(!_.prerelease)
 
-    releases0
-      .flatMap { release =>
-        // See https://github.com/corretto/corretto-17/releases/tag/17.0.6.10.1 for os/cpu combinations
-        val oses = Seq(
-          Os("darwin"),
-          Os("linux"),
-          Os("windows"),
-          Os("alpine-linux"), // deprecated, use linux-musl instead
-          Os("linux-musl")
-        )
-        val cpus      = Seq(Arch("amd64"), Arch("arm64"))
-        val allParams = for {
-          os  <- oses
-          cpu <- cpus
-          ext = if (os == Os("windows")) "zip" else "tgz"
-        } yield CorrettoParams(os, cpu, ext)
+    // See https://github.com/corretto/corretto-17/releases/tag/17.0.6.10.1 for os/cpu combinations
+    val oses      = Seq(Os("darwin"), Os("linux"), Os("windows"), Os("linux-musl"))
+    val cpus      = Seq(Arch("amd64"), Arch("arm64"))
+    val allParams = for {
+      os  <- oses
+      cpu <- cpus
+      ext = if (os == Os("windows")) "zip" else "tgz"
+    } yield CorrettoParams(os, cpu, ext)
 
-        allParams
-          .flatMap { params =>
-            // url is like:
-            // https://corretto.aws/downloads/resources/17.0.4.9.1/amazon-corretto-17.0.4.9.1-alpine-linux-x64.tar.gz
-            val url: sttp.model.Uri =
-              uri"https://corretto.aws/downloads/resources/${release.tagName}/amazon-corretto-${release.tagName}-${params.os}-${params.arch}${params.jdk}.${params.ext}"
-            val resp = quickRequest.get(url)
-              .followRedirects(false) // invalid URL => 301 + redirect to 200; keep the 301
-              .response(ignore)       // don't download and hang on 200s
-              .send(backend)
-            val code = resp.code
+    val candidates = releases0.toVector.flatMap(release => allParams.map(release -> _))
 
-            if (code.isSuccess) {
-              System.err.println(s"Valid url (status code $code): $url")
-              Some(params.index(
-                jdkTagVersion = release.tagName,
-                entry = IndexEntry(
-                  params.indexArchiveType,
-                  url.toString,
-                  checksums = checksums(release.description, url.toString)
-                )
-              ))
-            }
-            else {
-              System.err.println(s"Invalid url (status code $code): $url")
-              None
-            }
-          }                          // have list of indexes, for one jdk tag
-      }.foldLeft(Index.empty)(_ + _) // combining all indexes for all jdk tags
-  }                                  // all indexing done
+    Parallel
+      .map(candidates, s"corretto-$javaVersion", 8) { (release, params) =>
+        // url is like:
+        // https://corretto.aws/downloads/resources/17.0.4.9.1/amazon-corretto-17.0.4.9.1-alpine-linux-x64.tar.gz
+        val url: sttp.model.Uri =
+          uri"https://corretto.aws/downloads/resources/${release.tagName}/amazon-corretto-${release.tagName}-${params.os}-${params.arch}${params.jdk}.${params.ext}"
+        // Http.exists fails on unexpected errors (like 5xx ones that persist), so that
+        // existing archives don't silently disappear from the index
+        if (Http.exists(url)) {
+          System.err.println(s"Valid url: $url")
+          params.index(
+            jdkTagVersion = release.tagName,
+            entry = IndexEntry(
+              params.indexArchiveType,
+              url.toString,
+              checksums = checksums(release.description, url.toString)
+            )
+          )
+        }
+        else {
+          System.err.println(s"Invalid url: $url")
+          Index.empty
+        }
+      }
+      .foldLeft(Index.empty)(_ + _)
+  }
 }
