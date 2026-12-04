@@ -66,15 +66,16 @@ object Mandrel {
         else version
       }
       .toVector
-    val versions =
-      if (fullVersions.isEmpty)
-        gaJdkVersionRegex
-          .findAllMatchIn(relevant)
-          .map(_.group(1) + ".0.0")
-          .toVector
-      else
-        fullVersions
-    versions
+    // A release can be based on both update and GA versions, like "jdk 21.0.6+7-LTS and
+    // jdk 24", so GA versions are used for the major versions without an update version
+    val majorsWithFullVersions = fullVersions.map(_.takeWhile(_ != '.')).toSet
+    val gaVersions             = gaJdkVersionRegex
+      .findAllMatchIn(relevant)
+      .map(_.group(1))
+      .filter(!majorsWithFullVersions.contains(_))
+      .map(_ + ".0.0")
+      .toVector
+    (fullVersions ++ gaVersions)
       .distinct
       .groupBy(_.takeWhile(_ != '.'))
       .collect {
