@@ -3,9 +3,24 @@ package coursier.jvmindex
 import sttp.client3.quick._
 import Index.{Arch, Os}
 
+import java.time.{LocalDate, ZoneOffset}
+import java.time.temporal.ChronoUnit
+
 object Oracle {
 
   private def minJavaVersion = 21
+
+  /** Most recent Java version that might be released at a given date
+    *
+    * Java feature releases ship every 6 months, in March and September (Java 21 in September 2023,
+    * Java 22 in March 2024, etc.). We look one version further, in case a release ships earlier
+    * than expected.
+    */
+  def maxJavaVersion(date: LocalDate): Int = {
+    val java21Release = LocalDate.of(2023, 9, 1)
+    val months        = ChronoUnit.MONTHS.between(java21Release, date).max(0L)
+    (minJavaVersion + months / 6 + 1).toInt
+  }
 
   final case class Params(
     indexOs: Os,
@@ -49,7 +64,8 @@ object Oracle {
 
   def index(): Index = {
     val oses      = Seq(Os("darwin"), Os("linux"), Os("windows"))
-    val jdks      = (0 until 10).map(minJavaVersion + _).map(_.toString)
+    val maxJdk    = maxJavaVersion(LocalDate.now(ZoneOffset.UTC))
+    val jdks      = (minJavaVersion to maxJdk).map(_.toString)
     val jdkNames  = Seq("java", "graalvm")
     val allParams = for {
       os      <- oses
