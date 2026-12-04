@@ -1,6 +1,14 @@
 name: Update index
 on:
+  # Only re-generate the index on pushes when the code generating it changes (not on
+  # tags, nor when merging index update pull requests). On branches other than master,
+  # this doesn't open a pull request, but the "Print diff" step shows what would change.
   push:
+    branches:
+      - '**'
+    paths:
+      - 'src/**'
+      - '.github/workflows/update-index.yml'
   schedule:
     - cron: "0 0 * * *"
   workflow_dispatch:
@@ -8,6 +16,10 @@ on:
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: false
+
+permissions:
+  contents: write       # pushing the branch of the index update pull request
+  pull-requests: write  # opening it, and commenting on it
 
 jobs:
   update-index:
@@ -18,12 +30,6 @@ jobs:
       - uses: coursier/setup-action@v3.1
         with:
           jvm: 21
-
-      # That's for the "Post index summary comment" step below
-      # Claude Sonnet 4.6 generated
-      - name: Snapshot base indices
-        if: github.ref == 'refs/heads/master'
-        run: cp -r indices/ /tmp/base-indices
 
       - run: ./scala-cli.sh src
         env:
@@ -45,14 +51,17 @@ jobs:
           draft: always-true
 
       - name: Generate Job Summary
-        if: github.ref == 'refs/heads/master'
+        if: github.ref == 'refs/heads/master' && steps.cpr.outputs.pull-request-number != ''
+        env:
+          PR_NUMBER: ${{ steps.cpr.outputs.pull-request-number }}
+          PR_URL: ${{ steps.cpr.outputs.pull-request-url }}
         run: |-
-          PR_NUMBER=$(echo "${{ steps.cpr.outputs.pull-request-number }}")
-          PR_URL=$(echo "${{ steps.cpr.outputs.pull-request-url }}")
-          echo "## Index Update Summary" >> $GITHUB_STEP_SUMMARY
-          echo "" >> $GITHUB_STEP_SUMMARY
-          echo "Pull Request Number - **${PR_NUMBER}**" >> $GITHUB_STEP_SUMMARY
-          echo "Pull Request URL - **${PR_URL}**" >> $GITHUB_STEP_SUMMARY
+          {
+            echo "## Index Update Summary"
+            echo ""
+            echo "Pull Request Number - **${PR_NUMBER}**"
+            echo "Pull Request URL - **${PR_URL}**"
+          } >> "$GITHUB_STEP_SUMMARY"
 
       # Things that need to be looked at, but that didn't prevent the index from being
       # updated (like release notes whose format changed), written by the step running
@@ -93,7 +102,7 @@ jobs:
               repo: context.repo.repo,
               issue_number: prNumber,
             });
-            const existing = comments.find(c => c.body.startsWith(marker));
+            const existing = comments.find(c => (c.body || '').startsWith(marker));
 
             let body;
             if (warnings)

@@ -46,18 +46,25 @@ object Asset {
       System.err.println(
         s"Getting assets of $ghOrg/$ghProj for release $tagName${before.fold("")(" before " + _)} …"
       )
-      val resp = GitHub.queryRepo(ghOrg, ghProj, ghToken) {
-        s"""|release(tagName: "$tagName") {
-            |  releaseAssets(
-            |    ${before.fold("")(cursor => s"before: \"$cursor\"")}
-            |    last: 100
-            |  ) {
-            |    nodes { name downloadUrl digest }
-            |    pageInfo { hasPreviousPage, startCursor }
-            |  }
-            |}""".stripMargin
-      }
-      val json = resp("release")("releaseAssets")
+      val resp = GitHub.queryRepo(ghOrg, ghProj, ghToken)(
+        """|release(tagName: $tagName) {
+           |  releaseAssets(
+           |    before: $cursor
+           |    last: 100
+           |  ) {
+           |    nodes { name downloadUrl digest }
+           |    pageInfo { hasPreviousPage, startCursor }
+           |  }
+           |}""".stripMargin,
+        ("tagName", "String!", ujson.Str(tagName)),
+        ("cursor", "String", before.fold(ujson.Null)(ujson.Str(_)))
+      )
+      if (resp.isNull)
+        sys.error(s"Repository $ghOrg/$ghProj not found")
+      val release = resp("release")
+      if (release.isNull)
+        sys.error(s"Release $tagName of $ghOrg/$ghProj not found")
+      val json = release("releaseAssets")
 
       val res =
         try json("nodes").arr.map { obj =>

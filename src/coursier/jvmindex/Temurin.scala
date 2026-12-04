@@ -5,11 +5,12 @@ import Index.{Arch, Os}
 object Temurin {
 
   def fullIndex(ghToken: String): Index = {
-    val adoptIndices   = (8 to 16).map(ver => ver -> index(ghToken, ver, adopt = true))
-    val temurinIndices = (Iterator(8, 11) ++ Iterator.from(16))
-      .map(ver => ver -> index(ghToken, ver, adopt = false))
-      .takeWhile(!_._2.isEmpty)
-      .toVector
+    val adoptIndices = (8 to 16).map(ver => ver -> index(ghToken, ver, adopt = true))
+    // Java versions are read from the repositories of the adoptium organization, rather than
+    // probed one after the other, so that a missing version doesn't stop the indexing
+    val temurinIndices =
+      GitHub.javaVersionRepositories("adoptium", ghToken, "temurin([0-9]+)-binaries".r)
+        .map(ver => ver -> index(ghToken, ver, adopt = false))
 
     // Temurin entries take precedence over AdoptOpenJDK ones, but AdoptOpenJDK entries are
     // kept for the platforms and versions Temurin doesn't provide (like JDK 8 on s390x, or

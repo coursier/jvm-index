@@ -7,11 +7,10 @@
 //> using dep io.get-coursier:versions_2.13:0.5.1
 //> using dep io.get-coursier:interface:1.0.29-M3
 //> using dep org.jsoup:jsoup:1.22.1
+//> using test.dep org.scalameta::munit:1.3.6
 //> using options -Wunused:all -deprecation -Werror
 
 package coursier.jvmindex
-
-import java.util.concurrent.Executors
 
 import scala.concurrent.{Await, ExecutionContext, Future}
 import scala.concurrent.duration.Duration
@@ -31,18 +30,19 @@ object GenerateIndex {
     val knownChecksums = Checksums.fromV2Indices(os.pwd / indicesV2Dir)
     System.err.println(s"Read ${knownChecksums.size} checksums from $indicesV2Dir")
 
-    val pool = Executors.newFixedThreadPool(6)
+    // If any of the futures below fails, the others are interrupted when the pool is shut down,
+    // rather than keeping the JVM alive until they complete
+    val index0 =
+      Parallel.withPool("generate-index", 6) { ec =>
+        given ExecutionContext = ec
 
-    val (index0, warnings) =
-      try {
-        implicit val ec: ExecutionContext = ExecutionContext.fromExecutorService(pool)
-
-        val mandrelFuture = Future(Mandrel.fullIndex(GhToken.token))
+        // Releases of graalvm/graalvm-ce-builds, used by both GraalvmLegacy and Graalvm
+        val graalvmReleasesFuture = Future(Graalvm.releases(GhToken.token))
 
         val futures = Seq(
           Future(Corretto.fullIndex(GhToken.token)),
-          Future(GraalvmLegacy.fullIndex(GhToken.token)),
-          Future(Graalvm.fullIndex(GhToken.token)),
+          graalvmReleasesFuture.map(GraalvmLegacy.fullIndex(_, GhToken.token)),
+          graalvmReleasesFuture.map(Graalvm.fullIndex(_, GhToken.token)),
           Future(Oracle.index()),
           Future(Temurin.fullIndex(GhToken.token)),
           Future(Zulu.index()),
@@ -51,25 +51,13 @@ object GenerateIndex {
           Future(IbmSemeru.fullIndex(GhToken.token)),
           Future(Microsoft.fullIndex()),
           Future(JetBrains.fullIndex(GhToken.token)),
-          mandrelFuture.map(_._1)
+          Future(Mandrel.fullIndex(GhToken.token))
         )
 
-        val index = futures
+        futures
           .map(f => Await.result(f, Duration.Inf))
           .foldLeft(Index.empty)(_ + _)
-        val warnings = Await.result(mandrelFuture, Duration.Inf)._2
-        (index, warnings)
       }
-      finally
-        pool.shutdown()
-
-    // Warnings about things that need to be looked at, but that shouldn't prevent the
-    // index from being updated. The index update workflow posts them on its pull request.
-    for (warningsFile <- Option(System.getenv("INDEX_WARNINGS_FILE")).filter(_.nonEmpty)) {
-      val content = warnings.map(warning => s"- $warning${System.lineSeparator()}").mkString
-      os.write.over(os.Path(warningsFile, os.pwd), content, createFolders = true)
-      System.err.println(s"Wrote ${warnings.length} warning(s) to $warningsFile")
-    }
 
     val index = Checksums.resolve(index0, knownChecksums)
 
@@ -93,6 +81,15 @@ object GenerateIndex {
       val jsonV2 = osArchIndex.jsonV2
       os.write.over(os.pwd / destV2, jsonV2, createFolders = true)
       System.err.println(s"Wrote $destV2")
+    }
+
+    // Warnings about things that need to be looked at, but that shouldn't prevent the
+    // index from being updated. The index update workflow posts them on its pull request.
+    for (warningsFile <- Option(System.getenv("INDEX_WARNINGS_FILE")).filter(_.nonEmpty)) {
+      val warnings = Warnings.all
+      val content  = warnings.map(warning => s"- $warning${System.lineSeparator()}").mkString
+      os.write.over(os.Path(warningsFile, os.pwd), content, createFolders = true)
+      System.err.println(s"Wrote ${warnings.length} warning(s) to $warningsFile")
     }
   }
 }
