@@ -1,2 +1,5 @@
-generate-index.*
-.github/scripts/*.sh
+src/coursier/jvmindex/GenerateIndex.scala
+.github/scripts/summarize-index-changes.scala
+scala-cli.sh
+publish/build.mill
+publish/mill
