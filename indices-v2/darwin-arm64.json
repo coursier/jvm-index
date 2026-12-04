@@ -14516,9 +14516,9 @@
       }
     },
     "8.0.482": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu8.92.0.19-ca-jdk8.0.482-macosx_aarch64.tar.gz",
+      "url": "https://cdn.azul.com/zulu/bin/zulu8.92.0.21-ca-jdk8.0.482-macosx_aarch64.tar.gz",
       "checksums": {
-        "sha256": "75d55192bcd5f084f17dca76150926b205065bc15d7242126210edaa6d11e18a"
+        "sha256": "1f5cff8fca7bdc82169f81fe1de5c267a8bc0c026daab7e4c3bf612b6afa7cf0"
       }
     },
     "8.0.492": {
@@ -14551,10 +14551,10 @@
         "sha256": "792935f732653f5c4fd4cdc68e3ade65cb1fa1fda6b6769fc5dd8098b330b298"
       }
     },
-    "11.0.9": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu11.43.1015-ca-jdk11.0.9.1-macos_aarch64.tar.gz",
+    "11.0.9.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu11.43.1021-ca-jdk11.0.9.1-macosx_aarch64.tar.gz",
       "checksums": {
-        "sha256": "89032b50b90a3220b0f5e9c2cba2b5dc8a03c71fe9258d1bf1e219433a8a0bf9"
+        "sha256": "ceb3e20f8e18b935ac0d64e3e59c43d5996e31f737c04b4889bc25e7414c109f"
       }
     },
     "11.0.10": {
@@ -14587,6 +14587,12 @@
         "sha256": "c7659bf049d2adcbf65222942f88ae0a4a0cbd48230f3dc977e7a907f3af4e26"
       }
     },
+    "11.0.14.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu11.54.25-ca-jdk11.0.14.1-macosx_aarch64.tar.gz",
+      "checksums": {
+        "sha256": "2076f8ce51c0e9ad7354e94b79513513b1697aa222f9503121d800c368b620a3"
+      }
+    },
     "11.0.15": {
       "url": "https://cdn.azul.com/zulu/bin/zulu11.56.19-ca-jdk11.0.15-macosx_aarch64.tar.gz",
       "checksums": {
@@ -14597,6 +14603,12 @@
       "url": "https://cdn.azul.com/zulu/bin/zulu11.58.15-ca-jdk11.0.16-macosx_aarch64.tar.gz",
       "checksums": {
         "sha256": "cb71a8ad38755f881a692098ca02378183a7a9c5093d7e6ad98ca5e7bc74b937"
+      }
+    },
+    "11.0.16.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu11.58.23-ca-jdk11.0.16.1-macosx_aarch64.tar.gz",
+      "checksums": {
+        "sha256": "53be67a043aeb6aabdfd2a02764c9374a6cb7056bc0a31114a87cd492d3e90cf"
       }
     },
     "11.0.17": {
@@ -14621,6 +14633,12 @@
       "url": "https://cdn.azul.com/zulu/bin/zulu11.66.15_1-ca-jdk11.0.20-macosx_aarch64.tar.gz",
       "checksums": {
         "sha256": "e5b81cbd8522b824a26c10a3f5990dff62c11ad51c225b26140b3b7a5a0cbf5e"
+      }
+    },
+    "11.0.20.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu11.66.19-ca-jdk11.0.20.1-macosx_aarch64.tar.gz",
+      "checksums": {
+        "sha256": "266a37b597e685dc94253800df5c6debdb7445971c5e6109fc876cf62bbadfe8"
       }
     },
     "11.0.21": {
@@ -14678,9 +14696,9 @@
       }
     },
     "11.0.30": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu11.86.19-ca-jdk11.0.30-macosx_aarch64.tar.gz",
+      "url": "https://cdn.azul.com/zulu/bin/zulu11.86.21-ca-jdk11.0.30-macosx_aarch64.tar.gz",
       "checksums": {
-        "sha256": "383c6390f6ca2ad6d5309ec0239cb6bafb9fa40f5f85c9818bcfac0c503faf0d"
+        "sha256": "a6feb4c541c9f4f1d3b4bdcca2a25ca39b8d2d73d3529ed96cc910b69ae251a2"
       }
     },
     "11.0.31": {
@@ -14695,16 +14713,28 @@
         "sha256": "a552338385fa27026ced01a3c56a3b3a2de048ed4b79907d876e99be80547551"
       }
     },
+    "11.0.32.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu11.90.205-ca-jdk11.0.32.1-macosx_aarch64.tar.gz",
+      "checksums": {
+        "sha256": "8d08d90f259a43a9b1a672fd6189eb8ee3c6a5e59d95f3cc5efe108e9cd7fd31"
+      }
+    },
     "11.0.33": {
       "url": "https://cdn.azul.com/zulu/bin/zulu11.92.113-ca-jdk11.0.33-macosx_aarch64.tar.gz",
       "checksums": {
         "sha256": "85df50dc79055a87f7bd00de2b3ed9954b7a0e9e31d23672838093f11f0d8015"
       }
     },
-    "13.0.5": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu13.35.1017-ca-jdk13.0.5.1-macos_aarch64.tar.gz",
+    "11.0.33.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu11.92.201-ca-jdk11.0.33.1-macosx_aarch64.tar.gz",
       "checksums": {
-        "sha256": "ea51d179262b6530a94455dd5529c9987edd233f27aac6f79d03578f5ef300b0"
+        "sha256": "86c26aecc85bb83245a7d837543342d1635733f5c5d44c1ae274f0ac7c2fccaf"
+      }
+    },
+    "13.0.5.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu13.35.1025-ca-jdk13.0.5.1-macosx_aarch64.tar.gz",
+      "checksums": {
+        "sha256": "27b187771d24d878cada6cc7f78046af317081b026dcd29cf1b933448973cdc2"
       }
     },
     "13.0.6": {
@@ -14762,9 +14792,9 @@
       }
     },
     "15.0.1": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu15.28.1007-ca-jdk15.0.1-macos_aarch64.tar.gz",
+      "url": "https://cdn.azul.com/zulu/bin/zulu15.28.1013-ca-jdk15.0.1-macosx_aarch64.tar.gz",
       "checksums": {
-        "sha256": "18d0403feb82667c6b7d268c7e011d2ffd4ac4513269b78c162e2521f9a5ba05"
+        "sha256": "3ebd1f73cbb297038aa557850800e0d4ece4d45bad8e85542cbf09f31bda9017"
       }
     },
     "15.0.2": {
@@ -14828,9 +14858,9 @@
       }
     },
     "16.0.1": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu16.30.15-ca-jdk16.0.1-macosx_aarch64.tar.gz",
+      "url": "https://cdn.azul.com/zulu/bin/zulu16.30.19-ca-jdk16.0.1-macosx_aarch64.tar.gz",
       "checksums": {
-        "sha256": "47f50e9c120130a77a77e65ccdb4ca4e101fe662bb429ba95668811c8618ab67"
+        "sha256": "9c50ea8a1bbe5045164cbc6f244efab99a66595b8a1947356c653135ba640bc4"
       }
     },
     "16.0.2": {
@@ -14869,6 +14899,12 @@
         "sha256": "a8a5dcdc4561b48d25fa251244962d0980ce7231eef0728abdf6d1efd7ea77ec"
       }
     },
+    "17.0.4.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu17.36.17-ca-jdk17.0.4.1-macosx_aarch64.tar.gz",
+      "checksums": {
+        "sha256": "47e27e38ed09279d826e14cae4b5bf91dd93c3efc2a1d1a20235b8df74964f34"
+      }
+    },
     "17.0.5": {
       "url": "https://cdn.azul.com/zulu/bin/zulu17.38.21-ca-jdk17.0.5-macosx_aarch64.tar.gz",
       "checksums": {
@@ -14891,6 +14927,12 @@
       "url": "https://cdn.azul.com/zulu/bin/zulu17.44.15_1-ca-jdk17.0.8-macosx_aarch64.tar.gz",
       "checksums": {
         "sha256": "191fc14fd5e9ecdc0632e6cfa54a491711eeeb348fcfa44bd65d24c1dcd67773"
+      }
+    },
+    "17.0.8.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu17.44.53-ca-jdk17.0.8.1-macosx_aarch64.tar.gz",
+      "checksums": {
+        "sha256": "314b04568ec0ae9b36ba03c9cbd42adc9e1265f74678923b19297d66eb84dcca"
       }
     },
     "17.0.9": {
@@ -14948,15 +14990,15 @@
       }
     },
     "17.0.18": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu17.64.15-ca-jdk17.0.18-macosx_aarch64.tar.gz",
+      "url": "https://cdn.azul.com/zulu/bin/zulu17.64.17-ca-jdk17.0.18-macosx_aarch64.tar.gz",
       "checksums": {
-        "sha256": "2c36b1b4ec6c8295fba309c18ec50c8af98f95815a5e64d548868a1630d56514"
+        "sha256": "122446b8ad36f1dc80677272dbdad71fd5ca8d76df774c01e7839c7bf4d267d6"
       }
     },
     "17.0.19": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu17.66.19-ca-crac-jdk17.0.19-macosx_aarch64.tar.gz",
+      "url": "https://cdn.azul.com/zulu/bin/zulu17.66.19-ca-jdk17.0.19-macosx_aarch64.tar.gz",
       "checksums": {
-        "sha256": "929d46edbf96dcda5adde289481322728b47aa0b7c7ea67a7abb9052552a4f00"
+        "sha256": "f2bd5afaaaa4c23eb4bf2c78913c7eb7d3d228e44209ffec652fb72388a2f25c"
       }
     },
     "17.0.20": {
@@ -14965,7 +15007,19 @@
         "sha256": "0da52534760b74ba8a42660384b2f4e44311a47ae52faa45fcbd829b2797b244"
       }
     },
-    "17.0.21": {
+    "17.0.20.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu17.68.203-ca-jdk17.0.20.1-macosx_aarch64.tar.gz",
+      "checksums": {
+        "sha256": "ed54397260c5994b2fc4e31c780f480b947e6532bc6a5ac7754355d5dd4c127d"
+      }
+    },
+    "17.0.21.0.3": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu17.70.113-ca-jdk17.0.21.0.3-macosx_aarch64.tar.gz",
+      "checksums": {
+        "sha256": "f4a4d641d4441f480939176208f333aa9403e0a68d27e87245cec98cc994f943"
+      }
+    },
+    "17.0.21.1": {
       "url": "https://cdn.azul.com/zulu/bin/zulu17.70.201-ca-jdk17.0.21.1-macosx_aarch64.tar.gz",
       "checksums": {
         "sha256": "098dbf65069d8e0886aaa7f1fd90adc8d8e41e4b80a1bca8d88e308f3c91f97c"
@@ -14987,6 +15041,12 @@
       "url": "https://cdn.azul.com/zulu/bin/zulu18.32.11-ca-jdk18.0.2-macosx_aarch64.tar.gz",
       "checksums": {
         "sha256": "c97810273b1de0293df9e726c2fc0230678ccb0c2bd2f72a4766435d3e5d9b91"
+      }
+    },
+    "18.0.2.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu18.32.13-ca-jdk18.0.2.1-macosx_aarch64.tar.gz",
+      "checksums": {
+        "sha256": "8c0643831b5632affbe32280c40ebda0e5340bd9d7bca1b93239992ec2b4e223"
       }
     },
     "19.0.0": {
@@ -15086,15 +15146,15 @@
       }
     },
     "21.0.10": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu21.48.15-ca-jdk21.0.10-macosx_aarch64.tar.gz",
+      "url": "https://cdn.azul.com/zulu/bin/zulu21.48.17-ca-jdk21.0.10-macosx_aarch64.tar.gz",
       "checksums": {
-        "sha256": "b5e33e3a0d456c8033cf2242c2f04d3cc9574ffc9cdfffcc8cf7d1ed66428a76"
+        "sha256": "7c29d3232a163c366af3fda303bd54ffda22f41c16ba4c87f19b6adb91b1d232"
       }
     },
     "21.0.11": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu21.50.19-ca-crac-jdk21.0.11-macosx_aarch64.tar.gz",
+      "url": "https://cdn.azul.com/zulu/bin/zulu21.50.19-ca-jdk21.0.11-macosx_aarch64.tar.gz",
       "checksums": {
-        "sha256": "0905940db57c1fff8bedca412e61790d7b98777c6c344b35146e627bd5e64028"
+        "sha256": "59cf896951a1f3cd132abfc1f74ba4db1f916ecc81b3c0022c5c16a21ae940ad"
       }
     },
     "21.0.12": {
@@ -15103,7 +15163,19 @@
         "sha256": "84d38c4bf04f73d585bd319b949758d00abde50149a9522c2d9deef46b9a3ec6"
       }
     },
-    "21.0.13": {
+    "21.0.12.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu21.52.203-ca-jdk21.0.12.1-macosx_aarch64.tar.gz",
+      "checksums": {
+        "sha256": "042093e0895c940a02d68e727bc37b59f3958e58aa1463ec9080845d77af0a45"
+      }
+    },
+    "21.0.13.0.3": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu21.54.109-ca-jdk21.0.13.0.3-macosx_aarch64.tar.gz",
+      "checksums": {
+        "sha256": "3fb0c7b00d48e833ad7a1ab1001c9d44cd130be20c198a4744f318592d83af40"
+      }
+    },
+    "21.0.13.1": {
       "url": "https://cdn.azul.com/zulu/bin/zulu21.54.201-ca-jdk21.0.13.1-macosx_aarch64.tar.gz",
       "checksums": {
         "sha256": "f6422095eb0d21b6d974cb5af85c121728dfe4bbda0108b1420978e793575adc"
@@ -15122,15 +15194,15 @@
       }
     },
     "22.0.2": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu22.32.17-ca-crac-jdk22.0.2-macosx_aarch64.tar.gz",
+      "url": "https://cdn.azul.com/zulu/bin/zulu22.32.15-ca-jdk22.0.2-macosx_aarch64.tar.gz",
       "checksums": {
-        "sha256": "5529ac480f17c98000fe6abc2ea6b6fd12696e1df1497da15cc1b81bf5a2cb93"
+        "sha256": "e70f161f2d649cf24cdddc448daa39f3229cb73c509d8c231defef5960177b69"
       }
     },
     "23.0.0": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu23.28.85-ca-crac-jdk23.0.0-macosx_aarch64.tar.gz",
+      "url": "https://cdn.azul.com/zulu/bin/zulu23.28.85-ca-jdk23.0.0-macosx_aarch64.tar.gz",
       "checksums": {
-        "sha256": "85e4adf0dc8b9107264e0a49e996c454178634820120bcd155d29a1387a5e3c7"
+        "sha256": "805bdf24bd1142020e0132d331d7daf9f4ad502add1d80b7af1cb48f978d5437"
       }
     },
     "23.0.1": {
@@ -15164,9 +15236,9 @@
       }
     },
     "25.0.0": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu25.28.85-ca-crac-jdk25.0.0-macosx_aarch64.tar.gz",
+      "url": "https://cdn.azul.com/zulu/bin/zulu25.28.85-ca-jdk25.0.0-macosx_aarch64.tar.gz",
       "checksums": {
-        "sha256": "aca1199bb260db7c7e2a4916903a8aabb9a7d94776fd53640f6629cbc327012c"
+        "sha256": "73f64f6bad7c3df31fba740fbcbbbef7c1a5cedeffbb5df386dd79bc72aba9b6"
       }
     },
     "25.0.1": {
@@ -15176,15 +15248,15 @@
       }
     },
     "25.0.2": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu25.32.17-ca-jdk25.0.2-macosx_aarch64.tar.gz",
+      "url": "https://cdn.azul.com/zulu/bin/zulu25.32.21-ca-jdk25.0.2-macosx_aarch64.tar.gz",
       "checksums": {
-        "sha256": "537ac74fa1ca2c4dd8f6063ddede0138ae4a896f128bfe10b428a7dcc4aa929f"
+        "sha256": "5992fede1295fddf6e19cd073c24e61135b42f79ffbfda5bcec544206246a079"
       }
     },
     "25.0.3": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu25.34.17-ca-crac-jdk25.0.3-macosx_aarch64.tar.gz",
+      "url": "https://cdn.azul.com/zulu/bin/zulu25.34.17-ca-jdk25.0.3-macosx_aarch64.tar.gz",
       "checksums": {
-        "sha256": "fa02c6125519d6abe1e784069f719d963636233b51fd6e3af9a22e790ada2a95"
+        "sha256": "74847e7ac930ad143950607421dd6c0a7ccb3d1cbbd8b1665f24ab62b8b7de42"
       }
     },
     "25.0.4": {
@@ -15193,7 +15265,19 @@
         "sha256": "c422f22713510992c764a7d577ae4f5add223529ab356993f38f8df2d4b247bd"
       }
     },
-    "25.0.5": {
+    "25.0.4.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu25.36.205-ca-jdk25.0.4.1-macosx_aarch64.tar.gz",
+      "checksums": {
+        "sha256": "c2e610d1689ead4bbd860d1ee8634ffb0b61f3bd62b5573df315ce8fc00bc068"
+      }
+    },
+    "25.0.5.0.3": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu25.38.109-ca-jdk25.0.5.0.3-macosx_aarch64.tar.gz",
+      "checksums": {
+        "sha256": "fdeec963512a67082616d86df67ee326fe9f3d564ff83b7030c3f34a225a902a"
+      }
+    },
+    "25.0.5.1": {
       "url": "https://cdn.azul.com/zulu/bin/zulu25.38.201-ca-jdk25.0.5.1-macosx_aarch64.tar.gz",
       "checksums": {
         "sha256": "249d560d50703f71ae7c4f90c872a6e9c691e6207845786d5b18fd28d30b8fa3"
@@ -15217,13 +15301,25 @@
         "sha256": "4e9958fc459d8dd72fc51b21314b20b678132fc542915d9faa88d10a4a137ba2"
       }
     },
+    "26.0.2.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu26.32.203-ca-jdk26.0.2.1-macosx_aarch64.tar.gz",
+      "checksums": {
+        "sha256": "f638bd1bb4c9fc4e8f59da10d21d14d7f281e1fb72006ab6427d1704bf3529d7"
+      }
+    },
     "27.0.0": {
       "url": "https://cdn.azul.com/zulu/bin/zulu27.28.101-ca-jdk27.0.0-macosx_aarch64.tar.gz",
       "checksums": {
         "sha256": "0d8f1d1912fa938ebd95499eb1e8a2a987725fe42aa0dd98497bb604748a8d07"
       }
     },
-    "27.0.1": {
+    "27.0.1.0.3": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu27.30.109-ca-jdk27.0.1.0.3-macosx_aarch64.tar.gz",
+      "checksums": {
+        "sha256": "88dec2f8609e7c4162778cbaef5437f00febd3c498a7c0e77277d1f4ac8f839d"
+      }
+    },
+    "27.0.1.1": {
       "url": "https://cdn.azul.com/zulu/bin/zulu27.30.201-ca-jdk27.0.1.1-macosx_aarch64.tar.gz",
       "checksums": {
         "sha256": "1d28430a13d257248856792e0131d845cbe324145971df7c9716ec2a92ac0fca"
@@ -15358,9 +15454,9 @@
       }
     },
     "8.0.482": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu8.92.0.19-ca-jre8.0.482-macosx_aarch64.tar.gz",
+      "url": "https://cdn.azul.com/zulu/bin/zulu8.92.0.21-ca-jre8.0.482-macosx_aarch64.tar.gz",
       "checksums": {
-        "sha256": "8139a512ce9b1a684927303719b4757ffd687d3862df0c73add83646e3258148"
+        "sha256": "5957ef5872d817db46ef2a5df73bbd1c1eaf56d09050b5912834d5f39778b41f"
       }
     },
     "8.0.492": {
@@ -15423,6 +15519,12 @@
         "sha256": "39e6e8de2ed6cd039461f04dc5f131138f065c1d174af9b84b5bc24972df3377"
       }
     },
+    "11.0.14.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu11.54.25-ca-jre11.0.14.1-macosx_aarch64.tar.gz",
+      "checksums": {
+        "sha256": "f14c6285c8b26ee4ad9c7c2c7ea04e100baf229c828e68301aebf8103272f1fe"
+      }
+    },
     "11.0.15": {
       "url": "https://cdn.azul.com/zulu/bin/zulu11.56.19-ca-jre11.0.15-macosx_aarch64.tar.gz",
       "checksums": {
@@ -15433,6 +15535,12 @@
       "url": "https://cdn.azul.com/zulu/bin/zulu11.58.15-ca-jre11.0.16-macosx_aarch64.tar.gz",
       "checksums": {
         "sha256": "441619fb3540316181acf9db6c6d6c27120b23639f040779da63fa64ffc80496"
+      }
+    },
+    "11.0.16.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu11.58.23-ca-jre11.0.16.1-macosx_aarch64.tar.gz",
+      "checksums": {
+        "sha256": "8ac806ce3e01c21c8c3bd589805558cf6f63724e014f37d87d1bf72007bc8e7e"
       }
     },
     "11.0.17": {
@@ -15457,6 +15565,12 @@
       "url": "https://cdn.azul.com/zulu/bin/zulu11.66.15_1-ca-jre11.0.20-macosx_aarch64.tar.gz",
       "checksums": {
         "sha256": "8fd754cfdb39ed2eef3cf2b28d9a4a18bf586523a97431717a397c97502e7e8a"
+      }
+    },
+    "11.0.20.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu11.66.19-ca-jre11.0.20.1-macosx_aarch64.tar.gz",
+      "checksums": {
+        "sha256": "8656af8e03bc1247e96a918dcead0dda7985cb135373bdaec6f539011e9fe63c"
       }
     },
     "11.0.21": {
@@ -15514,9 +15628,9 @@
       }
     },
     "11.0.30": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu11.86.19-ca-jre11.0.30-macosx_aarch64.tar.gz",
+      "url": "https://cdn.azul.com/zulu/bin/zulu11.86.21-ca-jre11.0.30-macosx_aarch64.tar.gz",
       "checksums": {
-        "sha256": "dc0cccd7f1d47d19026bfb6f794302867080ab14e3005d2c6fd71b4791f5238c"
+        "sha256": "7c2078bb2ece09b12bebee50e84a7a0bd1989592f549a2d43ee26b230e32d196"
       }
     },
     "11.0.31": {
@@ -15531,10 +15645,22 @@
         "sha256": "64029925cd3b5777aa1029d80e759d44f777d49278914903ef78a9e68a61cf0c"
       }
     },
+    "11.0.32.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu11.90.205-ca-jre11.0.32.1-macosx_aarch64.tar.gz",
+      "checksums": {
+        "sha256": "c758a789964f2211554d98014547c171a7d0031df1bbe58175620b8f992c92f0"
+      }
+    },
     "11.0.33": {
       "url": "https://cdn.azul.com/zulu/bin/zulu11.92.113-ca-jre11.0.33-macosx_aarch64.tar.gz",
       "checksums": {
         "sha256": "cc486c1af4fd784a9a88ee8ee617b3cda25dca5fb82d64f135d2bb3ea0bb1c7e"
+      }
+    },
+    "11.0.33.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu11.92.201-ca-jre11.0.33.1-macosx_aarch64.tar.gz",
+      "checksums": {
+        "sha256": "4f3cbf2c425ecd41a2d971b16c33ef8878dab21e9906cd49be9c91b61b5138af"
       }
     },
     "13.0.6": {
@@ -15652,9 +15778,9 @@
       }
     },
     "16.0.1": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu16.30.15-ca-jre16.0.1-macosx_aarch64.tar.gz",
+      "url": "https://cdn.azul.com/zulu/bin/zulu16.30.19-ca-jre16.0.1-macosx_aarch64.tar.gz",
       "checksums": {
-        "sha256": "5ec8e83cfa2045d187977d9306d4f51366635a38777eb973618366d31b54780d"
+        "sha256": "cc869989c319d7f6daee794cb54a6cf82efab40932e09a1ab3ee4f862e4d2293"
       }
     },
     "16.0.2": {
@@ -15693,6 +15819,12 @@
         "sha256": "c0e2a46133d334829ad6f030b5a66484de34ec62e03301d0d5a12b79d8e1b20e"
       }
     },
+    "17.0.4.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu17.36.17-ca-jre17.0.4.1-macosx_aarch64.tar.gz",
+      "checksums": {
+        "sha256": "96213e729007e50610d90ca1bcd4c7bc8338f8fe2b6f6cfc2702ad027e8035d1"
+      }
+    },
     "17.0.5": {
       "url": "https://cdn.azul.com/zulu/bin/zulu17.38.21-ca-jre17.0.5-macosx_aarch64.tar.gz",
       "checksums": {
@@ -15715,6 +15847,12 @@
       "url": "https://cdn.azul.com/zulu/bin/zulu17.44.15_1-ca-jre17.0.8-macosx_aarch64.tar.gz",
       "checksums": {
         "sha256": "af475662f7ed479f1131e3a545d99ec174db4fe4fe90c0cd1b2dea8de9741aaf"
+      }
+    },
+    "17.0.8.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu17.44.53-ca-jre17.0.8.1-macosx_aarch64.tar.gz",
+      "checksums": {
+        "sha256": "3b0fb67919d7cbbd54865d3aa0ee7308ae6edf6d02a2a4899b96261b3bf145f6"
       }
     },
     "17.0.9": {
@@ -15772,9 +15910,9 @@
       }
     },
     "17.0.18": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu17.64.15-ca-jre17.0.18-macosx_aarch64.tar.gz",
+      "url": "https://cdn.azul.com/zulu/bin/zulu17.64.17-ca-jre17.0.18-macosx_aarch64.tar.gz",
       "checksums": {
-        "sha256": "e1ca3507f29ae120f1d0ea77bffc94ae9286e47d2d8a404e6148dd2c18259020"
+        "sha256": "82ab13fab1c32e630d05af1150f08ca66394a950bbb297676733184d69ea6e9b"
       }
     },
     "17.0.19": {
@@ -15789,7 +15927,19 @@
         "sha256": "8c6d55fedafbee91181c786beca9f799195c4f0a79f4befec5799b8f5265ee3f"
       }
     },
-    "17.0.21": {
+    "17.0.20.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu17.68.203-ca-jre17.0.20.1-macosx_aarch64.tar.gz",
+      "checksums": {
+        "sha256": "2348b7bdcad558d218700f60487b92e63b51f063b1fb44143ca56dd0a06c7ca6"
+      }
+    },
+    "17.0.21.0.3": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu17.70.113-ca-jre17.0.21.0.3-macosx_aarch64.tar.gz",
+      "checksums": {
+        "sha256": "dcf79bdf0f10ab189b95917cd4444d0956538e96fd2c30d6d9f5d480234bfaa8"
+      }
+    },
+    "17.0.21.1": {
       "url": "https://cdn.azul.com/zulu/bin/zulu17.70.201-ca-jre17.0.21.1-macosx_aarch64.tar.gz",
       "checksums": {
         "sha256": "3a5799daa25156dda8b20bea9b9a81da37a11e17b489f8e930fb7664d6e44c36"
@@ -15811,6 +15961,12 @@
       "url": "https://cdn.azul.com/zulu/bin/zulu18.32.11-ca-jre18.0.2-macosx_aarch64.tar.gz",
       "checksums": {
         "sha256": "7de7652bb910125b9b344a7411af5104f85c510bdf120732084ea6c5e9ef0031"
+      }
+    },
+    "18.0.2.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu18.32.13-ca-jre18.0.2.1-macosx_aarch64.tar.gz",
+      "checksums": {
+        "sha256": "2bde489cd895e23f47f4998a1fa26061311bfcd661c8eb0cf08ac7a7f0ce4a61"
       }
     },
     "19.0.0": {
@@ -15910,9 +16066,9 @@
       }
     },
     "21.0.10": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu21.48.15-ca-jre21.0.10-macosx_aarch64.tar.gz",
+      "url": "https://cdn.azul.com/zulu/bin/zulu21.48.17-ca-jre21.0.10-macosx_aarch64.tar.gz",
       "checksums": {
-        "sha256": "531ac538604979978d850012f590932958e1081f8d2b26849334e9b87e57ea75"
+        "sha256": "f645abc69081b130d01ee9ddc28f5f35cd84c90c96ff74b505b118a43bee1b91"
       }
     },
     "21.0.11": {
@@ -15927,7 +16083,19 @@
         "sha256": "7725e3f9b7079c4441ef858894c87029f62ee5fc5118da71d0b69556bcc93cbe"
       }
     },
-    "21.0.13": {
+    "21.0.12.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu21.52.203-ca-jre21.0.12.1-macosx_aarch64.tar.gz",
+      "checksums": {
+        "sha256": "611673ab332d58e6d3a61506eaafbfb13e9f9b0e01452067a9cc8b2f470289fb"
+      }
+    },
+    "21.0.13.0.3": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu21.54.109-ca-jre21.0.13.0.3-macosx_aarch64.tar.gz",
+      "checksums": {
+        "sha256": "869df104c9c36a323475483ad69fd91c58a039814e114ced9340123d48f8d314"
+      }
+    },
+    "21.0.13.1": {
       "url": "https://cdn.azul.com/zulu/bin/zulu21.54.201-ca-jre21.0.13.1-macosx_aarch64.tar.gz",
       "checksums": {
         "sha256": "2fe02aa720d3b3e4ed5f87f013a5ebd9e5a26159380192d01d7a908591e0b04d"
@@ -16000,9 +16168,9 @@
       }
     },
     "25.0.2": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu25.32.17-ca-jre25.0.2-macosx_aarch64.tar.gz",
+      "url": "https://cdn.azul.com/zulu/bin/zulu25.32.21-ca-jre25.0.2-macosx_aarch64.tar.gz",
       "checksums": {
-        "sha256": "c3668619152d80ff77be2ffdef9090f4297bba0ed45461c1d2503c4240afbfe6"
+        "sha256": "5c3edffe2d3b9203d838ed0548035f08be2b9f672544bab2b9c1825c309d0be7"
       }
     },
     "25.0.3": {
@@ -16017,7 +16185,19 @@
         "sha256": "df688b4b9be83c053dc0f58ae19e1c1c5e99732b7a3b9341c66a53a7af56efec"
       }
     },
-    "25.0.5": {
+    "25.0.4.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu25.36.205-ca-jre25.0.4.1-macosx_aarch64.tar.gz",
+      "checksums": {
+        "sha256": "1071ba0b99c46368927e4085d610271e82998767985cb9cf0318a6b673885eb8"
+      }
+    },
+    "25.0.5.0.3": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu25.38.109-ca-jre25.0.5.0.3-macosx_aarch64.tar.gz",
+      "checksums": {
+        "sha256": "3179912faeec7ea0e53e6226dc8b518e600acbe00ff3779e9894af1148b3e8b2"
+      }
+    },
+    "25.0.5.1": {
       "url": "https://cdn.azul.com/zulu/bin/zulu25.38.201-ca-jre25.0.5.1-macosx_aarch64.tar.gz",
       "checksums": {
         "sha256": "fd5472b22068508afa656ac46da8ea984e180500882dfab8f9fe6253a2acd70e"
@@ -16041,13 +16221,25 @@
         "sha256": "26e6496a781fdba513e72356701c67f9a6c044af1312bfefc84ef2b106678ea2"
       }
     },
+    "26.0.2.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu26.32.203-ca-jre26.0.2.1-macosx_aarch64.tar.gz",
+      "checksums": {
+        "sha256": "68dc6b53980b51d1f020468ccd48d0b31863e2b00fbe933dfd0ee9c0ad8fdaca"
+      }
+    },
     "27.0.0": {
       "url": "https://cdn.azul.com/zulu/bin/zulu27.28.101-ca-jre27.0.0-macosx_aarch64.tar.gz",
       "checksums": {
         "sha256": "70af7803e3f9bd08587cfa36cba5aaa8227acd54593d47e2a11ced5e1c73cdd3"
       }
     },
-    "27.0.1": {
+    "27.0.1.0.3": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu27.30.109-ca-jre27.0.1.0.3-macosx_aarch64.tar.gz",
+      "checksums": {
+        "sha256": "175c8e889d13911f509be1c49f60e4fa1b8b80fdb6d67d0b042598d4cd8b1a57"
+      }
+    },
+    "27.0.1.1": {
       "url": "https://cdn.azul.com/zulu/bin/zulu27.30.201-ca-jre27.0.1.1-macosx_aarch64.tar.gz",
       "checksums": {
         "sha256": "30a4fb6cefde04b4d5796b7f4d94ad3020679ae93249dbdc20df4c474f6b9a17"
