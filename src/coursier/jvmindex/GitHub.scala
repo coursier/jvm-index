@@ -153,4 +153,52 @@ object GitHub {
         s"GitHub GraphQL query about $owner/$name failed: ${result.errorMessages}"
       )
   }
+
+  /** Names of the repositories of a GitHub organization */
+  def orgRepositories(org: String, ghToken: String): Seq[String] = {
+    def helper(after: Option[String]): Iterator[String] = {
+      System.err.println(s"Getting repositories of $org${after.fold("")(" after " + _)} …")
+      val result = query(ghToken)(
+        """|query($login: String!, $cursor: String) {
+           |  organization(login: $login) {
+           |    repositories(first: 100, after: $cursor) {
+           |      nodes { name }
+           |      pageInfo { hasNextPage, endCursor }
+           |    }
+           |  }
+           |}""".stripMargin,
+        "login"  -> ujson.Str(org),
+        "cursor" -> after.fold(ujson.Null)(ujson.Str(_))
+      )
+      if (result.errors.nonEmpty)
+        throw new Exception(
+          s"Error getting the repositories of $org: ${result.errorMessages}"
+        )
+      val json     = result.data("organization")("repositories")
+      val names    = json("nodes").arr.map(_("name").str).toVector
+      val pageInfo = json("pageInfo")
+      if (pageInfo("hasNextPage").bool)
+        names.iterator ++ helper(Some(pageInfo("endCursor").str))
+      else
+        names.iterator
+    }
+    helper(None).toVector
+  }
+
+  /** Java versions of repositories named after them, like "temurin21-binaries"
+    *
+    * @param repoNameRegex
+    *   regex matching repository names, whose first group is the Java version
+    */
+  def javaVersionRepositories(
+    org: String,
+    ghToken: String,
+    repoNameRegex: scala.util.matching.Regex
+  ): Seq[Int] =
+    orgRepositories(org, ghToken)
+      .collect {
+        case repoNameRegex(version) => version.toInt
+      }
+      .distinct
+      .sorted
 }

@@ -72,10 +72,12 @@ object Corretto {
       .flatMap(hex => Checksums.checksumTypeOpt(hex).map(_ -> hex))
       .toMap
 
-  def fullIndex(ghToken: String): Index = (Iterator("8", "11") ++ Iterator.from(17).map(_.toString))
-    .map(v => index(ghToken, v))
-    .takeWhile(!_.isEmpty)
-    .foldLeft(Index.empty)(_ + _)
+  // Java versions are read from the repositories of the corretto organization, rather than
+  // probed one after the other, so that a missing version doesn't stop the indexing
+  def fullIndex(ghToken: String): Index =
+    GitHub.javaVersionRepositories("corretto", ghToken, "corretto-([0-9]+)".r)
+      .map(v => index(ghToken, v.toString))
+      .foldLeft(Index.empty)(_ + _)
 
   def index(
     ghToken: String,
