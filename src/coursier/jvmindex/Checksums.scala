@@ -38,9 +38,7 @@ object Checksums {
       if (isHex(value) && hexLengths.get(checksumType).contains(value.length))
         Some(checksumType -> value)
       else {
-        System.err.println(
-          s"Warning: ignoring invalid $checksumType0 checksum '$value0' of $context"
-        )
+        Warnings.add(s"ignoring invalid $checksumType0 checksum '$value0' of $context")
         None
       }
     }
@@ -51,7 +49,7 @@ object Checksums {
       case Array(checksumType, value) =>
         validate(Map(checksumType -> value), s"GitHub digest '$digest'")
       case _ =>
-        System.err.println(s"Warning: ignoring malformed GitHub digest '$digest'")
+        Warnings.add(s"ignoring malformed GitHub digest '$digest'")
         Map.empty
     }
 
@@ -87,7 +85,7 @@ object Checksums {
           Left(s"error: $e")
       }
     res.left.foreach { error =>
-      System.err.println(s"Warning: no checksum for $checksumFileUrl ($error)")
+      Warnings.add(s"no checksum for $checksumFileUrl ($error)")
     }
     res.getOrElse(Map.empty)
   }

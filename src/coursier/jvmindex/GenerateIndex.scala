@@ -32,11 +32,10 @@ object GenerateIndex {
 
     // If any of the futures below fails, the others are interrupted when the pool is shut down,
     // rather than keeping the JVM alive until they complete
-    val (index0, warnings) =
+    val index0 =
       Parallel.withPool("generate-index", 6) { ec =>
         given ExecutionContext = ec
 
-        val mandrelFuture = Future(Mandrel.fullIndex(GhToken.token))
         // Releases of graalvm/graalvm-ce-builds, used by both GraalvmLegacy and Graalvm
         val graalvmReleasesFuture = Future(Graalvm.releases(GhToken.token))
 
@@ -52,23 +51,13 @@ object GenerateIndex {
           Future(IbmSemeru.fullIndex(GhToken.token)),
           Future(Microsoft.fullIndex()),
           Future(JetBrains.fullIndex(GhToken.token)),
-          mandrelFuture.map(_._1)
+          Future(Mandrel.fullIndex(GhToken.token))
         )
 
-        val index = futures
+        futures
           .map(f => Await.result(f, Duration.Inf))
           .foldLeft(Index.empty)(_ + _)
-        val warnings = Await.result(mandrelFuture, Duration.Inf)._2
-        (index, warnings)
       }
-
-    // Warnings about things that need to be looked at, but that shouldn't prevent the
-    // index from being updated. The index update workflow posts them on its pull request.
-    for (warningsFile <- Option(System.getenv("INDEX_WARNINGS_FILE")).filter(_.nonEmpty)) {
-      val content = warnings.map(warning => s"- $warning${System.lineSeparator()}").mkString
-      os.write.over(os.Path(warningsFile, os.pwd), content, createFolders = true)
-      System.err.println(s"Wrote ${warnings.length} warning(s) to $warningsFile")
-    }
 
     val index = Checksums.resolve(index0, knownChecksums)
 
@@ -92,6 +81,15 @@ object GenerateIndex {
       val jsonV2 = osArchIndex.jsonV2
       os.write.over(os.pwd / destV2, jsonV2, createFolders = true)
       System.err.println(s"Wrote $destV2")
+    }
+
+    // Warnings about things that need to be looked at, but that shouldn't prevent the
+    // index from being updated. The index update workflow posts them on its pull request.
+    for (warningsFile <- Option(System.getenv("INDEX_WARNINGS_FILE")).filter(_.nonEmpty)) {
+      val warnings = Warnings.all
+      val content  = warnings.map(warning => s"- $warning${System.lineSeparator()}").mkString
+      os.write.over(os.Path(warningsFile, os.pwd), content, createFolders = true)
+      System.err.println(s"Wrote ${warnings.length} warning(s) to $warningsFile")
     }
   }
 }

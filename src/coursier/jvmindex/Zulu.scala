@@ -120,7 +120,7 @@ object Zulu {
             val jdkVersion = obj("jdk_version").arr.toList.map(_.num.toInt)
             val checksums0 = checksums(params.metadataKey).get(url).map("sha256" -> _).toMap
             if (checksums0.isEmpty)
-              System.err.println(s"Warning: no checksum found for $url")
+              Warnings.add(s"no checksum found for $url")
             params.index(jdkVersion, url, checksums0)
           }
       }
