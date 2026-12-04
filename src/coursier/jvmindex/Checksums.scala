@@ -6,24 +6,51 @@ import scala.util.control.NonFatal
 
 object Checksums {
 
+  /** Length of the hex-encoded checksums of the supported checksum types */
+  val hexLengths: Map[String, Int] =
+    Map("md5" -> 32, "sha1" -> 40, "sha256" -> 64, "sha512" -> 128)
+
+  private def isHex(value: String): Boolean =
+    value.forall(c =>
+      (c >= '0' && c <= '9') ||
+      (c >= 'a' && c <= 'f') ||
+      (c >= 'A' && c <= 'F')
+    )
+
   /** Checksum type of a hex-encoded checksum, inferred from its length */
   def checksumTypeOpt(hex: String): Option[String] =
-    if (hex.forall(c => (c >= '0' && c <= '9') || (c >= 'a' && c <= 'f')))
-      hex.length match {
-        case 32  => Some("md5")
-        case 40  => Some("sha1")
-        case 64  => Some("sha256")
-        case 128 => Some("sha512")
-        case _   => None
+    if (isHex(hex))
+      hexLengths.collectFirst {
+        case (checksumType, length) if length == hex.length => checksumType
       }
     else
       None
 
+  /** Validates checksums, normalizing them to lowercase
+    *
+    * Checksums with an unsupported type, or that aren't hex-encoded values with the length expected
+    * for their type, are dropped, with a warning.
+    */
+  def validate(checksums: Map[String, String], context: => String): Map[String, String] =
+    checksums.flatMap { (checksumType0, value0) =>
+      val checksumType = checksumType0.toLowerCase
+      val value        = value0.trim.toLowerCase
+      if (isHex(value) && hexLengths.get(checksumType).contains(value.length))
+        Some(checksumType -> value)
+      else {
+        System.err.println(
+          s"Warning: ignoring invalid $checksumType0 checksum '$value0' of $context"
+        )
+        None
+      }
+    }
+
   /** Parses a GitHub digest, like `sha256:…` */
   def fromGitHubDigest(digest: String): Map[String, String] =
     digest.split(":", 2) match {
-      case Array(checksumType, value) => Map(checksumType -> value)
-      case _                          =>
+      case Array(checksumType, value) =>
+        validate(Map(checksumType -> value), s"GitHub digest '$digest'")
+      case _ =>
         System.err.println(s"Warning: ignoring malformed GitHub digest '$digest'")
         Map.empty
     }
@@ -38,26 +65,31 @@ object Checksums {
     checksumTypeOpt(hex).map(_ -> hex)
   }
 
-  /** Downloads a checksum file, and parses its content */
+  /** Downloads a checksum file, and parses its content
+    *
+    * Transient errors are retried a few times. Entries whose checksum can't be read are still
+    * indexed, but without a checksum, with a warning.
+    */
   def fetch(checksumFileUrl: String): Map[String, String] = {
-    val res =
+    val res: Either[String, Map[String, String]] =
       try {
-        val resp = quickRequest.get(uri"$checksumFileUrl").send(backend)
+        val resp = Http.send(quickRequest.get(uri"$checksumFileUrl"))
         if (resp.code.isSuccess)
-          parseChecksumFile(resp.body).toMap
-        else {
-          System.err.println(s"Warning: got status code ${resp.code} for $checksumFileUrl")
-          Map.empty
-        }
+          parseChecksumFile(resp.body).toMap match {
+            case m if m.isEmpty => Left("no checksum found")
+            case m              => Right(m)
+          }
+        else
+          Left(s"got status code ${resp.code}")
       }
       catch {
         case NonFatal(e) =>
-          System.err.println(s"Warning: error getting $checksumFileUrl: $e")
-          Map.empty
+          Left(s"error: $e")
       }
-    if (res.isEmpty)
-      System.err.println(s"Warning: no checksum found in $checksumFileUrl")
-    res
+    res.left.foreach { error =>
+      System.err.println(s"Warning: no checksum for $checksumFileUrl ($error)")
+    }
+    res.getOrElse(Map.empty)
   }
 
   /** Reads the checksums from v2 indices, keyed by archive URL */
@@ -88,7 +120,8 @@ object Checksums {
       .filter(_.checksums.isEmpty)
       .flatMap(e => e.checksumFileUrl.map(e.url -> _))
       .toVector
-      .distinct
+      // the same archive could be listed with different checksum files, only get one of them
+      .distinctBy(_._1)
     val (alreadyKnown, toFetch) = toResolve.partition((url, _) => known.contains(url))
     System.err.println(
       s"Found ${alreadyKnown.length} already known checksums, fetching ${toFetch.length} checksum files"
@@ -102,10 +135,10 @@ object Checksums {
 
     val checksums = alreadyKnown.map((url, _) => url -> known(url)).toMap ++ fetched
     index.mapEntries { entry =>
-      if (entry.checksums.isEmpty)
-        entry.copy(checksums = checksums.getOrElse(entry.url, Map.empty))
-      else
-        entry
+      val checksums0 =
+        if (entry.checksums.isEmpty) checksums.getOrElse(entry.url, Map.empty)
+        else entry.checksums
+      entry.copy(checksums = validate(checksums0, entry.url))
     }
   }
 }
