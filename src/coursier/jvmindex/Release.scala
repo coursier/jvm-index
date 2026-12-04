@@ -10,6 +10,15 @@ final case class Release(
 
 object Release {
 
+  /** Key to sort release tags by version
+    *
+    * Tags are compared component by component, like jdk-18.0.2+9_openj9-0.33.1 after
+    * jdk-18.0.2+9_openj9-0.33.0, or jdk-21.0.10+7.1 after jdk-21.0.10+7 (coursier.version.Version
+    * ignores what's after "+" otherwise). Use with `scala.math.Ordering.Implicits.seqOrdering`.
+    */
+  def tagVersionKey(tagName: String): Seq[coursier.version.Version] =
+    tagName.replace('+', '.').split('_').toSeq.map(coursier.version.Version(_))
+
   def releaseIds(
     ghOrg: String,
     ghProj: String,
