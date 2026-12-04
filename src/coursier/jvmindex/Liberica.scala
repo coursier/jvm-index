@@ -28,8 +28,14 @@ object Liberica {
       patchVersion,
       extraVersion,
       buildVersion,
-      packageType
+      // Index#+ keeps the entry on the right, so preferred archives need to come last
+      packageType == preferredPackageType
     )
+
+    // When both are available, we prefer zip archives on Windows, and tar.gz ones elsewhere,
+    // that keep file permissions and symlinks, like for other JDKs
+    private def preferredPackageType =
+      if (os == "windows") "zip" else "tar.gz"
 
     // Liberica versions look like 21.0.13, 21.0.12.1 or 21.0.13.0.3
     // (feature.interim.update[.patch[.extra]])
