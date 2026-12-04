@@ -11,8 +11,6 @@
 
 package coursier.jvmindex
 
-import java.util.concurrent.Executors
-
 import scala.concurrent.{Await, ExecutionContext, Future}
 import scala.concurrent.duration.Duration
 
@@ -31,11 +29,11 @@ object GenerateIndex {
     val knownChecksums = Checksums.fromV2Indices(os.pwd / indicesV2Dir)
     System.err.println(s"Read ${knownChecksums.size} checksums from $indicesV2Dir")
 
-    val pool = Executors.newFixedThreadPool(6)
-
+    // If any of the futures below fails, the others are interrupted when the pool is shut down,
+    // rather than keeping the JVM alive until they complete
     val (index0, warnings) =
-      try {
-        implicit val ec: ExecutionContext = ExecutionContext.fromExecutorService(pool)
+      Parallel.withPool("generate-index", 6) { ec =>
+        given ExecutionContext = ec
 
         val mandrelFuture = Future(Mandrel.fullIndex(GhToken.token))
 
@@ -60,8 +58,6 @@ object GenerateIndex {
         val warnings = Await.result(mandrelFuture, Duration.Inf)._2
         (index, warnings)
       }
-      finally
-        pool.shutdown()
 
     // Warnings about things that need to be looked at, but that shouldn't prevent the
     // index from being updated. The index update workflow posts them on its pull request.

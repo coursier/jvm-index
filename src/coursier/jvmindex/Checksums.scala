@@ -2,10 +2,6 @@ package coursier.jvmindex
 
 import sttp.client3.quick._
 
-import java.util.concurrent.Executors
-
-import scala.concurrent.{Await, ExecutionContext, Future}
-import scala.concurrent.duration.Duration
 import scala.util.control.NonFatal
 
 object Checksums {
@@ -98,17 +94,11 @@ object Checksums {
       s"Found ${alreadyKnown.length} already known checksums, fetching ${toFetch.length} checksum files"
     )
 
-    val pool    = Executors.newFixedThreadPool(16)
-    val fetched =
-      try {
-        implicit val ec: ExecutionContext = ExecutionContext.fromExecutorService(pool)
-        val futures                       = toFetch.map { (url, checksumFileUrl) =>
-          Future(url -> fetch(checksumFileUrl))
-        }
-        futures.map(Await.result(_, Duration.Inf)).toMap
+    val fetched = Parallel
+      .map(toFetch, "checksums", 16) { (url, checksumFileUrl) =>
+        url -> fetch(checksumFileUrl)
       }
-      finally
-        pool.shutdown()
+      .toMap
 
     val checksums = alreadyKnown.map((url, _) => url -> known(url)).toMap ++ fetched
     index.mapEntries { entry =>
