@@ -19,9 +19,9 @@
       }
     },
     "8.0-212": {
-      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u212-b03/OpenJDK8U-jdk_x64_linux_hotspot_8u212b03.tar.gz",
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u212-b04/OpenJDK8U-jdk_x64_linux_hotspot_8u212b04.tar.gz",
       "checksums": {
-        "sha256": "dd28d6d2cde2b931caf94ac2422a2ad082ea62f0beee3bf7057317c53093de93"
+        "sha256": "09f6ccbfd8a86e52665b56751403fd4e2513ad071e2b3f36bab73f86273d1ead"
       }
     },
     "8.0-222": {
@@ -115,9 +115,9 @@
       }
     },
     "11.0.2": {
-      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.2%2B7/OpenJDK11U-jdk_x64_linux_hotspot_11.0.2_7.tar.gz",
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.2%2B9/OpenJDK11U-jdk_x64_linux_hotspot_11.0.2_9.tar.gz",
       "checksums": {
-        "sha256": "d89304a971e5186e80b6a48a9415e49583b7a5a9315ba5552d373be7782fc528"
+        "sha256": "d02089d834f7702ac1a9776d8d0d13ee174d0656cf036c6b68b9ffb71a6f610e"
       }
     },
     "11.0.3": {
@@ -157,9 +157,9 @@
       }
     },
     "11.0.9": {
-      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.9%2B11/OpenJDK11U-jdk_x64_linux_hotspot_11.0.9_11.tar.gz",
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.9%2B11.1/OpenJDK11U-jdk_x64_linux_hotspot_11.0.9_11.tar.gz",
       "checksums": {
-        "sha256": "fc8af86bc0cff91e1f96860d22a9611fdaa74a53d68f88ffb887d998593370a1"
+        "sha256": "a3c52b73a76bed0f113604165eb4f2020b767e188704d8cc0bfc8bc4eb596712"
       }
     },
     "11.0.9.1": {
@@ -311,9 +311,9 @@
       }
     },
     "8.0-212": {
-      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u212-b03/OpenJDK8U-jre_x64_linux_hotspot_8u212b03.tar.gz",
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u212-b04/OpenJDK8U-jre_x64_linux_hotspot_8u212b04.tar.gz",
       "checksums": {
-        "sha256": "74daf0b77a7fd679cbb3a6228e0efa8c4a90b7664aa057f211e34bbfb38640fb"
+        "sha256": "96d24d94c022b3e414b612cae8829244329d71ad2cce790f099c020f33247e7e"
       }
     },
     "8.0-222": {
@@ -401,9 +401,9 @@
       }
     },
     "11.0.2": {
-      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.2%2B7/OpenJDK11U-jre_x64_linux_hotspot_11.0.2_7.tar.gz",
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.2%2B9/OpenJDK11U-jre_x64_linux_hotspot_11.0.2_9.tar.gz",
       "checksums": {
-        "sha256": "59c34373eec16b53798aedac73776b19e43f396fdff8a2879e66dc4b0cfd73cc"
+        "sha256": "e762e4cd50cebd1c63dee2cf0d5737016e9e057520b67761df5ad2dc7bbc7d54"
       }
     },
     "11.0.3": {
@@ -443,9 +443,9 @@
       }
     },
     "11.0.9": {
-      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.9%2B11/OpenJDK11U-jre_x64_linux_hotspot_11.0.9_11.tar.gz",
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.9%2B11.1/OpenJDK11U-jre_x64_linux_hotspot_11.0.9_11.tar.gz",
       "checksums": {
-        "sha256": "57e0e54850487e68f9f99f3678f9a829568e33baa662f4b3a926645b258a3d1c"
+        "sha256": "2ed263b662afb8b5d2964d1c9941d20031d07e5af68679ebefdca35d40bb91b1"
       }
     },
     "11.0.9.1": {
@@ -577,9 +577,9 @@
       }
     },
     "11.0.9": {
-      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.9%2B11/OpenJDK11U-testimage_x64_linux_hotspot_11.0.9_11.tar.gz",
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.9%2B11.1/OpenJDK11U-testimage_x64_linux_hotspot_11.0.9_11.tar.gz",
       "checksums": {
-        "sha256": "225070302ec41f4f9403deb852bcfc88980bbebb4598784bfa98a47aa6dddd1d"
+        "sha256": "d7495a3e4c67ab65a8edfde6f330db2461848431ef1a41f374269b060e2d0ddf"
       }
     },
     "11.0.9.1": {
@@ -687,9 +687,9 @@
       }
     },
     "8.0-212": {
-      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u212-b03/OpenJDK8U-jdk_x64_linux_hotspot_8u212b03.tar.gz",
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u212-b04/OpenJDK8U-jdk_x64_linux_hotspot_8u212b04.tar.gz",
       "checksums": {
-        "sha256": "dd28d6d2cde2b931caf94ac2422a2ad082ea62f0beee3bf7057317c53093de93"
+        "sha256": "09f6ccbfd8a86e52665b56751403fd4e2513ad071e2b3f36bab73f86273d1ead"
       }
     },
     "8.0-222": {
@@ -933,9 +933,9 @@
       }
     },
     "11.0.2": {
-      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.2%2B7/OpenJDK11U-jdk_x64_linux_hotspot_11.0.2_7.tar.gz",
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.2%2B9/OpenJDK11U-jdk_x64_linux_hotspot_11.0.2_9.tar.gz",
       "checksums": {
-        "sha256": "d89304a971e5186e80b6a48a9415e49583b7a5a9315ba5552d373be7782fc528"
+        "sha256": "d02089d834f7702ac1a9776d8d0d13ee174d0656cf036c6b68b9ffb71a6f610e"
       }
     },
     "11.0.3": {
@@ -975,9 +975,9 @@
       }
     },
     "11.0.9": {
-      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.9%2B11/OpenJDK11U-jdk_x64_linux_hotspot_11.0.9_11.tar.gz",
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.9%2B11.1/OpenJDK11U-jdk_x64_linux_hotspot_11.0.9_11.tar.gz",
       "checksums": {
-        "sha256": "fc8af86bc0cff91e1f96860d22a9611fdaa74a53d68f88ffb887d998593370a1"
+        "sha256": "a3c52b73a76bed0f113604165eb4f2020b767e188704d8cc0bfc8bc4eb596712"
       }
     },
     "11.0.9.1": {
@@ -2527,9 +2527,9 @@
       }
     },
     "8.0-212": {
-      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u212-b03/OpenJDK8U-jre_x64_linux_hotspot_8u212b03.tar.gz",
+      "url": "https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u212-b04/OpenJDK8U-jre_x64_linux_hotspot_8u212b04.tar.gz",
       "checksums": {
-        "sha256": "74daf0b77a7fd679cbb3a6228e0efa8c4a90b7664aa057f211e34bbfb38640fb"
+        "sha256": "96d24d94c022b3e414b612cae8829244329d71ad2cce790f099c020f33247e7e"
       }
     },
     "8.0-222": {
@@ -2767,9 +2767,9 @@
       }
     },
     "11.0.2": {
-      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.2%2B7/OpenJDK11U-jre_x64_linux_hotspot_11.0.2_7.tar.gz",
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.2%2B9/OpenJDK11U-jre_x64_linux_hotspot_11.0.2_9.tar.gz",
       "checksums": {
-        "sha256": "59c34373eec16b53798aedac73776b19e43f396fdff8a2879e66dc4b0cfd73cc"
+        "sha256": "e762e4cd50cebd1c63dee2cf0d5737016e9e057520b67761df5ad2dc7bbc7d54"
       }
     },
     "11.0.3": {
@@ -2809,9 +2809,9 @@
       }
     },
     "11.0.9": {
-      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.9%2B11/OpenJDK11U-jre_x64_linux_hotspot_11.0.9_11.tar.gz",
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.9%2B11.1/OpenJDK11U-jre_x64_linux_hotspot_11.0.9_11.tar.gz",
       "checksums": {
-        "sha256": "57e0e54850487e68f9f99f3678f9a829568e33baa662f4b3a926645b258a3d1c"
+        "sha256": "2ed263b662afb8b5d2964d1c9941d20031d07e5af68679ebefdca35d40bb91b1"
       }
     },
     "11.0.9.1": {
@@ -3549,9 +3549,9 @@
       }
     },
     "11.0.9": {
-      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.9%2B11/OpenJDK11U-testimage_x64_linux_hotspot_11.0.9_11.tar.gz",
+      "url": "https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.9%2B11.1/OpenJDK11U-testimage_x64_linux_hotspot_11.0.9_11.tar.gz",
       "checksums": {
-        "sha256": "225070302ec41f4f9403deb852bcfc88980bbebb4598784bfa98a47aa6dddd1d"
+        "sha256": "d7495a3e4c67ab65a8edfde6f330db2461848431ef1a41f374269b060e2d0ddf"
       }
     },
     "11.0.9.1": {
