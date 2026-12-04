@@ -38,21 +38,42 @@ object SummarizeIndexChanges:
       case valueRegex(url) => url
       case other           => other
 
-  /** Prefix shown for a group of URLs
+  /** Part of a URL that identifies where it comes from
+    *
+    * The organization for GitHub URLs, like "https://github.com/adoptium/", and the host otherwise,
+    * like "https://cdn.azul.com/".
+    */
+  def origin(url: String): String =
+    val schemeEnd = url.indexOf("://")
+    if schemeEnd < 0 then ""
+    else
+      val segmentCount = if url.startsWith("https://github.com/") then 2 else 1
+      val segments     = url.substring(schemeEnd + 3).split("/", -1)
+      if segments.length <= segmentCount then url
+      else url.substring(0, schemeEnd + 3) + segments.take(segmentCount).mkString("", "/", "/")
+
+  /** Prefix shown for URLs sharing the same origin
     *
     * Like "https://github.com/adoptium/temurin21-binaries/releases/download/" for GitHub release
-    * assets.
+    * assets. Prefixes end on a path separator, so that they don't stop in the middle of a name
+    * (like "https://github.com/AdoptOpenJDK/openjdk1").
     */
   def displayPrefix(urls: Seq[String]): String =
     val prefix = longestCommonPrefix(urls)
     val marker = "/releases/download/"
     if prefix.startsWith("https://github.com/") && prefix.contains(marker) then
       prefix.substring(0, prefix.indexOf(marker) + marker.length)
-    else prefix
+    else if urls.forall(_ == prefix) then prefix
+    else prefix.substring(0, prefix.lastIndexOf('/') + 1)
+
+  /** Prefixes shown for a group of URLs, one per origin (GitHub organization or host) */
+  def displayPrefixes(urls: Seq[String]): Seq[String] =
+    urls.groupBy(origin).values.map(displayPrefix).toVector.sorted
 
   /** Whether a prefix says enough about URLs for rows with that prefix to be merged
     *
-    * Like "https://cdn.azul.com/zulu/bin/", but not "https://" or "https://github.com/".
+    * Like "https://cdn.azul.com/zulu/bin/" or "https://github.com/adoptium/", but not "https://" or
+    * "https://cdn.azul.com/".
     */
   def isMeaningfulPrefix(prefix: String): Boolean =
     prefix.startsWith("https://") && prefix.stripPrefix("https://").count(_ == '/') >= 2
@@ -80,6 +101,25 @@ object SummarizeIndexChanges:
           case (k, v) if base.get(k).exists(_ != v) => (k, url(base(k)), url(v))
         .sorted
     )
+
+  /** Markdown section listing the changes of a platform, one row per group of JVMs */
+  def table(osArch: String, rows: Seq[(Seq[String], Changes, Seq[String])]): String =
+    val sb = new StringBuilder
+    sb.append(s"### `$osArch`\n\n")
+    sb.append("| JVM | Added | Removed | Modified | URL prefixes of new entries |\n")
+    sb.append("|-----|-------|---------|----------|-----------------------------|\n")
+    for (jvms, changes, prefixes) <- rows do
+      val jvmCol                       = jvms.map(j => s"<p>`$j`</p>").mkString
+      val prefixCol                    = prefixes.map(p => s"<p>`$p`</p>").mkString
+      def count(n: Int, warn: Boolean) =
+        if n == 0 then "" else if warn then s"**$n**" else n.toString
+      sb.append(
+        s"| $jvmCol | ${count(changes.added.length, false)} | " +
+          s"${count(changes.removed.length, true)} | " +
+          s"${count(changes.modified.length, true)} | $prefixCol |\n"
+      )
+    sb.append("\n")
+    sb.toString
 
   def main(args: Array[String]): Unit =
     if args.length != 2 then
@@ -162,35 +202,23 @@ object SummarizeIndexChanges:
             case -1 => acc :+ (name, changes)
             case i  => acc.updated(i, (name, acc(i)._2 ++ changes))
 
-      // Merge rows whose new URLs share a meaningful prefix
+      // Merge rows whose new URLs share the same meaningful prefixes
       val rows = byName
-        .map((name, changes) => (name, changes, displayPrefix(changes.newUrls)))
-        .foldLeft(Vector.empty[(Vector[String], Changes, String)]): (acc, row) =>
-          val (name, changes, prefix) = row
-          val idx                     =
-            if isMeaningfulPrefix(prefix) then acc.indexWhere(_._3 == prefix)
+        .map((name, changes) => (name, changes, displayPrefixes(changes.newUrls)))
+        .foldLeft(Vector.empty[(Vector[String], Changes, Seq[String])]): (acc, row) =>
+          val (name, changes, prefixes) = row
+          val idx                       =
+            if prefixes.nonEmpty && prefixes.forall(isMeaningfulPrefix) then
+              acc.indexWhere(_._3 == prefixes)
             else -1
           idx match
-            case -1 => acc :+ (Vector(name), changes, prefix)
+            case -1 => acc :+ (Vector(name), changes, prefixes)
             case i  =>
               val (names, c, p) = acc(i)
               acc.updated(i, (names :+ name, c ++ changes, p))
 
-      if rows.nonEmpty then
-        sb.append(s"### `$osArch`\n\n")
-      sb.append("| JVM | Added | Removed | Modified | URL prefix of new entries |\n")
-      sb.append("|-----|-------|---------|----------|---------------------------|\n")
-      for (jvms, changes, prefix) <- rows do
-        val jvmCol                       = jvms.map(j => s"<p>`$j`</p>").mkString
-        val prefixCol                    = if prefix.isEmpty then "" else s"`$prefix`"
-        def count(n: Int, warn: Boolean) =
-          if n == 0 then "" else if warn then s"**$n**" else n.toString
-        sb.append(
-          s"| $jvmCol | ${count(changes.added.length, false)} | " +
-            s"${count(changes.removed.length, true)} | " +
-            s"${count(changes.modified.length, true)} | $prefixCol |\n"
-        )
-      sb.append("\n")
+      // Platforms without changes get no table at all
+      if rows.nonEmpty then sb.append(table(osArch, rows))
 
     // List removed and modified entries, as these are the ones that need a closer look
     val maxListed = 100
