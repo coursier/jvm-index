@@ -36,11 +36,13 @@ object GenerateIndex {
         given ExecutionContext = ec
 
         val mandrelFuture = Future(Mandrel.fullIndex(GhToken.token))
+        // Releases of graalvm/graalvm-ce-builds, used by both GraalvmLegacy and Graalvm
+        val graalvmReleasesFuture = Future(Graalvm.releases(GhToken.token))
 
         val futures = Seq(
           Future(Corretto.fullIndex(GhToken.token)),
-          Future(GraalvmLegacy.fullIndex(GhToken.token)),
-          Future(Graalvm.fullIndex(GhToken.token)),
+          graalvmReleasesFuture.map(GraalvmLegacy.fullIndex(_, GhToken.token)),
+          graalvmReleasesFuture.map(Graalvm.fullIndex(_, GhToken.token)),
           Future(Oracle.index()),
           Future(Temurin.fullIndex(GhToken.token)),
           Future(Zulu.index()),
