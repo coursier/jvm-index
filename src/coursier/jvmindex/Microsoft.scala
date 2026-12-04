@@ -50,9 +50,8 @@ object Microsoft {
         case Array("debugsymbols", _, _, _) =>
           // ignored
           None
-        case unrecognizedMicrosoftJdkUrlElems =>
-          pprint.err.log(url)
-          pprint.err.log(unrecognizedMicrosoftJdkUrlElems)
+        case _ =>
+          Warnings.add(s"unrecognized Microsoft JDK URL $url")
           None
       }
     }
