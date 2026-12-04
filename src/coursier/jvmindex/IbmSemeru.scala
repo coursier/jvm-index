@@ -2,6 +2,8 @@ package coursier.jvmindex
 
 import Index.{Arch, Os}
 
+import scala.math.Ordering.Implicits.seqOrdering
+
 object IbmSemeru {
 
   // Java versions are read from the repositories of the ibmruntimes organization, rather than
@@ -10,6 +12,26 @@ object IbmSemeru {
     GitHub.javaVersionRepositories("ibmruntimes", ghToken, "semeru([0-9]+)-binaries".r)
       .map(v => index(ghToken, v.toString))
       .foldLeft(Index.empty)(_ + _)
+
+  // Like jdk-23.0.1+11_openj9-0.49.0-m2. Newer milestone releases are flagged as pre-releases
+  // on GitHub, but older ones aren't.
+  private val milestoneRegex = ".*-m[0-9]+[a-z]?".r
+
+  def isMilestone(tagName: String): Boolean =
+    milestoneRegex.matches(tagName)
+
+  /** Sort key for releases, so that the most recent ones come last
+    *
+    * Tags are compared component by component, like jdk-18.0.2+9_openj9-0.33.1 after
+    * jdk-18.0.2+9_openj9-0.33.0, or jdk-21.0.10+7.1_openj9-0.57.0 after jdk-21.0.10+7_openj9-0.57.0
+    * (coursier.version.Version ignores what's after "+" otherwise). Milestones come before other
+    * releases, so that the latter win when they have the same version.
+    */
+  def sortKey(tagName: String): (Boolean, Seq[coursier.version.Version]) =
+    (
+      !isMilestone(tagName),
+      tagName.replace('+', '.').split('_').toSeq.map(coursier.version.Version(_))
+    )
 
   def index(
     ghToken: String,
@@ -20,6 +42,8 @@ object IbmSemeru {
     val ghProj    = s"semeru$javaVersion-binaries"
     val releases0 = Release.releaseIds(ghOrg, ghProj, ghToken)
       .filter(!_.prerelease)
+      .toVector
+      .sortBy(release => sortKey(release.tagName))
 
     def osOpt(input: String): Option[(Os, String)] =
       input match
