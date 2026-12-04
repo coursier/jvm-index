@@ -19061,15 +19061,15 @@
       }
     },
     "8.0.232": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu8.42.0.21-ca-jdk8.0.232-win_x64.zip",
+      "url": "https://cdn.azul.com/zulu/bin/zulu8.42.0.23-ca-jdk8.0.232-win_x64.zip",
       "checksums": {
-        "sha256": "30d8b9667e3cf8115df07ad263b05344b6f31261d40cb0748bf925321a79f8e5"
+        "sha256": "b30fdb828f0990bf9245447205e9f2ac0ebca6ca6feffb353414c74e6f14207f"
       }
     },
     "8.0.242": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu8.44.0.9-ca-jdk8.0.242-win_x64.zip",
+      "url": "https://cdn.azul.com/zulu/bin/zulu8.44.0.11-ca-jdk8.0.242-win_x64.zip",
       "checksums": {
-        "sha256": "c4c14a122078f277d1d89b25a2a9f874e4b1859b6a892c01afdb445969e1dd0b"
+        "sha256": "5a03afae3bedda54d1e89f776721fd4cfef70c01b0a8adaff28e28af7a8de514"
       }
     },
     "8.0.252": {
@@ -19229,9 +19229,9 @@
       }
     },
     "8.0.482": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu8.92.0.19-ca-jdk8.0.482-win_x64.zip",
+      "url": "https://cdn.azul.com/zulu/bin/zulu8.92.0.21-ca-jdk8.0.482-win_x64.zip",
       "checksums": {
-        "sha256": "9d8db9e070c841713b8d5a0bf8f97af549ec29953b01683cbab4179a73e7bc59"
+        "sha256": "deeeab2b8d64a04b81e26e39705549f43ed095b98f6b8dd49769a689fc391bec"
       }
     },
     "8.0.492": {
@@ -19331,9 +19331,9 @@
       }
     },
     "11.0.5": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu11.35.13-ca-jdk11.0.5-win_x64.zip",
+      "url": "https://cdn.azul.com/zulu/bin/zulu11.35.15-ca-jdk11.0.5-win_x64.zip",
       "checksums": {
-        "sha256": "ac2d5f8a1e60b2dcb35323c8039ab117b539514f5610fe3602da65f74bad16b8"
+        "sha256": "4404cc26463cdaa2211dce13895e74cc234aae0d5047adcbf15b970f0f3054b7"
       }
     },
     "11.0.6": {
@@ -19358,6 +19358,12 @@
       "url": "https://cdn.azul.com/zulu/bin/zulu11.43.21-ca-jdk11.0.9-win_x64.zip",
       "checksums": {
         "sha256": "a74e7ba222fb16aa840b67e7fce76515b729d2ae1c0ca9a719925a1008e35707"
+      }
+    },
+    "11.0.9.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu11.43.55-ca-jdk11.0.9.1-win_x64.zip",
+      "checksums": {
+        "sha256": "b619df7a6f625095ee4adb3add44839b0b1af2adc09a16c7312ca96bb2b61ec9"
       }
     },
     "11.0.10": {
@@ -19390,6 +19396,12 @@
         "sha256": "edf1737598489ae34d0eeedcc6e2cc6b86cfe080b8836a1f93a26b06d7082dbe"
       }
     },
+    "11.0.14.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu11.54.25-ca-jdk11.0.14.1-win_x64.zip",
+      "checksums": {
+        "sha256": "5ec3687f4e881d776376e9126e7484e9fed7a16865b40dfe9aa63d030219358f"
+      }
+    },
     "11.0.15": {
       "url": "https://cdn.azul.com/zulu/bin/zulu11.56.19-ca-jdk11.0.15-win_x64.zip",
       "checksums": {
@@ -19400,6 +19412,12 @@
       "url": "https://cdn.azul.com/zulu/bin/zulu11.58.15-ca-jdk11.0.16-win_x64.zip",
       "checksums": {
         "sha256": "2980e043b679f3eca55a104659838c231f505d53913909e1d33b9e92d2702fb2"
+      }
+    },
+    "11.0.16.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu11.58.23-ca-jdk11.0.16.1-win_x64.zip",
+      "checksums": {
+        "sha256": "3e69b6a164fea625c421b28c08ce1b36f1e01427ded3335e8842d8545577be23"
       }
     },
     "11.0.17": {
@@ -19424,6 +19442,12 @@
       "url": "https://cdn.azul.com/zulu/bin/zulu11.66.15-ca-jdk11.0.20-win_x64.zip",
       "checksums": {
         "sha256": "43408193ce2fa0862819495b5ae8541085b95660153f2adcf91a52d3a1710e83"
+      }
+    },
+    "11.0.20.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu11.66.19-ca-jdk11.0.20.1-win_x64.zip",
+      "checksums": {
+        "sha256": "2dcde07ce7dfc51e2f7ddf1d774d3a11e4163559009e8fb007f395251dc188f7"
       }
     },
     "11.0.21": {
@@ -19481,9 +19505,9 @@
       }
     },
     "11.0.30": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu11.86.19-ca-jdk11.0.30-win_x64.zip",
+      "url": "https://cdn.azul.com/zulu/bin/zulu11.86.21-ca-jdk11.0.30-win_x64.zip",
       "checksums": {
-        "sha256": "4f91806e1adce48ad6fc5af755007e2a140cd05f1ec221576b87118b0178ea6b"
+        "sha256": "e41690273ea37a6faaf54bcc0224362e36cd9c9483d988a856c1e8491ba19a4d"
       }
     },
     "11.0.31": {
@@ -19498,10 +19522,22 @@
         "sha256": "700a42d5764b5f41ab43adbfe3e03deac329cc10886f2312a5908fd5a3c78d46"
       }
     },
+    "11.0.32.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu11.90.205-ca-jdk11.0.32.1-win_x64.zip",
+      "checksums": {
+        "sha256": "6be8ae0045404312e7e71c800cdaa03955b3b5951b0b7982de715fa03c71a1a6"
+      }
+    },
     "11.0.33": {
       "url": "https://cdn.azul.com/zulu/bin/zulu11.92.113-ca-jdk11.0.33-win_x64.zip",
       "checksums": {
         "sha256": "64cf7ed74a5d883ac4ce22ab6144cae9bf058d81f06544f0f928011735b0cbb8"
+      }
+    },
+    "11.0.33.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu11.92.201-ca-jdk11.0.33.1-win_x64.zip",
+      "checksums": {
+        "sha256": "0d31b8bee79e662ba51093a1adf1fe8f5ffe80cfb47e7a81cb4b938653dda302"
       }
     },
     "12.0.0": {
@@ -19556,6 +19592,12 @@
       "url": "https://cdn.azul.com/zulu/bin/zulu13.35.17-ca-jdk13.0.5-win_x64.zip",
       "checksums": {
         "sha256": "6171d6b3381d24d99f51ce851819fca62d80bb0d55c851dcb7df53954d2f1cab"
+      }
+    },
+    "13.0.5.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu13.35.51-ca-jdk13.0.5.1-win_x64.zip",
+      "checksums": {
+        "sha256": "6a8d4bbe3e708a7597a7e7e0af1a9578ac68908d0179232e2707f91d97f3a0f0"
       }
     },
     "13.0.6": {
@@ -19744,6 +19786,12 @@
         "sha256": "4b39c0a9dc1a7757786cf42537210bde97ae13e77004597eb18ff9092d4539b9"
       }
     },
+    "17.0.4.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu17.36.17-ca-jdk17.0.4.1-win_x64.zip",
+      "checksums": {
+        "sha256": "08fe5410d67c86685f0caec39b707b29f33fa62a01d8964faf4b66dbc997d522"
+      }
+    },
     "17.0.5": {
       "url": "https://cdn.azul.com/zulu/bin/zulu17.38.21-ca-jdk17.0.5-win_x64.zip",
       "checksums": {
@@ -19766,6 +19814,12 @@
       "url": "https://cdn.azul.com/zulu/bin/zulu17.44.15-ca-jdk17.0.8-win_x64.zip",
       "checksums": {
         "sha256": "d1c402dc62961f712fa3d5ea1657de1fe1c409ca52f5d422d4bd0f51ce18064b"
+      }
+    },
+    "17.0.8.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu17.44.53-ca-jdk17.0.8.1-win_x64.zip",
+      "checksums": {
+        "sha256": "192f2afca57701de6ec496234f7e45d971bf623ff66b8ee4a5c81582054e5637"
       }
     },
     "17.0.9": {
@@ -19823,15 +19877,15 @@
       }
     },
     "17.0.18": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu17.64.15-ca-jdk17.0.18-win_x64.zip",
+      "url": "https://cdn.azul.com/zulu/bin/zulu17.64.17-ca-jdk17.0.18-win_x64.zip",
       "checksums": {
-        "sha256": "fc8823c892c1fed5820ad43e5855a97199d953ebe9c1dd7ab20f43ea8d32aae6"
+        "sha256": "aa2f7455b3944dd37b0ca333b4d6dd41708c41cfea1889e97f09c8a851984bdd"
       }
     },
     "17.0.19": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu17.66.19-ca-crac-jdk17.0.19-win_x64.zip",
+      "url": "https://cdn.azul.com/zulu/bin/zulu17.66.19-ca-jdk17.0.19-win_x64.zip",
       "checksums": {
-        "sha256": "6c96071479f402d630a466dd4adef7994046fd2cfe9620316f01f9881120ebeb"
+        "sha256": "463c85454c45fd3827df7ccfaa2b14f136eb972387da697a349a42867334328a"
       }
     },
     "17.0.20": {
@@ -19840,7 +19894,19 @@
         "sha256": "d207d8cec299f4d216bef1c7c081ba9504e79ba1cbc740de312d4a91b2d46436"
       }
     },
-    "17.0.21": {
+    "17.0.20.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu17.68.203-ca-jdk17.0.20.1-win_x64.zip",
+      "checksums": {
+        "sha256": "552a335d5342c800fd03b45a23bb1136f5aa5562193542ece506d8c44b0c60d9"
+      }
+    },
+    "17.0.21.0.3": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu17.70.113-ca-jdk17.0.21.0.3-win_x64.zip",
+      "checksums": {
+        "sha256": "612efab667042036ad2e4da138cf690680e3cb99b5731c3b27ca00ffb0128230"
+      }
+    },
+    "17.0.21.1": {
       "url": "https://cdn.azul.com/zulu/bin/zulu17.70.201-ca-jdk17.0.21.1-win_x64.zip",
       "checksums": {
         "sha256": "78865bdbc82b1164e475c36d471f53880250a768385bc8e4132598d75b58bc36"
@@ -19862,6 +19928,12 @@
       "url": "https://cdn.azul.com/zulu/bin/zulu18.32.11-ca-jdk18.0.2-win_x64.zip",
       "checksums": {
         "sha256": "664b32c9365874870fc40d4b6e89bde2bd2dc896b8e2cf440824e61118ea6d6e"
+      }
+    },
+    "18.0.2.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu18.32.13-ca-jdk18.0.2.1-win_x64.zip",
+      "checksums": {
+        "sha256": "384b0379ee0ca09da8e9d6728b2b8d6770c52da21da7106bf613f8f8bd80bf94"
       }
     },
     "19.0.0": {
@@ -19961,15 +20033,15 @@
       }
     },
     "21.0.10": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu21.48.15-ca-jdk21.0.10-win_x64.zip",
+      "url": "https://cdn.azul.com/zulu/bin/zulu21.48.17-ca-jdk21.0.10-win_x64.zip",
       "checksums": {
-        "sha256": "865f0eef96c277d178322c22e801da325c9f6c90a073a513e0889f162d81d268"
+        "sha256": "1bb5e1a3e22115b935dda4a847deff62918d1de8d6f602d51b4c5726dfe45b61"
       }
     },
     "21.0.11": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu21.50.19-ca-crac-jdk21.0.11-win_x64.zip",
+      "url": "https://cdn.azul.com/zulu/bin/zulu21.50.19-ca-jdk21.0.11-win_x64.zip",
       "checksums": {
-        "sha256": "759f2332afc0232e6a3e4fdcf75af4dab37ec22a095c184e7c855628166817de"
+        "sha256": "84c73a4dcf8400ac01c1fe2d622cc319199e93c1856c200cb50c1bc16dc7dc97"
       }
     },
     "21.0.12": {
@@ -19978,7 +20050,19 @@
         "sha256": "3c06e6693fd6fa725b985e66798a6a8293c75f52b793490754ad3c54d3d8b5a6"
       }
     },
-    "21.0.13": {
+    "21.0.12.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu21.52.203-ca-jdk21.0.12.1-win_x64.zip",
+      "checksums": {
+        "sha256": "ebfe6ccb94a1a7c8743ed270c6a96dbb22f5abc48b2cc4785dbf067e02dbed22"
+      }
+    },
+    "21.0.13.0.3": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu21.54.109-ca-jdk21.0.13.0.3-win_x64.zip",
+      "checksums": {
+        "sha256": "7428890c66267aac516514085745dbedc6b8e7703eb0f7d73fb65cf9cd2cf306"
+      }
+    },
+    "21.0.13.1": {
       "url": "https://cdn.azul.com/zulu/bin/zulu21.54.201-ca-jdk21.0.13.1-win_x64.zip",
       "checksums": {
         "sha256": "14e7a0395df4f09b508d50aa65a858650d59eb8d2221df57b4742d0830f3a3a0"
@@ -19997,9 +20081,9 @@
       }
     },
     "22.0.2": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu22.32.17-ca-crac-jdk22.0.2-win_x64.zip",
+      "url": "https://cdn.azul.com/zulu/bin/zulu22.32.15-ca-jdk22.0.2-win_x64.zip",
       "checksums": {
-        "sha256": "dcd83be986fa5975762068ad8a0ff4f0a3ca0ca64d96cfbdb2b7109b8ebe2970"
+        "sha256": "592215502d0958c75ee93c69d22b5ecf2b4760afc66ab1def2433a3ad54ccabe"
       }
     },
     "23.0.0": {
@@ -20039,9 +20123,9 @@
       }
     },
     "25.0.0": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu25.28.85-ca-crac-jdk25.0.0-win_x64.zip",
+      "url": "https://cdn.azul.com/zulu/bin/zulu25.28.85-ca-jdk25.0.0-win_x64.zip",
       "checksums": {
-        "sha256": "bd583ec93acc612cf3c5a6e525780dc3944359c0448f9b04a56d271d089e4a1c"
+        "sha256": "5efcf4e6a613cae06c8041de8a3695b7346aad0307d397b66bf55281cf1a5cb6"
       }
     },
     "25.0.1": {
@@ -20051,15 +20135,15 @@
       }
     },
     "25.0.2": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu25.32.17-ca-jdk25.0.2-win_x64.zip",
+      "url": "https://cdn.azul.com/zulu/bin/zulu25.32.21-ca-jdk25.0.2-win_x64.zip",
       "checksums": {
-        "sha256": "90bcbbcbe2fb7aec43ce8fd2efa024fcc48f00bbdcd7a76b58f912d6b97e6d56"
+        "sha256": "801804c63e0f8334c144471ad5d980592105e459b943430507199dbe88beb679"
       }
     },
     "25.0.3": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu25.34.17-ca-crac-jdk25.0.3-win_x64.zip",
+      "url": "https://cdn.azul.com/zulu/bin/zulu25.34.17-ca-jdk25.0.3-win_x64.zip",
       "checksums": {
-        "sha256": "afd35ad70e619959004cf10ff48df502ccff22c0844096a142df9ad1c24e3cd8"
+        "sha256": "ddd68ee54e78b6b19388f517b8a61fbed2856ae3320febe42449bac3021e2729"
       }
     },
     "25.0.4": {
@@ -20068,7 +20152,19 @@
         "sha256": "a91265f0f0fb40155befe8f1cae7d1a0ae2ab4b7760f52733160d206637b50d1"
       }
     },
-    "25.0.5": {
+    "25.0.4.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu25.36.205-ca-jdk25.0.4.1-win_x64.zip",
+      "checksums": {
+        "sha256": "5e91bc55aaa08750370d60b7030bb79193901ce1e93aba31becbf78c3ade5826"
+      }
+    },
+    "25.0.5.0.3": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu25.38.109-ca-jdk25.0.5.0.3-win_x64.zip",
+      "checksums": {
+        "sha256": "792e1454a4abdd8379bb335f3f284652487cbb4113c92962312080b5bc661f72"
+      }
+    },
+    "25.0.5.1": {
       "url": "https://cdn.azul.com/zulu/bin/zulu25.38.201-ca-jdk25.0.5.1-win_x64.zip",
       "checksums": {
         "sha256": "01c1c4cfe8c0e04a22a46d3cd1ddd18b9db9fb2a1b0a88ffd90e0aa57420845e"
@@ -20092,13 +20188,25 @@
         "sha256": "00ca9afe6ae2038e05d0ee5ad77dd5795e0930c8ddbc97fc4843400e831798fc"
       }
     },
+    "26.0.2.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu26.32.203-ca-jdk26.0.2.1-win_x64.zip",
+      "checksums": {
+        "sha256": "d76294c46dcd0a1d532f7a5b7023fc404d14f3a7e7a7f602329201f20908cd71"
+      }
+    },
     "27.0.0": {
       "url": "https://cdn.azul.com/zulu/bin/zulu27.28.101-ca-jdk27.0.0-win_x64.zip",
       "checksums": {
         "sha256": "99395b64049c2754005746c4f4b66fdb80c98c3cabaa14d4b25a7f8815c997b8"
       }
     },
-    "27.0.1": {
+    "27.0.1.0.3": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu27.30.109-ca-jdk27.0.1.0.3-win_x64.zip",
+      "checksums": {
+        "sha256": "70e0aff2bfc1a9468ef464f97c96b295188c15f5a6f7fec3429a4b924b8b338d"
+      }
+    },
+    "27.0.1.1": {
       "url": "https://cdn.azul.com/zulu/bin/zulu27.30.201-ca-jdk27.0.1.1-win_x64.zip",
       "checksums": {
         "sha256": "f5424ea36f832aa28a0441a57ffb1dfe2cd3d903802c0a36d22576b1acc430ec"
@@ -20119,15 +20227,15 @@
       }
     },
     "8.0.232": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu8.42.0.21-ca-jre8.0.232-win_x64.zip",
+      "url": "https://cdn.azul.com/zulu/bin/zulu8.42.0.23-ca-jre8.0.232-win_x64.zip",
       "checksums": {
-        "sha256": "6a25b3ca8e9aea514c27a4ca1e42e4a619c544a1b4269e64ebf549caf6ce17cf"
+        "sha256": "0aced5d0d9543a35a87d8f9218a570323dc9240b5c3e95d61579d4e8fad38c04"
       }
     },
     "8.0.242": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu8.44.0.9-ca-jre8.0.242-win_x64.zip",
+      "url": "https://cdn.azul.com/zulu/bin/zulu8.44.0.11-ca-jre8.0.242-win_x64.zip",
       "checksums": {
-        "sha256": "391ae5f35864fc0ce9ad233fa19f80796657988ca948cf88bfbaaa02e04bce15"
+        "sha256": "9ed3be01b8ee1a7e0f1f591ec5a1d1927dc8ae81c3c489672bb249c5d8a06780"
       }
     },
     "8.0.252": {
@@ -20287,9 +20395,9 @@
       }
     },
     "8.0.482": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu8.92.0.19-ca-jre8.0.482-win_x64.zip",
+      "url": "https://cdn.azul.com/zulu/bin/zulu8.92.0.21-ca-jre8.0.482-win_x64.zip",
       "checksums": {
-        "sha256": "068904e183d93a0136c2ef76fe1addf3a7aa6620c92a6c092325108d00c7f830"
+        "sha256": "34466ae306049bf33b8cdc2e157f4a26ee4746a0cc804e9eb636251d53c2793e"
       }
     },
     "8.0.492": {
@@ -20335,9 +20443,9 @@
       }
     },
     "11.0.5": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu11.35.13-ca-jre11.0.5-win_x64.zip",
+      "url": "https://cdn.azul.com/zulu/bin/zulu11.35.15-ca-jre11.0.5-win_x64.zip",
       "checksums": {
-        "sha256": "da0fd91a0af63fc0cfe6fab564ff12caafb3ea3980b41361494a1fb43e339203"
+        "sha256": "4a432453a83e4db6a06bb3e4f3a856037c9931eb47c1b74096461ec1775f84e7"
       }
     },
     "11.0.6": {
@@ -20362,6 +20470,12 @@
       "url": "https://cdn.azul.com/zulu/bin/zulu11.43.21-ca-jre11.0.9-win_x64.zip",
       "checksums": {
         "sha256": "6c3add7c07d1e0d031b4a94c97be3df8899c4850188a5fb3844228f7001b47f1"
+      }
+    },
+    "11.0.9.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu11.43.55-ca-jre11.0.9.1-win_x64.zip",
+      "checksums": {
+        "sha256": "b166fde5dd6c1ad5d12c635b240ae1a674745947a6580a505da65011fcb7a0a0"
       }
     },
     "11.0.10": {
@@ -20394,6 +20508,12 @@
         "sha256": "0910765fbe303297d6f84657d059da66ae3c8521b7856dd01784509571f21663"
       }
     },
+    "11.0.14.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu11.54.25-ca-jre11.0.14.1-win_x64.zip",
+      "checksums": {
+        "sha256": "8fa2d3f40b0cd6fa28913ab2e7b032a8dd82b62f7db59904ac8e3bad902384a8"
+      }
+    },
     "11.0.15": {
       "url": "https://cdn.azul.com/zulu/bin/zulu11.56.19-ca-jre11.0.15-win_x64.zip",
       "checksums": {
@@ -20404,6 +20524,12 @@
       "url": "https://cdn.azul.com/zulu/bin/zulu11.58.15-ca-jre11.0.16-win_x64.zip",
       "checksums": {
         "sha256": "238b0d608f47ef1daf41c2103b3bb98cab3227e8f4636a108740d71b3710c77e"
+      }
+    },
+    "11.0.16.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu11.58.23-ca-jre11.0.16.1-win_x64.zip",
+      "checksums": {
+        "sha256": "cdaf64bfc5b3686d1792ebbe9c9c6b89037fad02a9e3c401dd005d1298601275"
       }
     },
     "11.0.17": {
@@ -20428,6 +20554,12 @@
       "url": "https://cdn.azul.com/zulu/bin/zulu11.66.15-ca-jre11.0.20-win_x64.zip",
       "checksums": {
         "sha256": "82ff9efeac45ef5fb21362aee9ca6a0c03d47e5d9e15a377cf897080c7c6783c"
+      }
+    },
+    "11.0.20.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu11.66.19-ca-jre11.0.20.1-win_x64.zip",
+      "checksums": {
+        "sha256": "c080c5ff6142d6fa7da91290d58e482694866b6e38b7162bf328d4215d4cf32e"
       }
     },
     "11.0.21": {
@@ -20485,9 +20617,9 @@
       }
     },
     "11.0.30": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu11.86.19-ca-jre11.0.30-win_x64.zip",
+      "url": "https://cdn.azul.com/zulu/bin/zulu11.86.21-ca-jre11.0.30-win_x64.zip",
       "checksums": {
-        "sha256": "4734dda8c321905880f821fedb7a98a8432fd97edba0fca2c60b2e80f809f290"
+        "sha256": "bbff3aea97891a3c34d6952b9f57c7d9bcd7cc6fb975bb7087716d9ee223709c"
       }
     },
     "11.0.31": {
@@ -20502,10 +20634,22 @@
         "sha256": "7a9998963ea449b647fb57a7bad425639ff50f7c0e08bd5f00572b6486ccac86"
       }
     },
+    "11.0.32.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu11.90.205-ca-jre11.0.32.1-win_x64.zip",
+      "checksums": {
+        "sha256": "ebb669b9d09a87c327e1af32d47a64d51ac65914bba65732fe9e0d2dd31c3e0f"
+      }
+    },
     "11.0.33": {
       "url": "https://cdn.azul.com/zulu/bin/zulu11.92.113-ca-jre11.0.33-win_x64.zip",
       "checksums": {
         "sha256": "664ed5612a7d641bca83749486b2485b6cc0d0966375829d0c9a7cee52a97f43"
+      }
+    },
+    "11.0.33.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu11.92.201-ca-jre11.0.33.1-win_x64.zip",
+      "checksums": {
+        "sha256": "a03098f373f599ee340c3eb646b39019a9ab0c36af2b83b5625c2ba64c11cbcd"
       }
     },
     "12.0.0": {
@@ -20542,6 +20686,12 @@
       "url": "https://cdn.azul.com/zulu/bin/zulu13.35.17-ca-jre13.0.5-win_x64.zip",
       "checksums": {
         "sha256": "c8e56d9bef63050737455014c255f4580169c4f46ea2e3925d770ea35e0872c2"
+      }
+    },
+    "13.0.5.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu13.35.51-ca-jre13.0.5.1-win_x64.zip",
+      "checksums": {
+        "sha256": "c25375a35120c4a955d43cd8461aff2daa540587950daff3c444aa778fa7a78e"
       }
     },
     "13.0.6": {
@@ -20724,6 +20874,12 @@
         "sha256": "0796c7898454f6806fccaa42033dac29b44a6da8e4577611d3a91a6ee067a6d1"
       }
     },
+    "17.0.4.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu17.36.17-ca-jre17.0.4.1-win_x64.zip",
+      "checksums": {
+        "sha256": "07d35e9c9c42ee9da54c1b839cb19280b5b95921cc59efceae1a601e72642946"
+      }
+    },
     "17.0.5": {
       "url": "https://cdn.azul.com/zulu/bin/zulu17.38.21-ca-jre17.0.5-win_x64.zip",
       "checksums": {
@@ -20746,6 +20902,12 @@
       "url": "https://cdn.azul.com/zulu/bin/zulu17.44.15-ca-jre17.0.8-win_x64.zip",
       "checksums": {
         "sha256": "95c67df259116e4fe65373f121346cd03b6050bc9df450d277cb39d573ee84fd"
+      }
+    },
+    "17.0.8.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu17.44.53-ca-jre17.0.8.1-win_x64.zip",
+      "checksums": {
+        "sha256": "71c25547aea2996bfb5fa0c89e35a679ea561707a05d929c593c691aba78451b"
       }
     },
     "17.0.9": {
@@ -20803,9 +20965,9 @@
       }
     },
     "17.0.18": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu17.64.15-ca-jre17.0.18-win_x64.zip",
+      "url": "https://cdn.azul.com/zulu/bin/zulu17.64.17-ca-jre17.0.18-win_x64.zip",
       "checksums": {
-        "sha256": "3e718198c959515bf46b49229b32f4e09a09351eec042a44399fb2793a3ed994"
+        "sha256": "fbf2561a926c6be46345fb5cfe623ba37f6187cb78d871c5ff61fc7fca3169c0"
       }
     },
     "17.0.19": {
@@ -20820,7 +20982,19 @@
         "sha256": "a4d580f4c24c9795f185d5287917d028861ac5fbd670069631a0502cc79412bb"
       }
     },
-    "17.0.21": {
+    "17.0.20.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu17.68.203-ca-jre17.0.20.1-win_x64.zip",
+      "checksums": {
+        "sha256": "96ab2160b55d59511ca4b5883d241ada5358847aff7c679f324035589af36b0d"
+      }
+    },
+    "17.0.21.0.3": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu17.70.113-ca-jre17.0.21.0.3-win_x64.zip",
+      "checksums": {
+        "sha256": "c5a32fe9b1d2ff07ac4991b57a72d707ad97d54a9cc1bd2f8f005bfd1498d460"
+      }
+    },
+    "17.0.21.1": {
       "url": "https://cdn.azul.com/zulu/bin/zulu17.70.201-ca-jre17.0.21.1-win_x64.zip",
       "checksums": {
         "sha256": "7ac4b62ed405c724dfd5731442f77a655d0bfc8dd3e92921702292280aa75f55"
@@ -20842,6 +21016,12 @@
       "url": "https://cdn.azul.com/zulu/bin/zulu18.32.11-ca-jre18.0.2-win_x64.zip",
       "checksums": {
         "sha256": "906ccfa23da1c71d6bd252acbaed9a7452f31d86900428f1cdf0d2ee6c05aeda"
+      }
+    },
+    "18.0.2.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu18.32.13-ca-jre18.0.2.1-win_x64.zip",
+      "checksums": {
+        "sha256": "2eaac888058b08453ea7b8dc5e2e9203b6802c5b1347e37972859529ff7c77bf"
       }
     },
     "19.0.0": {
@@ -20941,9 +21121,9 @@
       }
     },
     "21.0.10": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu21.48.15-ca-jre21.0.10-win_x64.zip",
+      "url": "https://cdn.azul.com/zulu/bin/zulu21.48.17-ca-jre21.0.10-win_x64.zip",
       "checksums": {
-        "sha256": "47ffd4aa2dfca1e1eb8a86d573e1396ec00c7be74c7b90ae3e90ac7f5f4a205f"
+        "sha256": "82b99c1cc9d0a8b4d6307a8ee38ae156acc63931b20263f159ec1909307e7ce9"
       }
     },
     "21.0.11": {
@@ -20958,7 +21138,19 @@
         "sha256": "7f132f02ebcecee08de733bc8672705a3f7976488362e046118c94ffb129d5de"
       }
     },
-    "21.0.13": {
+    "21.0.12.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu21.52.203-ca-jre21.0.12.1-win_x64.zip",
+      "checksums": {
+        "sha256": "37ad372b04da388c326f0507abec38b8e1d11e3bddf6128b215c8f0a06ff8177"
+      }
+    },
+    "21.0.13.0.3": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu21.54.109-ca-jre21.0.13.0.3-win_x64.zip",
+      "checksums": {
+        "sha256": "3a01d4e2eaab87bee5fdccae051fc3dc2c4dd655c04b942aa8ff7a74aab314c4"
+      }
+    },
+    "21.0.13.1": {
       "url": "https://cdn.azul.com/zulu/bin/zulu21.54.201-ca-jre21.0.13.1-win_x64.zip",
       "checksums": {
         "sha256": "888995f738298e22c34c3e4bf72230573360e4b63a19455ec76c0bf59235a972"
@@ -21031,9 +21223,9 @@
       }
     },
     "25.0.2": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu25.32.17-ca-jre25.0.2-win_x64.zip",
+      "url": "https://cdn.azul.com/zulu/bin/zulu25.32.21-ca-jre25.0.2-win_x64.zip",
       "checksums": {
-        "sha256": "654e098a6a5aa761616456fb2a459d20cecef2903428474dee699675554ccb40"
+        "sha256": "a4b7e3c3929d513cdc774583d375ce07fcb8671833258f468fd2fa0d8227ba48"
       }
     },
     "25.0.3": {
@@ -21048,7 +21240,19 @@
         "sha256": "db550b4ebb8bba5284c25d1e882e3a01cbea9cba4759742f9803ca5d389ff29a"
       }
     },
-    "25.0.5": {
+    "25.0.4.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu25.36.205-ca-jre25.0.4.1-win_x64.zip",
+      "checksums": {
+        "sha256": "6653196e329d393ea2ef007af90517c01781dbf5aac02fdfa84d912a55bf78f3"
+      }
+    },
+    "25.0.5.0.3": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu25.38.109-ca-jre25.0.5.0.3-win_x64.zip",
+      "checksums": {
+        "sha256": "34ce17a0319cca98f76d1d4e7bc9e5bb13c5d76744a70cdbb82a2edcfd31f8d1"
+      }
+    },
+    "25.0.5.1": {
       "url": "https://cdn.azul.com/zulu/bin/zulu25.38.201-ca-jre25.0.5.1-win_x64.zip",
       "checksums": {
         "sha256": "6c2c84c1541ea2db58bf15387454b21911505ede8d02cfcb7afba2de680ae379"
@@ -21072,13 +21276,25 @@
         "sha256": "874a418c800b090a36dfb53b36a0cd75bce6c157e392140914442af6f2c2e9a3"
       }
     },
+    "26.0.2.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu26.32.203-ca-jre26.0.2.1-win_x64.zip",
+      "checksums": {
+        "sha256": "098c6320c5bd8755eb4b8bef1072b016684d6f494ee3f0997d8d861feacb26e1"
+      }
+    },
     "27.0.0": {
       "url": "https://cdn.azul.com/zulu/bin/zulu27.28.101-ca-jre27.0.0-win_x64.zip",
       "checksums": {
         "sha256": "7020ae60b7f53cfcb328724f6587f5b778ee3e607984e45a3eef9e2f9f7684ca"
       }
     },
-    "27.0.1": {
+    "27.0.1.0.3": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu27.30.109-ca-jre27.0.1.0.3-win_x64.zip",
+      "checksums": {
+        "sha256": "03af310a08159d89280bf0e0b22eb0a72ab3d58394b09bc0ea6eeb0fe5c6a25d"
+      }
+    },
+    "27.0.1.1": {
       "url": "https://cdn.azul.com/zulu/bin/zulu27.30.201-ca-jre27.0.1.1-win_x64.zip",
       "checksums": {
         "sha256": "bff5ae8486daf949cff688b7e20407e4866886168ca6ff0af22e74da677903b0"
