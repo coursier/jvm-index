@@ -18,16 +18,17 @@ object Release {
   ): Iterator[Release] = {
     def helper(before: Option[String]): Iterator[Release] = {
       System.err.println(s"Getting releases of $ghOrg/$ghProj${before.fold("")(" before " + _)} …")
-      val resp = GitHub.queryRepo(ghOrg, ghProj, ghToken) {
+      val resp = GitHub.queryRepo(ghOrg, ghProj, ghToken)(
         s"""|releases(
-            |  ${before.fold("")(cursor => s"before: \"$cursor\"")}
+            |  before: $$cursor
             |  orderBy: {field: CREATED_AT, direction: DESC}
             |  last: 100
             |) {
             |  nodes { tagName isPrerelease${if (withDescription) " description" else ""} }
             |  pageInfo { hasPreviousPage, startCursor }
-            |}""".stripMargin
-      }
+            |}""".stripMargin,
+        ("cursor", "String", before.fold(ujson.Null)(ujson.Str(_)))
+      )
 
       if (resp.isNull)
         Iterator.empty
