@@ -82,7 +82,7 @@
     "25.0.4": "zip+https://cache-redirector.jetbrains.com/intellij-jbr/jbrsdk-25.0.4-windows-aarch64-b508.27.zip",
     "25.0.4.1": "zip+https://cache-redirector.jetbrains.com/intellij-jbr/jbrsdk-25.0.4.1-windows-aarch64-b635.79.zip",
     "25.0.5.0.3": "zip+https://cache-redirector.jetbrains.com/intellij-jbr/jbrsdk-25.0.5.0.3-windows-aarch64-b700.17.zip",
-    "25.0.5.1": "zip+https://cache-redirector.jetbrains.com/intellij-jbr/jbrsdk-25.0.5.1-windows-aarch64-b635.102.zip"
+    "25.0.5.1": "zip+https://cache-redirector.jetbrains.com/intellij-jbr/jbrsdk-25.0.5.1-windows-aarch64-b635.117.zip"
   },
   "jetbrains-jcef": {
     "17.0.3": "tgz+https://cache-redirector.jetbrains.com/intellij-jbr/jbrsdk_jcef-17.0.3-windows-aarch64-b498.3.tar.gz",
@@ -115,7 +115,7 @@
     "25.0.4": "zip+https://cache-redirector.jetbrains.com/intellij-jbr/jbrsdk_jcef-25.0.4-windows-aarch64-b508.27.zip",
     "25.0.4.1": "zip+https://cache-redirector.jetbrains.com/intellij-jbr/jbrsdk_jcef-25.0.4.1-windows-aarch64-b635.79.zip",
     "25.0.5.0.3": "zip+https://cache-redirector.jetbrains.com/intellij-jbr/jbrsdk_jcef-25.0.5.0.3-windows-aarch64-b700.17.zip",
-    "25.0.5.1": "zip+https://cache-redirector.jetbrains.com/intellij-jbr/jbrsdk_jcef-25.0.5.1-windows-aarch64-b635.102.zip"
+    "25.0.5.1": "zip+https://cache-redirector.jetbrains.com/intellij-jbr/jbrsdk_jcef-25.0.5.1-windows-aarch64-b635.117.zip"
   },
   "jetbrains-jcef-jre": {
     "17.0.3": "tgz+https://cache-redirector.jetbrains.com/intellij-jbr/jbr_jcef-17.0.3-windows-aarch64-b498.3.tar.gz",
@@ -148,7 +148,7 @@
     "25.0.4": "zip+https://cache-redirector.jetbrains.com/intellij-jbr/jbr_jcef-25.0.4-windows-aarch64-b508.27.zip",
     "25.0.4.1": "zip+https://cache-redirector.jetbrains.com/intellij-jbr/jbr_jcef-25.0.4.1-windows-aarch64-b635.79.zip",
     "25.0.5.0.3": "zip+https://cache-redirector.jetbrains.com/intellij-jbr/jbr_jcef-25.0.5.0.3-windows-aarch64-b700.17.zip",
-    "25.0.5.1": "zip+https://cache-redirector.jetbrains.com/intellij-jbr/jbr_jcef-25.0.5.1-windows-aarch64-b635.102.zip"
+    "25.0.5.1": "zip+https://cache-redirector.jetbrains.com/intellij-jbr/jbr_jcef-25.0.5.1-windows-aarch64-b635.117.zip"
   },
   "jetbrains-jre": {
     "17.0.3": "tgz+https://cache-redirector.jetbrains.com/intellij-jbr/jbr-17.0.3-windows-aarch64-b498.3.tar.gz",
@@ -181,7 +181,7 @@
     "25.0.4": "zip+https://cache-redirector.jetbrains.com/intellij-jbr/jbr-25.0.4-windows-aarch64-b508.27.zip",
     "25.0.4.1": "zip+https://cache-redirector.jetbrains.com/intellij-jbr/jbr-25.0.4.1-windows-aarch64-b635.79.zip",
     "25.0.5.0.3": "zip+https://cache-redirector.jetbrains.com/intellij-jbr/jbr-25.0.5.0.3-windows-aarch64-b700.17.zip",
-    "25.0.5.1": "zip+https://cache-redirector.jetbrains.com/intellij-jbr/jbr-25.0.5.1-windows-aarch64-b635.102.zip"
+    "25.0.5.1": "zip+https://cache-redirector.jetbrains.com/intellij-jbr/jbr-25.0.5.1-windows-aarch64-b635.117.zip"
   },
   "liberica": {
     "11.0.11": "zip+https://github.com/bell-sw/Liberica/releases/download/11.0.11+9/bellsoft-jdk11.0.11+9-windows-aarch64.zip",
@@ -924,10 +924,12 @@
     "17.0.2": "zip+https://cdn.azul.com/zulu/bin/zulu17.32.13-ca-jdk17.0.2-win_aarch64.zip",
     "17.0.3": "zip+https://cdn.azul.com/zulu/bin/zulu17.34.19-ca-jdk17.0.3-win_aarch64.zip",
     "17.0.4": "zip+https://cdn.azul.com/zulu/bin/zulu17.36.13-ca-jdk17.0.4-win_aarch64.zip",
+    "17.0.4.1": "zip+https://cdn.azul.com/zulu/bin/zulu17.36.17-ca-jdk17.0.4.1-win_aarch64.zip",
     "17.0.5": "zip+https://cdn.azul.com/zulu/bin/zulu17.38.21-ca-jdk17.0.5-win_aarch64.zip",
     "17.0.6": "zip+https://cdn.azul.com/zulu/bin/zulu17.40.19-ca-jdk17.0.6-win_aarch64.zip",
     "17.0.7": "zip+https://cdn.azul.com/zulu/bin/zulu17.42.19-ca-jdk17.0.7-win_aarch64.zip",
     "17.0.8": "zip+https://cdn.azul.com/zulu/bin/zulu17.44.15-ca-jdk17.0.8-win_aarch64.zip",
+    "17.0.8.1": "zip+https://cdn.azul.com/zulu/bin/zulu17.44.53-ca-jdk17.0.8.1-win_aarch64.zip",
     "17.0.9": "zip+https://cdn.azul.com/zulu/bin/zulu17.46.19-ca-jdk17.0.9-win_aarch64.zip",
     "17.0.10": "zip+https://cdn.azul.com/zulu/bin/zulu17.48.15-ca-jdk17.0.10-win_aarch64.zip",
     "17.0.11": "zip+https://cdn.azul.com/zulu/bin/zulu17.50.19-ca-jdk17.0.11-win_aarch64.zip",
@@ -937,13 +939,16 @@
     "17.0.15": "zip+https://cdn.azul.com/zulu/bin/zulu17.58.21-ca-jdk17.0.15-win_aarch64.zip",
     "17.0.16": "zip+https://cdn.azul.com/zulu/bin/zulu17.60.17-ca-jdk17.0.16-win_aarch64.zip",
     "17.0.17": "zip+https://cdn.azul.com/zulu/bin/zulu17.62.17-ca-jdk17.0.17-win_aarch64.zip",
-    "17.0.18": "zip+https://cdn.azul.com/zulu/bin/zulu17.64.15-ca-jdk17.0.18-win_aarch64.zip",
+    "17.0.18": "zip+https://cdn.azul.com/zulu/bin/zulu17.64.17-ca-jdk17.0.18-win_aarch64.zip",
     "17.0.19": "zip+https://cdn.azul.com/zulu/bin/zulu17.66.19-ca-jdk17.0.19-win_aarch64.zip",
     "17.0.20": "zip+https://cdn.azul.com/zulu/bin/zulu17.68.17-ca-jdk17.0.20-win_aarch64.zip",
-    "17.0.21": "zip+https://cdn.azul.com/zulu/bin/zulu17.70.201-ca-jdk17.0.21.1-win_aarch64.zip",
+    "17.0.20.1": "zip+https://cdn.azul.com/zulu/bin/zulu17.68.203-ca-jdk17.0.20.1-win_aarch64.zip",
+    "17.0.21.0.3": "zip+https://cdn.azul.com/zulu/bin/zulu17.70.113-ca-jdk17.0.21.0.3-win_aarch64.zip",
+    "17.0.21.1": "zip+https://cdn.azul.com/zulu/bin/zulu17.70.201-ca-jdk17.0.21.1-win_aarch64.zip",
     "18.0.0": "zip+https://cdn.azul.com/zulu/bin/zulu18.28.13-ca-jdk18.0.0-win_aarch64.zip",
     "18.0.1": "zip+https://cdn.azul.com/zulu/bin/zulu18.30.11-ca-jdk18.0.1-win_aarch64.zip",
     "18.0.2": "zip+https://cdn.azul.com/zulu/bin/zulu18.32.11-ca-jdk18.0.2-win_aarch64.zip",
+    "18.0.2.1": "zip+https://cdn.azul.com/zulu/bin/zulu18.32.13-ca-jdk18.0.2.1-win_aarch64.zip",
     "19.0.0": "zip+https://cdn.azul.com/zulu/bin/zulu19.28.81-ca-jdk19.0.0-win_aarch64.zip",
     "21.0.3": "zip+https://cdn.azul.com/zulu/bin/zulu21.34.19-ca-jdk21.0.3-win_aarch64.zip",
     "21.0.4": "zip+https://cdn.azul.com/zulu/bin/zulu21.36.17-ca-jdk21.0.4-win_aarch64.zip",
@@ -952,29 +957,39 @@
     "21.0.7": "zip+https://cdn.azul.com/zulu/bin/zulu21.42.19-ca-jdk21.0.7-win_aarch64.zip",
     "21.0.8": "zip+https://cdn.azul.com/zulu/bin/zulu21.44.17-ca-jdk21.0.8-win_aarch64.zip",
     "21.0.9": "zip+https://cdn.azul.com/zulu/bin/zulu21.46.19-ca-jdk21.0.9-win_aarch64.zip",
-    "21.0.10": "zip+https://cdn.azul.com/zulu/bin/zulu21.48.15-ca-jdk21.0.10-win_aarch64.zip",
+    "21.0.10": "zip+https://cdn.azul.com/zulu/bin/zulu21.48.17-ca-jdk21.0.10-win_aarch64.zip",
     "21.0.11": "zip+https://cdn.azul.com/zulu/bin/zulu21.50.19-ca-jdk21.0.11-win_aarch64.zip",
     "21.0.12": "zip+https://cdn.azul.com/zulu/bin/zulu21.52.15-ca-jdk21.0.12-win_aarch64.zip",
-    "21.0.13": "zip+https://cdn.azul.com/zulu/bin/zulu21.54.201-ca-jdk21.0.13.1-win_aarch64.zip",
+    "21.0.12.1": "zip+https://cdn.azul.com/zulu/bin/zulu21.52.203-ca-jdk21.0.12.1-win_aarch64.zip",
+    "21.0.13.0.3": "zip+https://cdn.azul.com/zulu/bin/zulu21.54.109-ca-jdk21.0.13.0.3-win_aarch64.zip",
+    "21.0.13.1": "zip+https://cdn.azul.com/zulu/bin/zulu21.54.201-ca-jdk21.0.13.1-win_aarch64.zip",
     "25.0.0": "zip+https://cdn.azul.com/zulu/bin/zulu25.28.85-ca-jdk25.0.0-win_aarch64.zip",
     "25.0.1": "zip+https://cdn.azul.com/zulu/bin/zulu25.30.17-ca-jdk25.0.1-win_aarch64.zip",
-    "25.0.2": "zip+https://cdn.azul.com/zulu/bin/zulu25.32.17-ca-jdk25.0.2-win_aarch64.zip",
+    "25.0.2": "zip+https://cdn.azul.com/zulu/bin/zulu25.32.21-ca-jdk25.0.2-win_aarch64.zip",
     "25.0.3": "zip+https://cdn.azul.com/zulu/bin/zulu25.34.17-ca-jdk25.0.3-win_aarch64.zip",
     "25.0.4": "zip+https://cdn.azul.com/zulu/bin/zulu25.36.15-ca-jdk25.0.4-win_aarch64.zip",
-    "25.0.5": "zip+https://cdn.azul.com/zulu/bin/zulu25.38.201-ca-jdk25.0.5.1-win_aarch64.zip",
-    "27.0.1": "zip+https://cdn.azul.com/zulu/bin/zulu27.30.201-ca-jdk27.0.1.1-win_aarch64.zip"
+    "25.0.4.1": "zip+https://cdn.azul.com/zulu/bin/zulu25.36.205-ca-jdk25.0.4.1-win_aarch64.zip",
+    "25.0.5.0.3": "zip+https://cdn.azul.com/zulu/bin/zulu25.38.109-ca-jdk25.0.5.0.3-win_aarch64.zip",
+    "25.0.5.1": "zip+https://cdn.azul.com/zulu/bin/zulu25.38.201-ca-jdk25.0.5.1-win_aarch64.zip",
+    "27.0.1.0.3": "zip+https://cdn.azul.com/zulu/bin/zulu27.30.109-ca-jdk27.0.1.0.3-win_aarch64.zip",
+    "27.0.1.1": "zip+https://cdn.azul.com/zulu/bin/zulu27.30.201-ca-jdk27.0.1.1-win_aarch64.zip"
   },
   "zulu-jre": {
     "16.0.1": "zip+https://cdn.azul.com/zulu/bin/zulu16.30.17-ca-jre16.0.1-win_aarch64.zip",
     "16.0.2": "zip+https://cdn.azul.com/zulu/bin/zulu16.32.15-ca-jre16.0.2-win_aarch64.zip",
-    "21.0.10": "zip+https://cdn.azul.com/zulu/bin/zulu21.48.15-ca-jre21.0.10-win_aarch64.zip",
+    "21.0.10": "zip+https://cdn.azul.com/zulu/bin/zulu21.48.17-ca-jre21.0.10-win_aarch64.zip",
     "21.0.11": "zip+https://cdn.azul.com/zulu/bin/zulu21.50.19-ca-jre21.0.11-win_aarch64.zip",
     "21.0.12": "zip+https://cdn.azul.com/zulu/bin/zulu21.52.15-ca-jre21.0.12-win_aarch64.zip",
-    "21.0.13": "zip+https://cdn.azul.com/zulu/bin/zulu21.54.201-ca-jre21.0.13.1-win_aarch64.zip",
-    "25.0.2": "zip+https://cdn.azul.com/zulu/bin/zulu25.32.17-ca-jre25.0.2-win_aarch64.zip",
+    "21.0.12.1": "zip+https://cdn.azul.com/zulu/bin/zulu21.52.203-ca-jre21.0.12.1-win_aarch64.zip",
+    "21.0.13.0.3": "zip+https://cdn.azul.com/zulu/bin/zulu21.54.109-ca-jre21.0.13.0.3-win_aarch64.zip",
+    "21.0.13.1": "zip+https://cdn.azul.com/zulu/bin/zulu21.54.201-ca-jre21.0.13.1-win_aarch64.zip",
+    "25.0.2": "zip+https://cdn.azul.com/zulu/bin/zulu25.32.21-ca-jre25.0.2-win_aarch64.zip",
     "25.0.3": "zip+https://cdn.azul.com/zulu/bin/zulu25.34.17-ca-jre25.0.3-win_aarch64.zip",
     "25.0.4": "zip+https://cdn.azul.com/zulu/bin/zulu25.36.15-ca-jre25.0.4-win_aarch64.zip",
-    "25.0.5": "zip+https://cdn.azul.com/zulu/bin/zulu25.38.201-ca-jre25.0.5.1-win_aarch64.zip",
-    "27.0.1": "zip+https://cdn.azul.com/zulu/bin/zulu27.30.201-ca-jre27.0.1.1-win_aarch64.zip"
+    "25.0.4.1": "zip+https://cdn.azul.com/zulu/bin/zulu25.36.205-ca-jre25.0.4.1-win_aarch64.zip",
+    "25.0.5.0.3": "zip+https://cdn.azul.com/zulu/bin/zulu25.38.109-ca-jre25.0.5.0.3-win_aarch64.zip",
+    "25.0.5.1": "zip+https://cdn.azul.com/zulu/bin/zulu25.38.201-ca-jre25.0.5.1-win_aarch64.zip",
+    "27.0.1.0.3": "zip+https://cdn.azul.com/zulu/bin/zulu27.30.109-ca-jre27.0.1.0.3-win_aarch64.zip",
+    "27.0.1.1": "zip+https://cdn.azul.com/zulu/bin/zulu27.30.201-ca-jre27.0.1.1-win_aarch64.zip"
   }
 }
