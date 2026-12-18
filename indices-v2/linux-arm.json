@@ -8441,9 +8441,9 @@
       }
     },
     "8.0.212": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu8.38.0.165-ca-jdk1.8.0.212-linux_aarch32sf.tar.gz",
+      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu8.38.0.163-ca-jdk1.8.0_212-linux_aarch32hf.tar.gz",
       "checksums": {
-        "sha256": "d651c34c6ae16dbcb61259c5197830881f11acb669a8e4a1cae202629641234e"
+        "sha256": "bc45f41eab6e55c4e740e980001831c5e35db85745ec61a2b110e816e1074715"
       }
     },
     "8.0.222": {
@@ -8459,27 +8459,27 @@
       }
     },
     "8.0.242": {
-      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu8.44.0.213-ca-jdk1.8.0_242-linux_aarch32sf.tar.gz",
+      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu8.44.0.213-ca-jdk1.8.0_242-linux_aarch32hf.tar.gz",
       "checksums": {
-        "sha256": "a5c950d2cb6b3858ab82c1367d52578a5bbf5bf82bb8a6c11cb21a45ee21b433"
+        "sha256": "ff5e716bff85439f83f70bd4c256faa9a9934dcedf957f9539899f805d609446"
       }
     },
     "8.0.252": {
-      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu8.46.0.225-ca-jdk8.0.252-linux_aarch32sf.tar.gz",
+      "url": "https://cdn.azul.com/zulu/bin/zulu8.46.0.225-ca-jdk8.0.252-linux_aarch32hf.tar.gz",
       "checksums": {
-        "sha256": "aec0cc192e03a3afe5822b987121262abe63b0e3ff128044b5bf1376fbc629c9"
+        "sha256": "6b8b860f4ad73d70391676bef6eeac14893220c8c2d7bf7f1200e327f2ff600e"
       }
     },
     "8.0.262": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu8.48.2.244-ca-jdk8.0.262-linux_aarch32sf.tar.gz",
+      "url": "https://cdn.azul.com/zulu/bin/zulu8.48.2.244-ca-jdk8.0.262-linux_aarch32hf.tar.gz",
       "checksums": {
-        "sha256": "e510cb77b52be966d4684c1191171e7dbf44df6e552f303164331103e06080f6"
+        "sha256": "1e2bf3a0fe871526d14a5605a039e5f670f7c1daae1d9f9f6333c110344c0e11"
       }
     },
     "8.0.265": {
-      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu8.48.3.246-ca-jdk8.0.265-linux_aarch32sf.tar.gz",
+      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu8.48.3.246-ca-jdk8.0.265-linux_aarch32hf.tar.gz",
       "checksums": {
-        "sha256": "6055424865c04a64b60945e85a6f2a89c5d1f6df3d8e16f1be5116d65e8f78b1"
+        "sha256": "210f82991014fb0913133eb3433b370201d95a48c11ac4ace017bb59846feba8"
       }
     },
     "8.0.272": {
@@ -8495,15 +8495,15 @@
       }
     },
     "8.0.282": {
-      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu8.52.0.23-ca-jdk8.0.282-linux_aarch32sf.tar.gz",
+      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu8.52.0.23-ca-jdk8.0.282-linux_aarch32hf.tar.gz",
       "checksums": {
-        "sha256": "535a9fd32cbdb358aef6d1760e62ea893044ea83e1cb0b36d0d37ff8f2f2cc5b"
+        "sha256": "33c0250cc4e6ee7cdd882cba7ef51f16bcf151e966285721822210ca40780457"
       }
     },
     "8.0.292": {
-      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu8.54.0.21-ca-jdk8.0.292-linux_aarch32sf.tar.gz",
+      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu8.54.0.21-ca-jdk8.0.292-linux_aarch32hf.tar.gz",
       "checksums": {
-        "sha256": "c1813402da4132b20b114195de14fa7e2bb7347ea7656499dc422384cb850491"
+        "sha256": "6acae91a6a288558e8fdd064b6743f0a611ba3f7ceaabb51be216546dff295f1"
       }
     },
     "8.0.302": {
@@ -8513,63 +8513,63 @@
       }
     },
     "8.0.312": {
-      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu8.58.0.13-ca-jdk8.0.312-linux_aarch32sf.tar.gz",
+      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu8.58.0.13-ca-jdk8.0.312-linux_aarch32hf.tar.gz",
       "checksums": {
-        "sha256": "06449777c4a7fd6c6f62694065465cc3e9fbae05db43ae2c4b4e4ae889860d9b"
+        "sha256": "04691ef8019671849eacd197587315439cf5df4a1c24cb757f83e0e5c0a9400c"
       }
     },
     "8.0.322": {
-      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu8.60.0.21-ca-jdk8.0.322-linux_aarch32sf.tar.gz",
+      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu8.60.0.21-ca-jdk8.0.322-linux_aarch32hf.tar.gz",
       "checksums": {
-        "sha256": "d05ae31624b1b77bfe40a09312220327c0a2fddbd512ba44c06993a947cb07a6"
+        "sha256": "d2973dd90bac84458b8f87676ee9bd3eddced3fddd11dc3f435945ef379bd7be"
       }
     },
     "8.0.332": {
-      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu8.62.0.19-ca-jdk8.0.332-linux_aarch32sf.tar.gz",
+      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu8.62.0.19-ca-jdk8.0.332-linux_aarch32hf.tar.gz",
       "checksums": {
-        "sha256": "b2ab008edc226fc798af658a111d7bbf8270cfb12be399156520e3b0479f0791"
+        "sha256": "cc775897116405bc8405e8b7db444d9b2e4e4aaaa8bcd7ff8b2a2b87758cd6c3"
       }
     },
     "8.0.342": {
-      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu8.64.0.15-ca-jdk8.0.342-linux_aarch32sf.tar.gz",
+      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu8.64.0.15-ca-jdk8.0.342-linux_aarch32hf.tar.gz",
       "checksums": {
-        "sha256": "2fc3d93baa4324e67b34ad4f87f20fbd8611a3696fdc2d9824a8dbea01d36423"
+        "sha256": "ef9b8e9592fce03170af6ba536a7c48c3f81276fa28ec7aa25c476829a11a473"
       }
     },
     "8.0.352": {
-      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu8.66.0.15-ca-jdk8.0.352-linux_aarch32sf.tar.gz",
+      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu8.66.0.15-ca-jdk8.0.352-linux_aarch32hf.tar.gz",
       "checksums": {
-        "sha256": "accc176c74c0711fe662d422a116e4086273dbece002158e37192828946d2fb0"
+        "sha256": "326d1a2d1fe79e3589e68e9af299a00cfe528006c2de89a1ed8a63cc1aeadbd7"
       }
     },
     "8.0.362": {
-      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu8.68.0.21-ca-jdk8.0.362-linux_aarch32sf.tar.gz",
+      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu8.68.0.21-ca-jdk8.0.362-linux_aarch32hf.tar.gz",
       "checksums": {
-        "sha256": "4c276736e48a645034b0c6503e11daa53a4b839671c4df11910ab89e602f1d23"
+        "sha256": "595d55110674b169994f2bf6366dc70c660353dfc6108cca7f122bef437ea21e"
       }
     },
     "8.0.372": {
-      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu8.70.0.23-ca-jdk8.0.372-linux_aarch32sf.tar.gz",
+      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu8.70.0.23-ca-jdk8.0.372-linux_aarch32hf.tar.gz",
       "checksums": {
-        "sha256": "fdb13486147dc3a5490126378c2b696dcf675782c03fb3e3166bfdbb28db4c11"
+        "sha256": "612684905c546ecfa8b203bd0d739ce5b63762243b090deb00fe6b35577df6f4"
       }
     },
     "8.0.382": {
-      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu8.72.0.17-ca-jdk8.0.382-linux_aarch32sf.tar.gz",
+      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu8.72.0.17-ca-jdk8.0.382-linux_aarch32hf.tar.gz",
       "checksums": {
-        "sha256": "79d2f63ed6fab78cec2e966aabe0036ec4e94320ed074c2b8455d5040287925a"
+        "sha256": "0732ba76e39efd72e605f2af30714df442f82dd63a1ba054d1b42ec8693f0e55"
       }
     },
     "8.0.392": {
-      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu8.74.0.17-ca-jdk8.0.392-linux_aarch32sf.tar.gz",
+      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu8.74.0.17-ca-jdk8.0.392-linux_aarch32hf.tar.gz",
       "checksums": {
-        "sha256": "26a05b4a4d9548c15bfd269663914e48d328fdf52d7a10692866388138cc9df6"
+        "sha256": "9d7c46b836094ea5b805eda88a79e19171d7256130a6968e2324da838b546217"
       }
     },
     "8.0.402": {
-      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu8.76.0.17-ca-jdk8.0.402-linux_aarch32sf.tar.gz",
+      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu8.76.0.17-ca-jdk8.0.402-linux_aarch32hf.tar.gz",
       "checksums": {
-        "sha256": "1d909b6c9cf44c2034b575cb22e9bd821701814f2cdeb7d72a01930d66337845"
+        "sha256": "40212ef921979154dbb0e0e502fcd601914912fea9d3aaef946be0f30dc974c2"
       }
     },
     "8.0.412": {
@@ -8639,9 +8639,9 @@
       }
     },
     "8.0.512": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu8.98.0.111-ca-jdk8.0.512-linux_aarch32sf.tar.gz",
+      "url": "https://cdn.azul.com/zulu/bin/zulu8.98.0.111-ca-jdk8.0.512-linux_aarch32hf.tar.gz",
       "checksums": {
-        "sha256": "381f83da497193d71549a090361ed66e4e46eccbb4a0347e0a094d20470fa1df"
+        "sha256": "48e59d5ec9947bd5426533945d3efe7e6aa1130ecdb8a78acb7a790c3745efe9"
       }
     },
     "8.0.514": {
@@ -8698,10 +8698,16 @@
         "sha256": "babc0df74dae79b2b2f2b4c9fcb9d1b813350f0a45cc2b92ebf21002752564d6"
       }
     },
-    "11.0.10": {
-      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu11.45.27-ca-jdk11.0.10-linux_aarch32sf.tar.gz",
+    "11.0.9.1": {
+      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu11.43.100-ca-jdk11.0.9.1-linux_aarch32hf.tar.gz",
       "checksums": {
-        "sha256": "20062c6cce33b6c28448fccb36aa3862f4efbe30b8e1e30b61a0eff2480d7331"
+        "sha256": "48523ca1f3e0e3308ada108a0a6e84dee057017e0a06b81f5da722c769a5766a"
+      }
+    },
+    "11.0.10": {
+      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu11.45.27-ca-jdk11.0.10-linux_aarch32hf.tar.gz",
+      "checksums": {
+        "sha256": "1f19d69f14057f8da549a166e897ee99fa8a47a647f8326205378246fe8b7a52"
       }
     },
     "11.0.11": {
@@ -8717,15 +8723,21 @@
       }
     },
     "11.0.13": {
-      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu11.52.13-ca-jdk11.0.13-linux_aarch32sf.tar.gz",
+      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu11.52.13-ca-jdk11.0.13-linux_aarch32hf.tar.gz",
       "checksums": {
-        "sha256": "f590741a872f14091afce49521a8b58b3f29e81bb2aab467575eba610ce57012"
+        "sha256": "55eefd0c9b5fb70953e082576d86399f6426158cf79f14301ab55c2975abed4b"
       }
     },
     "11.0.14": {
-      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu11.54.23-ca-jdk11.0.14-linux_aarch32sf.tar.gz",
+      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu11.54.23-ca-jdk11.0.14-linux_aarch32hf.tar.gz",
       "checksums": {
-        "sha256": "d3c6e47c9fa4e97990f770d0d58ddd2cc81ee90afa3b37bac2f4cf3414bb3c20"
+        "sha256": "9c419a5321e25f6f9b64c8b456a1cc43f17980afe2396aafa87d9f59df6a5410"
+      }
+    },
+    "11.0.14.1": {
+      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu11.54.25-ca-jdk11.0.14.1-linux_aarch32hf.tar.gz",
+      "checksums": {
+        "sha256": "1521a4e5f18df362715a171d2be2a553306d573c9b958ec39a366cd8c4b8398f"
       }
     },
     "11.0.15": {
@@ -8740,10 +8752,16 @@
         "sha256": "9dc795c2cb4f437f7a1ab0c3993d0b2db5ff8cec0a2a0cb7aaf80242c9856868"
       }
     },
-    "11.0.17": {
-      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu11.60.19-ca-jdk11.0.17-linux_aarch32sf.tar.gz",
+    "11.0.16.1": {
+      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu11.58.25-ca-jdk11.0.16.1-linux_aarch32hf.tar.gz",
       "checksums": {
-        "sha256": "4a91c9d26ce3261abc0afa59194f781bb708373706247895efe8ee37ad2bc84f"
+        "sha256": "6f7a4721303710384e7c9aeaf5a47954dbf992e2d92a27bc83c2170229c3a826"
+      }
+    },
+    "11.0.17": {
+      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu11.60.19-ca-jdk11.0.17-linux_aarch32hf.tar.gz",
+      "checksums": {
+        "sha256": "498180dcf87e89b23071a8136da977a0b50052ac2deb222eae77784810ad78ac"
       }
     },
     "11.0.18": {
@@ -8764,16 +8782,22 @@
         "sha256": "0caac5eceb50040296ddff231048ed600bdd9f7818899ca72b9e7f0175b95315"
       }
     },
-    "11.0.21": {
-      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu11.68.17-ca-jdk11.0.21-linux_aarch32sf.tar.gz",
+    "11.0.20.1": {
+      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu11.66.19-ca-jdk11.0.20.1-linux_aarch32hf.tar.gz",
       "checksums": {
-        "sha256": "ec2f1cb644f8db796e620444a310f4d13fb8a7d917317ddc6c306fd117d9576d"
+        "sha256": "905736ff566d7a3fcd33efa52bba77bbe38b046db8ebdb0f7e3bf5e2e8eeec7e"
+      }
+    },
+    "11.0.21": {
+      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu11.68.17-ca-jdk11.0.21-linux_aarch32hf.tar.gz",
+      "checksums": {
+        "sha256": "22b77de4bc46abd9b5463068ccd33e05d9ce6dd6fffb99dfab03e8c6d071b685"
       }
     },
     "11.0.22": {
-      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu11.70.15-ca-jdk11.0.22-linux_aarch32sf.tar.gz",
+      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu11.70.15-ca-jdk11.0.22-linux_aarch32hf.tar.gz",
       "checksums": {
-        "sha256": "b0664a6d51321ef97868d92dc22db1d42487e965537081c611fec5ddd460bfb8"
+        "sha256": "d354e784a533291bc8deb73613105ccd43295c714981f708315f0a11adc6f4e0"
       }
     },
     "11.0.23": {
@@ -8836,10 +8860,22 @@
         "sha256": "f6f53f75256aec14cfcd6b8cff332d63a6e842e22f96cd7257590e93a978830d"
       }
     },
-    "11.0.33": {
-      "url": "https://cdn.azul.com/zulu/bin/zulu11.92.113-ca-jdk11.0.33-linux_aarch32sf.tar.gz",
+    "11.0.32.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu11.90.205-ca-jdk11.0.32.1-linux_aarch32hf.tar.gz",
       "checksums": {
-        "sha256": "76604a3542609cb3a691dedbea5f9c7c92957f3843cf18588e6d4bc7a7d25abf"
+        "sha256": "38b19a4466c5d3df14bac44d7cd4fa2457a741d9233ff659d5853c138a42ea84"
+      }
+    },
+    "11.0.33": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu11.92.113-ca-jdk11.0.33-linux_aarch32hf.tar.gz",
+      "checksums": {
+        "sha256": "e8da1484fbe8ff99959ffeec2bddfce916327616fb19c87049663cc370350206"
+      }
+    },
+    "11.0.33.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu11.92.201-ca-jdk11.0.33.1-linux_aarch32hf.tar.gz",
+      "checksums": {
+        "sha256": "6fd8b18f22825f32d7d8545b9a553cf192010ae89fac7f3398635be48c3299ee"
       }
     },
     "13.0.4": {
@@ -8866,6 +8902,12 @@
         "sha256": "ff265ededbe59a894d760440b76286175f3f1a4687751e60f98db40ee2a6d6af"
       }
     },
+    "17.0.4.1": {
+      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu17.36.19-ca-jdk17.0.4.1-linux_aarch32hf.tar.gz",
+      "checksums": {
+        "sha256": "93228b96f904a53495fc30d338316c488da908f54368dc0d2643255b4ebd6cef"
+      }
+    },
     "17.0.5": {
       "url": "https://cdn.azul.com/zulu-embedded/bin/zulu17.38.21-ca-jdk17.0.5-linux_aarch32hf.tar.gz",
       "checksums": {
@@ -8888,6 +8930,12 @@
       "url": "https://cdn.azul.com/zulu-embedded/bin/zulu17.44.15-ca-jdk17.0.8-linux_aarch32hf.tar.gz",
       "checksums": {
         "sha256": "4feb1f6cba26c66160e03284b876071ee9d27954df2e2be51def935afc30d8d9"
+      }
+    },
+    "17.0.8.1": {
+      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu17.44.53-ca-jdk17.0.8.1-linux_aarch32hf.tar.gz",
+      "checksums": {
+        "sha256": "c5aab3b2b80527247846bc15c4eb3cb826619ce28b4b052cfb6e0d45b2f884a3"
       }
     },
     "17.0.9": {
@@ -8962,7 +9010,19 @@
         "sha256": "ed446a1d6268e6328d8ab96f39df98f7222eb8817614051a709b13b6e0f0a518"
       }
     },
-    "17.0.21": {
+    "17.0.20.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu17.68.203-ca-jdk17.0.20.1-c2-linux_aarch32hf.tar.gz",
+      "checksums": {
+        "sha256": "ba5ab210848b0eef35ae616aa1709776222b53612ca693e162b0833b0103afd8"
+      }
+    },
+    "17.0.21.0.3": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu17.70.113-ca-jdk17.0.21.0.3-c2-linux_aarch32hf.tar.gz",
+      "checksums": {
+        "sha256": "b400880dd4509d3e9a9d2c3476157332b35bd123cd4479929991c25d0a1268cb"
+      }
+    },
+    "17.0.21.1": {
       "url": "https://cdn.azul.com/zulu/bin/zulu17.70.201-ca-jdk17.0.21.1-c2-linux_aarch32hf.tar.gz",
       "checksums": {
         "sha256": "6f2c814ce946b48a1fca11be4e3dcd10037a3202604d5fd7ffc8a56a876bf052"
@@ -8983,6 +9043,12 @@
       }
     },
     "17.0.4": {
+      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu17.36.15-ca-jre17.0.4-linux_aarch32hf.tar.gz",
+      "checksums": {
+        "sha256": "328eca377f417a09f73677eaf4583225850e048c5a7634606df8cb898e2f3ece"
+      }
+    },
+    "17.0.4.1": {
       "url": "https://cdn.azul.com/zulu-embedded/bin/zulu17.36.19-ca-jre17.0.4.1-linux_aarch32hf.tar.gz",
       "checksums": {
         "sha256": "0fbd9992e52719eb403e5b3be4750f5161ddda2a15e8a613a063f4dcf9d33a3e"
@@ -9007,6 +9073,12 @@
       }
     },
     "17.0.8": {
+      "url": "https://cdn.azul.com/zulu-embedded/bin/zulu17.44.15-ca-jre17.0.8-linux_aarch32hf.tar.gz",
+      "checksums": {
+        "sha256": "b7a22b1919cfe08ef3b3cef1bf0447408c2c8e356bb05195ea8fb6c6abe39d11"
+      }
+    },
+    "17.0.8.1": {
       "url": "https://cdn.azul.com/zulu-embedded/bin/zulu17.44.53-ca-jre17.0.8.1-linux_aarch32hf.tar.gz",
       "checksums": {
         "sha256": "be2d6d9e96dba06a4f495544f35db05c022e49d4794977cdff8cd443312640e5"
@@ -9084,7 +9156,19 @@
         "sha256": "7d28c6fd801b9b38dc665851a8cc6e2f679db378bbc6696f03dcbd2d41524972"
       }
     },
-    "17.0.21": {
+    "17.0.20.1": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu17.68.203-ca-jre17.0.20.1-c2-linux_aarch32hf.tar.gz",
+      "checksums": {
+        "sha256": "5bc7a28a7b14710ba1828249acf215491c382a204244e3f857baef8e74e9175c"
+      }
+    },
+    "17.0.21.0.3": {
+      "url": "https://cdn.azul.com/zulu/bin/zulu17.70.113-ca-jre17.0.21.0.3-c2-linux_aarch32hf.tar.gz",
+      "checksums": {
+        "sha256": "8e248807c3d771807f81548e5ff21a92fe367b5ed3ed096592a39705adfccc05"
+      }
+    },
+    "17.0.21.1": {
       "url": "https://cdn.azul.com/zulu/bin/zulu17.70.201-ca-jre17.0.21.1-c2-linux_aarch32hf.tar.gz",
       "checksums": {
         "sha256": "87ec59062ea42d03647295acffe925617113560bfdcd21413c727fe3d6020a65"
