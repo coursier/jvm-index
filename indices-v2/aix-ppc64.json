@@ -3386,6 +3386,12 @@
         "sha256": "11a33eb2e2468149b5b376e75434dcd897751d5dba43594d58b464a07b92fc8d"
       }
     },
+    "11.0.33.10": {
+      "url": "https://github.com/ibmruntimes/semeru11-binaries/releases/download/jdk-11.0.33.10/ibm-semeru-open-jdk_ppc64_aix_11.0.33.10.tar.gz",
+      "checksums": {
+        "sha256": "b0a1971cfc0d2915de84c921ad8c9007b615035eefd0c136555a575ce5107cc6"
+      }
+    },
     "16.0.2": {
       "url": "https://github.com/ibmruntimes/semeru16-binaries/releases/download/jdk-16.0.2%2B7_openj9-0.27.0/ibm-semeru-open-jdk_ppc64_aix_16.0.2_7_openj9-0.27.0.tar.gz",
       "checksums": {
@@ -3542,6 +3548,12 @@
         "sha256": "1ba1e0e09ddef29ee64ab8c3f7dfe6a5f12485073fc40b3a18541572af612b6c"
       }
     },
+    "17.0.21.10": {
+      "url": "https://github.com/ibmruntimes/semeru17-binaries/releases/download/jdk-17.0.21.10/ibm-semeru-open-jdk_ppc64_aix_17.0.21.10.tar.gz",
+      "checksums": {
+        "sha256": "7745def4e47057e7928e1fae53d7cceaf1d4456348a89c2a7c961200479078e0"
+      }
+    },
     "18.0.1": {
       "url": "https://github.com/ibmruntimes/semeru18-binaries/releases/download/jdk-18.0.1%2B10_openj9-0.32.0/ibm-semeru-open-jdk_ppc64_aix_18.0.1_10_openj9-0.32.0.tar.gz",
       "checksums": {
@@ -3668,6 +3680,12 @@
         "sha256": "0553f74f8ad17dbd1aad3dff98de00ee19b65f235f25a309097cc2ea25b60c4d"
       }
     },
+    "21.0.13.10": {
+      "url": "https://github.com/ibmruntimes/semeru21-binaries/releases/download/jdk-21.0.13.10/ibm-semeru-open-jdk_ppc64_aix_21.0.13.10.tar.gz",
+      "checksums": {
+        "sha256": "0f66fd5b2a59078ab8a9ffd3856fb7862b3aa3acaeb907b018fc9feaf4060456"
+      }
+    },
     "22.0.1": {
       "url": "https://github.com/ibmruntimes/semeru22-binaries/releases/download/jdk-22.0.1%2B8_openj9-0.45.0/ibm-semeru-open-jdk_ppc64_aix_22.0.1_8_openj9-0.45.0.tar.gz",
       "checksums": {
@@ -3752,6 +3770,12 @@
         "sha256": "f77f142d96dc45d8a3413650532e2d538cbbc3e926990492b18d2018587cb90a"
       }
     },
+    "25.0.5.10": {
+      "url": "https://github.com/ibmruntimes/semeru25-binaries/releases/download/jdk-25.0.5.10/ibm-semeru-open-jdk_ppc64_aix_25.0.5.10.tar.gz",
+      "checksums": {
+        "sha256": "4fcb6fe0b68999a2833e0d36fc10b811f659bf341c736e29042d3141ac778e33"
+      }
+    },
     "26.0.0": {
       "url": "https://github.com/ibmruntimes/semeru26-binaries/releases/download/jdk-26%2B35_openj9-0.58.0/ibm-semeru-open-jdk_ppc64_aix_26.0.0.0.tar.gz",
       "checksums": {
@@ -3786,6 +3810,12 @@
       "url": "https://github.com/ibmruntimes/semeru27-binaries/releases/download/jdk-27.0.1.0/ibm-semeru-open-jdk_ppc64_aix_27.0.1.0.tar.gz",
       "checksums": {
         "sha256": "b26e3bd4a148735b54d2e609217791587dda62c6cc9456da09be2164c2bb2f79"
+      }
+    },
+    "27.0.1.10": {
+      "url": "https://github.com/ibmruntimes/semeru27-binaries/releases/download/jdk-27.0.1.10/ibm-semeru-open-jdk_ppc64_aix_27.0.1.10.tar.gz",
+      "checksums": {
+        "sha256": "11133bea77647fa415c56324dfa7d02bdad1ed46a6a2fd006cf4b20e213bb184"
       }
     }
   },
@@ -3969,6 +3999,12 @@
       "checksums": {
         "sha256": "11a33eb2e2468149b5b376e75434dcd897751d5dba43594d58b464a07b92fc8d"
       }
+    },
+    "11.0.33.10": {
+      "url": "https://github.com/ibmruntimes/semeru11-binaries/releases/download/jdk-11.0.33.10/ibm-semeru-open-jdk_ppc64_aix_11.0.33.10.tar.gz",
+      "checksums": {
+        "sha256": "b0a1971cfc0d2915de84c921ad8c9007b615035eefd0c136555a575ce5107cc6"
+      }
     }
   },
   "ibm-semeru-openj9-java16": {
@@ -4147,6 +4183,12 @@
       "checksums": {
         "sha256": "1ba1e0e09ddef29ee64ab8c3f7dfe6a5f12485073fc40b3a18541572af612b6c"
       }
+    },
+    "17.0.21.10": {
+      "url": "https://github.com/ibmruntimes/semeru17-binaries/releases/download/jdk-17.0.21.10/ibm-semeru-open-jdk_ppc64_aix_17.0.21.10.tar.gz",
+      "checksums": {
+        "sha256": "7745def4e47057e7928e1fae53d7cceaf1d4456348a89c2a7c961200479078e0"
+      }
     }
   },
   "ibm-semeru-openj9-java18": {
@@ -4299,6 +4341,12 @@
       "checksums": {
         "sha256": "0553f74f8ad17dbd1aad3dff98de00ee19b65f235f25a309097cc2ea25b60c4d"
       }
+    },
+    "21.0.13.10": {
+      "url": "https://github.com/ibmruntimes/semeru21-binaries/releases/download/jdk-21.0.13.10/ibm-semeru-open-jdk_ppc64_aix_21.0.13.10.tar.gz",
+      "checksums": {
+        "sha256": "0f66fd5b2a59078ab8a9ffd3856fb7862b3aa3acaeb907b018fc9feaf4060456"
+      }
     }
   },
   "ibm-semeru-openj9-java22": {
@@ -4409,6 +4457,12 @@
       "checksums": {
         "sha256": "f77f142d96dc45d8a3413650532e2d538cbbc3e926990492b18d2018587cb90a"
       }
+    },
+    "25.0.5.10": {
+      "url": "https://github.com/ibmruntimes/semeru25-binaries/releases/download/jdk-25.0.5.10/ibm-semeru-open-jdk_ppc64_aix_25.0.5.10.tar.gz",
+      "checksums": {
+        "sha256": "4fcb6fe0b68999a2833e0d36fc10b811f659bf341c736e29042d3141ac778e33"
+      }
     }
   },
   "ibm-semeru-openj9-java26": {
@@ -4448,6 +4502,12 @@
       "url": "https://github.com/ibmruntimes/semeru27-binaries/releases/download/jdk-27.0.1.0/ibm-semeru-open-jdk_ppc64_aix_27.0.1.0.tar.gz",
       "checksums": {
         "sha256": "b26e3bd4a148735b54d2e609217791587dda62c6cc9456da09be2164c2bb2f79"
+      }
+    },
+    "27.0.1.10": {
+      "url": "https://github.com/ibmruntimes/semeru27-binaries/releases/download/jdk-27.0.1.10/ibm-semeru-open-jdk_ppc64_aix_27.0.1.10.tar.gz",
+      "checksums": {
+        "sha256": "11133bea77647fa415c56324dfa7d02bdad1ed46a6a2fd006cf4b20e213bb184"
       }
     }
   },

@@ -3772,6 +3772,12 @@
         "sha256": "8a006c70e7f5e735e61fed897c20777ebe1a20b5bdab304c30a65b08ad50e176"
       }
     },
+    "11.0.33.10": {
+      "url": "https://github.com/ibmruntimes/semeru11-binaries/releases/download/jdk-11.0.33.10/ibm-semeru-open-jdk_s390x_linux_11.0.33.10.tar.gz",
+      "checksums": {
+        "sha256": "9056988a8ba8c97b9facbbca30eca0dabca27cb1467ff4a202e54c706e6f021c"
+      }
+    },
     "16.0.2": {
       "url": "https://github.com/ibmruntimes/semeru16-binaries/releases/download/jdk-16.0.2%2B7_openj9-0.27.0/ibm-semeru-open-jdk_s390x_linux_16.0.2_7_openj9-0.27.0.tar.gz",
       "checksums": {
@@ -3928,6 +3934,12 @@
         "sha256": "138f42844b91920b86aa257cc871c546b4cf93dd02c4f10a8c921db5299ebb95"
       }
     },
+    "17.0.21.10": {
+      "url": "https://github.com/ibmruntimes/semeru17-binaries/releases/download/jdk-17.0.21.10/ibm-semeru-open-jdk_s390x_linux_17.0.21.10.tar.gz",
+      "checksums": {
+        "sha256": "f69a9cac2ce68b91806130886c8799724265176c765eb4f2b26be4ca5c705945"
+      }
+    },
     "18.0.1": {
       "url": "https://github.com/ibmruntimes/semeru18-binaries/releases/download/jdk-18.0.1%2B10_openj9-0.32.0/ibm-semeru-open-jdk_s390x_linux_18.0.1_10_openj9-0.32.0.tar.gz",
       "checksums": {
@@ -4054,6 +4066,12 @@
         "sha256": "b72fb0510300707defbc73771509fd8bcfccb27cf5a17155a60ac5605155e67c"
       }
     },
+    "21.0.13.10": {
+      "url": "https://github.com/ibmruntimes/semeru21-binaries/releases/download/jdk-21.0.13.10/ibm-semeru-open-jdk_s390x_linux_21.0.13.10.tar.gz",
+      "checksums": {
+        "sha256": "afd49ba24b7a1010cd2cebeedc26d772ffaa65bd9f7a8e81d4abd5651f155855"
+      }
+    },
     "22.0.1": {
       "url": "https://github.com/ibmruntimes/semeru22-binaries/releases/download/jdk-22.0.1%2B8_openj9-0.45.0/ibm-semeru-open-jdk_s390x_linux_22.0.1_8_openj9-0.45.0.tar.gz",
       "checksums": {
@@ -4138,6 +4156,12 @@
         "sha256": "d1b89a09ac193531eb5c558a20712477c85c933e6c3544c3545821a3114f7110"
       }
     },
+    "25.0.5.10": {
+      "url": "https://github.com/ibmruntimes/semeru25-binaries/releases/download/jdk-25.0.5.10/ibm-semeru-open-jdk_s390x_linux_25.0.5.10.tar.gz",
+      "checksums": {
+        "sha256": "98c835503cd259b7e2eab69e308181b30d2050086661448db2cf132a37985cf0"
+      }
+    },
     "26.0.0": {
       "url": "https://github.com/ibmruntimes/semeru26-binaries/releases/download/jdk-26%2B35_openj9-0.58.0/ibm-semeru-open-jdk_s390x_linux_26.0.0.0.tar.gz",
       "checksums": {
@@ -4172,6 +4196,12 @@
       "url": "https://github.com/ibmruntimes/semeru27-binaries/releases/download/jdk-27.0.1.0/ibm-semeru-open-jdk_s390x_linux_27.0.1.0.tar.gz",
       "checksums": {
         "sha256": "064e70073e14822e9cbe0b30a6a89e58f4c343b33a3f9fdfed8973537b3419ef"
+      }
+    },
+    "27.0.1.10": {
+      "url": "https://github.com/ibmruntimes/semeru27-binaries/releases/download/jdk-27.0.1.10/ibm-semeru-open-jdk_s390x_linux_27.0.1.10.tar.gz",
+      "checksums": {
+        "sha256": "9cb011d0416a144387137a675d53d23c1dc1e90485c19190bae349a4e9f9d13a"
       }
     }
   },
@@ -4349,6 +4379,12 @@
       "checksums": {
         "sha256": "8a006c70e7f5e735e61fed897c20777ebe1a20b5bdab304c30a65b08ad50e176"
       }
+    },
+    "11.0.33.10": {
+      "url": "https://github.com/ibmruntimes/semeru11-binaries/releases/download/jdk-11.0.33.10/ibm-semeru-open-jdk_s390x_linux_11.0.33.10.tar.gz",
+      "checksums": {
+        "sha256": "9056988a8ba8c97b9facbbca30eca0dabca27cb1467ff4a202e54c706e6f021c"
+      }
     }
   },
   "ibm-semeru-openj9-java16": {
@@ -4521,6 +4557,12 @@
       "checksums": {
         "sha256": "138f42844b91920b86aa257cc871c546b4cf93dd02c4f10a8c921db5299ebb95"
       }
+    },
+    "17.0.21.10": {
+      "url": "https://github.com/ibmruntimes/semeru17-binaries/releases/download/jdk-17.0.21.10/ibm-semeru-open-jdk_s390x_linux_17.0.21.10.tar.gz",
+      "checksums": {
+        "sha256": "f69a9cac2ce68b91806130886c8799724265176c765eb4f2b26be4ca5c705945"
+      }
     }
   },
   "ibm-semeru-openj9-java18": {
@@ -4673,6 +4715,12 @@
       "checksums": {
         "sha256": "b72fb0510300707defbc73771509fd8bcfccb27cf5a17155a60ac5605155e67c"
       }
+    },
+    "21.0.13.10": {
+      "url": "https://github.com/ibmruntimes/semeru21-binaries/releases/download/jdk-21.0.13.10/ibm-semeru-open-jdk_s390x_linux_21.0.13.10.tar.gz",
+      "checksums": {
+        "sha256": "afd49ba24b7a1010cd2cebeedc26d772ffaa65bd9f7a8e81d4abd5651f155855"
+      }
     }
   },
   "ibm-semeru-openj9-java22": {
@@ -4783,6 +4831,12 @@
       "checksums": {
         "sha256": "d1b89a09ac193531eb5c558a20712477c85c933e6c3544c3545821a3114f7110"
       }
+    },
+    "25.0.5.10": {
+      "url": "https://github.com/ibmruntimes/semeru25-binaries/releases/download/jdk-25.0.5.10/ibm-semeru-open-jdk_s390x_linux_25.0.5.10.tar.gz",
+      "checksums": {
+        "sha256": "98c835503cd259b7e2eab69e308181b30d2050086661448db2cf132a37985cf0"
+      }
     }
   },
   "ibm-semeru-openj9-java26": {
@@ -4822,6 +4876,12 @@
       "url": "https://github.com/ibmruntimes/semeru27-binaries/releases/download/jdk-27.0.1.0/ibm-semeru-open-jdk_s390x_linux_27.0.1.0.tar.gz",
       "checksums": {
         "sha256": "064e70073e14822e9cbe0b30a6a89e58f4c343b33a3f9fdfed8973537b3419ef"
+      }
+    },
+    "27.0.1.10": {
+      "url": "https://github.com/ibmruntimes/semeru27-binaries/releases/download/jdk-27.0.1.10/ibm-semeru-open-jdk_s390x_linux_27.0.1.10.tar.gz",
+      "checksums": {
+        "sha256": "9cb011d0416a144387137a675d53d23c1dc1e90485c19190bae349a4e9f9d13a"
       }
     }
   },
